@@ -1,11 +1,11 @@
 # 实验导航
 
-共 167 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 176 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
 | `da` | `aggregation` | 7 | [查看](#da-aggregation) |
-| `da` | `appearance` | 89 | [查看](#da-appearance) |
+| `da` | `appearance` | 98 | [查看](#da-appearance) |
 | `da` | `audit` | 9 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
 | `da` | `boundary` | 30 | [查看](#da-boundary) |
@@ -108,6 +108,15 @@
 | [20261126_podp_q_per_group_s42](da/appearance/20261126_podp_q_per_group_s42/README.md) | `completed` | [results/summary.md](da/appearance/20261126_podp_q_per_group_s42/results/summary.md) | 1 |  |
 | [20261126_podp_q_per_group_s43](da/appearance/20261126_podp_q_per_group_s43/README.md) | `completed` | [results/summary.md](da/appearance/20261126_podp_q_per_group_s43/results/summary.md) | 1 |  |
 | [20261126_podp_q_per_group_s44](da/appearance/20261126_podp_q_per_group_s44/README.md) | `completed` | [results/summary.md](da/appearance/20261126_podp_q_per_group_s44/results/summary.md) | 1 |  |
+| [20261203_heatmaps_hap_rd_lite_q4_s42](da/appearance/20261203_heatmaps_hap_rd_lite_q4_s42/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_hap_rd_lite_q4_s43](da/appearance/20261203_heatmaps_hap_rd_lite_q4_s43/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_hap_rd_lite_q4_s44](da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_hap_rd_s42](da/appearance/20261203_heatmaps_hap_rd_s42/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_hap_rd_s43](da/appearance/20261203_heatmaps_hap_rd_s43/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_hap_rd_s44](da/appearance/20261203_heatmaps_hap_rd_s44/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_pt_rd_s42](da/appearance/20261203_heatmaps_pt_rd_s42/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_pt_rd_s43](da/appearance/20261203_heatmaps_pt_rd_s43/README.md) | `planned` | 未找到 | 1 |  |
+| [20261203_heatmaps_pt_rd_s44](da/appearance/20261203_heatmaps_pt_rd_s44/README.md) | `planned` | 未找到 | 1 |  |
 | [ablations](da/appearance/ablations/RECORD.md) | `unknown` | 未找到 | 1 | 0 |
 | [202606_code_dim16_all_scenes](da/appearance/codedim/202606_code_dim16_all_scenes/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/202606_code_dim16_all_scenes/results.csv) | 1 | 7 |
 | [cd128](da/appearance/codedim/cd128/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/cd128/results.csv) | 1 | 1 |
@@ -153,7 +162,7 @@
 | [_small_v010_matcher](da/boundary/dlbm/diagnostics/_small_v010_matcher/RECORD.md) | `unknown` | 未找到 | 0 | 3 |
 | [_small_v011_pseudo_consistency](da/boundary/dlbm/diagnostics/_small_v011_pseudo_consistency/RECORD.md) | `unknown` | 未找到 | 0 | 3 |
 | [_smoke_v007](da/boundary/dlbm/diagnostics/_smoke_v007/RECORD.md) | `unknown` | 未找到 | 0 | 4 |
-| [probe](da/boundary/dlbm/probe/RECORD.md) | `completed` | 未找到 | 0 | 7 |
+| [probe](da/boundary/mask_dlbm/probe/RECORD.md) | `unknown` | 未找到 | 0 | 7 |
 | [dlbm_v001_topk_counterfactual](da/boundary/dlbm/runs/dlbm_v001_topk_counterfactual/RECORD.md) | `completed` | [summary.json](da/boundary/dlbm/runs/dlbm_v001_topk_counterfactual/summary.json)、[summary.csv](da/boundary/dlbm/runs/dlbm_v001_topk_counterfactual/summary.csv)、[REVIEW.md](da/boundary/dlbm/runs/dlbm_v001_topk_counterfactual/REVIEW.md) | 1 | 7 |
 | [dlbm_v002_exact_suffix_gain](da/boundary/dlbm/runs/dlbm_v002_exact_suffix_gain/RECORD.md) | `completed` | [summary.json](da/boundary/dlbm/runs/dlbm_v002_exact_suffix_gain/summary.json)、[summary.csv](da/boundary/dlbm/runs/dlbm_v002_exact_suffix_gain/summary.csv)、[REVIEW.md](da/boundary/dlbm/runs/dlbm_v002_exact_suffix_gain/REVIEW.md) | 1 | 42 |
 | [dlbm_v003_micro_adapt_target_probe](da/boundary/dlbm/runs/dlbm_v003_micro_adapt_target_probe/RECORD.md) | `completed` | [summary.json](da/boundary/dlbm/runs/dlbm_v003_micro_adapt_target_probe/summary.json)、[summary.csv](da/boundary/dlbm/runs/dlbm_v003_micro_adapt_target_probe/summary.csv)、[REVIEW.md](da/boundary/dlbm/runs/dlbm_v003_micro_adapt_target_probe/REVIEW.md) | 1 | 0 |
@@ -213,11 +222,11 @@
 | [20261120_formal_lllg_hap_rd_lite_s42](uit/appearance/20261120_formal_lllg_hap_rd_lite_s42/README.md) | `completed` | 未找到 | 1 | 7 |
 | [20261120_formal_lllg_hap_rd_lite_s43](uit/appearance/20261120_formal_lllg_hap_rd_lite_s43/README.md) | `completed` | 未找到 | 1 | 7 |
 | [20261120_formal_lllg_hap_rd_lite_s44](uit/appearance/20261120_formal_lllg_hap_rd_lite_s44/README.md) | `completed` | 未找到 | 1 | 7 |
-| [20261127_formal_lllg_hap_rd_lite_per_q_s42](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s42/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s42/results/summary.md) | 1 | 7 |
-| [20261127_formal_lllg_hap_rd_lite_per_q_s43](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s43/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s43/results/summary.md) | 1 | 7 |
-| [20261127_formal_lllg_hap_rd_lite_per_q_s44](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s44/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s44/results/summary.md) | 1 | 7 |
 | [20261120_formal_lllg_hap_rd_s42](uit/appearance/20261120_formal_lllg_hap_rd_s42/README.md) | `completed` | 未找到 | 1 | 7 |
 | [20261120_formal_lllg_hap_rd_s43](uit/appearance/20261120_formal_lllg_hap_rd_s43/README.md) | `completed` | 未找到 | 1 | 7 |
 | [20261120_formal_lllg_hap_rd_s44](uit/appearance/20261120_formal_lllg_hap_rd_s44/README.md) | `completed` | 未找到 | 1 | 7 |
+| [20261127_formal_lllg_hap_rd_lite_per_q_s42](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s42/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s42/results/summary.md) | 1 | 7 |
+| [20261127_formal_lllg_hap_rd_lite_per_q_s43](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s43/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s43/results/summary.md) | 1 | 7 |
+| [20261127_formal_lllg_hap_rd_lite_per_q_s44](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s44/README.md) | `completed` | [results/summary.md](uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s44/results/summary.md) | 1 | 7 |
 
 旧路径请查 [迁移表](../docs/MIGRATION_MAP.csv)；跨分支历史见 [历史索引](../docs/LEGACY_EXPERIMENTS.md)。

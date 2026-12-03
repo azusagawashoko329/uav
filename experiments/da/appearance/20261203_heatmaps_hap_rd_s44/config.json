@@ -1,0 +1,57 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "HAP-RD",
+  "variant": "hap_rd",
+  "seed": 44,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "crossroads": {
+      "dataset_scene": "Crossroads",
+      "display_scene": "Crossroads",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s44/ckpt/crossroads_final.pth",
+      "checkpoint_sha256": "0de70e070d172685ac821ea945f513b8c6bbef486f6b5f609db98f1b51ff6882",
+      "result": "ablation/da/publication/20261117_hap_rd_s44/results/crossroads.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s44/results/crossroads_scores.csv",
+      "auc_percent": 60.91961154884731,
+      "candidate_auc_percent": {
+        "42": 59.221467809641396,
+        "43": 59.12081298090875,
+        "44": 60.91961154884731
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "solar": {
+      "dataset_scene": "Solar Panel Inspection",
+      "display_scene": "Solar",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s44/ckpt/solar_final.pth",
+      "checkpoint_sha256": "922baafac83fe45ada1b8624694868f86e904cc5df3ba19a3a6a1b737a8c6af0",
+      "result": "ablation/da/publication/20261117_hap_rd_s44/results/solar.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s44/results/solar_scores.csv",
+      "auc_percent": 89.90987986012114,
+      "candidate_auc_percent": {
+        "42": 89.62137204371824,
+        "43": 89.17004788536754,
+        "44": 89.90987986012114
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    }
+  }
+}

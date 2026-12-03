@@ -1,0 +1,41 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "HAP-RD-Lite",
+  "variant": "hap_rd_lite_q4",
+  "seed": 43,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "farmland": {
+      "dataset_scene": "Farmland Inspection",
+      "display_scene": "Farmland",
+      "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s43/ckpt/farmland_final.pth",
+      "checkpoint_sha256": "036500001fd17b48c9c4c6545a7aea61b255fe7dce1868683bb34e4f1e7d7e5e",
+      "result": "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland.json",
+      "scores": "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland_scores.csv",
+      "auc_percent": 99.57845687039445,
+      "candidate_auc_percent": {
+        "42": 99.57303857824014,
+        "43": 99.57845687039445,
+        "44": 99.56653662765497
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    }
+  }
+}

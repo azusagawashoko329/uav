@@ -1,0 +1,90 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "HAP-RD",
+  "variant": "hap_rd",
+  "seed": 43,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "bike": {
+      "dataset_scene": "Bike Roundabout",
+      "display_scene": "Bike",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+      "checkpoint_sha256": "4445644edee06bcb2d65f5d4c8f6e7c2d3601acea5d8319b8532abceeca390cb",
+      "result": "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv",
+      "auc_percent": 97.73535663409693,
+      "candidate_auc_percent": {
+        "42": 97.66781002977756,
+        "43": 97.73535663409693,
+        "44": 97.71525297558172
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "railway": {
+      "dataset_scene": "Railway Inspection",
+      "display_scene": "Railway",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+      "checkpoint_sha256": "15acfc66f486b57dda46b471543af58b291841525176067484761444be4c91ee",
+      "result": "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv",
+      "auc_percent": 95.71108541696776,
+      "candidate_auc_percent": {
+        "42": 95.58823529411764,
+        "43": 95.71108541696776,
+        "44": 95.57920219684925
+      },
+      "preview_frames": [
+        "sequence1/test/01/497.jpg",
+        "sequence1/test/01/464.jpg",
+        "sequence1/test/01/0.jpg"
+      ],
+      "legacy_preview_evidence": [
+        {
+          "frame": "sequence1/test/01/497.jpg",
+          "legacy_video_index": 497,
+          "label": 1,
+          "warm_delta": 115490
+        },
+        {
+          "frame": "sequence1/test/01/464.jpg",
+          "legacy_video_index": 464,
+          "label": 1,
+          "warm_delta": 71097
+        }
+      ]
+    },
+    "vehicle": {
+      "dataset_scene": "Vehicle Roundabout",
+      "display_scene": "Vehicle",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s43/ckpt/vehicle_final.pth",
+      "checkpoint_sha256": "f96c0f442f046e20559157501a289ef45713241cc1a5fac3b82cb48bf018240c",
+      "result": "ablation/da/publication/20261117_hap_rd_s43/results/vehicle.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s43/results/vehicle_scores.csv",
+      "auc_percent": 66.3212149729442,
+      "candidate_auc_percent": {
+        "42": 61.46686437424932,
+        "43": 66.3212149729442,
+        "44": 62.43994477395708
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    }
+  }
+}

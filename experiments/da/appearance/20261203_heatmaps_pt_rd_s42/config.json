@@ -1,0 +1,73 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "PT-RD",
+  "variant": "pt_rd",
+  "seed": 42,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "farmland": {
+      "dataset_scene": "Farmland Inspection",
+      "display_scene": "Farmland",
+      "checkpoint": "ablation/da/publication/20261117_pt_rd_s42/ckpt/farmland_final.pth",
+      "checkpoint_sha256": "60e51de06a7051498f8cd9696df70c66062f57dc7a326851df45f8fdcc5130a9",
+      "result": "ablation/da/publication/20261117_pt_rd_s42/results/farmland.json",
+      "scores": "ablation/da/publication/20261117_pt_rd_s42/results/farmland_scores.csv",
+      "auc_percent": 99.42295188556567,
+      "candidate_auc_percent": {
+        "42": 99.42295188556567,
+        "43": 99.39098396185523,
+        "44": 99.32433896835718
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "solar": {
+      "dataset_scene": "Solar Panel Inspection",
+      "display_scene": "Solar",
+      "checkpoint": "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+      "checkpoint_sha256": "a15a82d3ec5c1008a134566115764f5e12c79ab870c295136f292c54a8292de7",
+      "result": "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+      "scores": "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv",
+      "auc_percent": 87.13682360395268,
+      "candidate_auc_percent": {
+        "42": 87.13682360395268,
+        "43": 85.16543602490525,
+        "44": 85.80067106529712
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "vehicle": {
+      "dataset_scene": "Vehicle Roundabout",
+      "display_scene": "Vehicle",
+      "checkpoint": "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+      "checkpoint_sha256": "2c8ebe24af966b75f6a8a82ba9036ff731787efd24591da4922d48105aa925fe",
+      "result": "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+      "scores": "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv",
+      "auc_percent": 60.24650503349472,
+      "candidate_auc_percent": {
+        "42": 60.24650503349472,
+        "43": 59.949788878019795,
+        "44": 58.76026201414083
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    }
+  }
+}

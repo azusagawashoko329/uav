@@ -1,0 +1,90 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "HAP-RD-Lite",
+  "variant": "hap_rd_lite_q4",
+  "seed": 42,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "bike": {
+      "dataset_scene": "Bike Roundabout",
+      "display_scene": "Bike",
+      "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s42/ckpt/bike_final.pth",
+      "checkpoint_sha256": "7ec890cebd813ee2c4a697ffee77fecf79b3c1c1eef301ea14bde96447921734",
+      "result": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/bike.json",
+      "scores": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/bike_scores.csv",
+      "auc_percent": 97.86466679419762,
+      "candidate_auc_percent": {
+        "42": 97.86466679419762,
+        "43": 97.8455676692652,
+        "44": 97.75304149002913
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "crossroads": {
+      "dataset_scene": "Crossroads",
+      "display_scene": "Crossroads",
+      "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s42/ckpt/crossroads_final.pth",
+      "checkpoint_sha256": "e5a878c25f558849cba0d8f2fcd03901a16013190f6f2dc888e902f0ee4792ed",
+      "result": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/crossroads.json",
+      "scores": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/crossroads_scores.csv",
+      "auc_percent": 58.88966329021618,
+      "candidate_auc_percent": {
+        "42": 58.88966329021618,
+        "43": 58.596238464791426,
+        "44": 57.23149270798822
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "railway": {
+      "dataset_scene": "Railway Inspection",
+      "display_scene": "Railway",
+      "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s42/ckpt/railway_final.pth",
+      "checkpoint_sha256": "0dda6e76d1bf6473e168d5dcc5f59eefa16be597eb9e57ad7f6a9b08b700c85c",
+      "result": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/railway.json",
+      "scores": "experiments/da/appearance/20261126_podp_q_per_group_s42/results/railway_scores.csv",
+      "auc_percent": 92.19540396010983,
+      "candidate_auc_percent": {
+        "42": 92.19540396010983,
+        "43": 92.06713397889868,
+        "44": 91.78530134412487
+      },
+      "preview_frames": [
+        "sequence1/test/01/497.jpg",
+        "sequence1/test/01/464.jpg",
+        "sequence1/test/01/0.jpg"
+      ],
+      "legacy_preview_evidence": [
+        {
+          "frame": "sequence1/test/01/497.jpg",
+          "legacy_video_index": 497,
+          "label": 1,
+          "warm_delta": 115490
+        },
+        {
+          "frame": "sequence1/test/01/464.jpg",
+          "legacy_video_index": 464,
+          "label": 1,
+          "warm_delta": 71097
+        }
+      ]
+    }
+  }
+}

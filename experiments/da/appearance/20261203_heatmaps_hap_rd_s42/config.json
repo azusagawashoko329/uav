@@ -1,0 +1,81 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "method": "HAP-RD",
+  "variant": "hap_rd",
+  "seed": 42,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scene_selection": "Highest stored scene test AUC across seeds 42/43/44; ties use lowest seed.",
+  "rendering": {
+    "batch_size": 32,
+    "loader_workers": 4,
+    "render_workers": 6,
+    "max_width": 960,
+    "pmin": 96.0,
+    "pmax": 99.8,
+    "threshold": 0.12,
+    "gamma": 1.8,
+    "alpha_max": 0.65,
+    "jpeg_quality": 95,
+    "calibration": "legacy",
+    "score_tolerance": 0.001
+  },
+  "scenes": {
+    "farmland": {
+      "dataset_scene": "Farmland Inspection",
+      "display_scene": "Farmland",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s42/ckpt/farmland_final.pth",
+      "checkpoint_sha256": "874d6f086abdddac38cf54a1545f04a703ad0aef3015d8cff26c7f7431f97fe3",
+      "result": "ablation/da/publication/20261117_hap_rd_s42/results/farmland.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s42/results/farmland_scores.csv",
+      "auc_percent": 99.4527524924144,
+      "candidate_auc_percent": {
+        "42": 99.4527524924144,
+        "43": 99.4029042045947,
+        "44": 99.40886432596446
+      },
+      "preview_frames": [],
+      "legacy_preview_evidence": []
+    },
+    "highway": {
+      "dataset_scene": "Highway",
+      "display_scene": "Highway",
+      "checkpoint": "ablation/da/publication/20261117_hap_rd_s42/ckpt/highway_final.pth",
+      "checkpoint_sha256": "8f5fb45eb984ca95d41da3e128045490da386ddf7187709121523d082cb5acb3",
+      "result": "ablation/da/publication/20261117_hap_rd_s42/results/highway.json",
+      "scores": "ablation/da/publication/20261117_hap_rd_s42/results/highway_scores.csv",
+      "auc_percent": 94.40404805068032,
+      "candidate_auc_percent": {
+        "42": 94.40404805068032,
+        "43": 93.7884734147459,
+        "44": 94.11462316732941
+      },
+      "preview_frames": [
+        "sequence1/test/01/166.jpg",
+        "sequence2/test/01/774.jpg",
+        "sequence3/test/01/475.jpg",
+        "sequence1/test/01/300.jpg"
+      ],
+      "legacy_preview_evidence": [
+        {
+          "frame": "sequence1/test/01/166.jpg",
+          "legacy_video_index": 166,
+          "label": 1,
+          "warm_delta": 153452
+        },
+        {
+          "frame": "sequence2/test/01/774.jpg",
+          "legacy_video_index": 2274,
+          "label": 1,
+          "warm_delta": 0
+        },
+        {
+          "frame": "sequence3/test/01/475.jpg",
+          "legacy_video_index": 2750,
+          "label": 1,
+          "warm_delta": 6457
+        }
+      ]
+    }
+  }
+}
