@@ -15,25 +15,35 @@ def now():return dt.datetime.now(dt.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 def event_json(p):return json.loads(p.read_text())
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('--manifest',type=Path,required=True)
+    ap.add_argument('--workspace',type=Path,default=ROOT,help='Store experiment outputs here while executing committed code from the source checkout')
     ap.add_argument('--resume',action='store_true');ap.add_argument('--dry-run',action='store_true');a=ap.parse_args()
-    manifest=event_json(a.manifest);base=(ROOT/manifest['base']).resolve();rid=manifest['run_id']
-    expdirs=[(ROOT/x).resolve() for x in manifest['experiments']]
+    workspace=a.workspace.resolve()
+    manifest=event_json(a.manifest);base=(workspace/manifest['base']).resolve();rid=manifest['run_id']
+    expdirs=[(workspace/x).resolve() for x in manifest['experiments']]
     inventory={}
     raw=subprocess.check_output(['nvidia-smi','--query-gpu=index,uuid,name','--format=csv,noheader'],text=True)
     for line in raw.strip().splitlines():
         g,u,n=[x.strip() for x in line.split(',')];inventory[int(g)]={'uuid':u,'name':n}
     slots=manifest['gpus']
     if len(slots)!=2 or len(set(slots))!=2 or any(g not in inventory for g in slots):raise ValueError('requires two distinct GPUs')
-    preflight=ROOT/manifest.get('preflight','ablation/da/publication/publication_preflight.json')
+    preflight=workspace/manifest.get('preflight','ablation/da/publication/publication_preflight.json')
     preflight=preflight.resolve();audit=event_json(preflight)
     if audit['status']!='passed':raise RuntimeError('preflight did not pass')
     for rel,h in audit['code_hashes'].items():
         if sha(ROOT/rel)!=h:raise RuntimeError(f'code changed after preflight: {rel}')
+    if workspace != ROOT:
+        for e in expdirs:
+            rel=e.relative_to(workspace)/'config.json'
+            if sha(workspace/rel)!=audit['code_hashes'][rel.as_posix()]:
+                raise RuntimeError(f'workspace config differs from preflight: {rel}')
+        source_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
+        if manifest.get('source_commit')!=source_commit or audit.get('source_commit')!=source_commit:
+            raise RuntimeError('manifest, preflight and source checkout commits differ')
     jobs=[];skipped=[];costs=manifest['scene_train_frames']
     for scene in sorted(SCENES,key=lambda s:-costs[s]):
         for e in expdirs:
             c=event_json(e/'config.json');m=e/'results'/f'{scene}.json';ck=e/'ckpt'/f'{scene}_final.pth'
-            job={'experiment':str(e.relative_to(ROOT)),'scene':scene,'variant':c['variant'],'seed':c['seed']}
+            job={'experiment':str(e.relative_to(workspace)),'scene':scene,'variant':c['variant'],'seed':c['seed']}
             if m.exists():
                 metric=event_json(m)
                 if metric['seed']!=c['seed'] or metric.get('epochs')!=30 or not ck.exists() or sha(ck)!=metric['checkpoint_sha256']:
@@ -67,22 +77,22 @@ def main():
         r=event_json(e/'record.json')
         if not r['runs'] or r['runs'][-1]['run_id']!=rid:
             r['runs'].append({'run_id':rid,'source_commit':manifest['source_commit'],'status':'running',
-                'seed':c['seed'],'script':'scripts/da_publication_scheduler.py','command':[sys.executable,'scripts/da_publication_scheduler.py','--manifest',str(a.manifest)],
+                'seed':c['seed'],'script':'scripts/da_publication_scheduler.py','command':[sys.executable,'scripts/da_publication_scheduler.py','--manifest',str(a.manifest),'--workspace',str(workspace)],
                 'started_at':now(),'ended_at':None,'log':f'logs/scheduler_{rid}.jsonl',
                 'data_root':c['training']['data_root'],'scene_jobs':[],'environment':{'gpus':inventory,'torch':audit['torch']}})
         r['status']='running';r['source_commit']=manifest['source_commit'];save_json(e/'record.json',r)
     def launch(g,j):
-        e=ROOT/j['experiment'];log=e/'logs'/f'{j["scene"]}.log'
+        e=workspace/j['experiment'];log=e/'logs'/f'{j["scene"]}.log'
         if log.exists() and not a.resume:raise FileExistsError(f'log exists without --resume: {log}')
-        cmd=[sys.executable,str(e/'scripts/run_scene.py'),'--scene',j['scene'],'--run-id',rid,
+        cmd=[sys.executable,str(ROOT/j['experiment']/'scripts/run_scene.py'),'--experiment',str(e),'--scene',j['scene'],'--run-id',rid,
              '--source-commit',manifest['source_commit'],'--source-hashes',str(preflight)]
         if a.resume:cmd+=['--resume']
         env={**os.environ,'CUDA_VISIBLE_DEVICES':inventory[g]['uuid'],'CUDA_DEVICE_ORDER':'PCI_BUS_ID','PYTHONUNBUFFERED':'1'}
         f=log.open('a');p=subprocess.Popen(cmd,cwd=ROOT,env=env,stdout=f,stderr=subprocess.STDOUT,stdin=subprocess.DEVNULL)
-        running[g]={'process':p,'file':f,'job':j,'log':str(log.relative_to(ROOT)),'start':now(),'t0':time.monotonic()}
-        emit('launch',**j,gpu=g,uuid=inventory[g]['uuid'],pid=p.pid,log=str(log.relative_to(ROOT)),command=cmd,remaining=len(jobs))
+        running[g]={'process':p,'file':f,'job':j,'log':str(log.relative_to(workspace)),'start':now(),'t0':time.monotonic()}
+        emit('launch',**j,gpu=g,uuid=inventory[g]['uuid'],pid=p.pid,log=str(log.relative_to(workspace)),command=cmd,remaining=len(jobs))
     def update_scene(state,rc):
-        j=state['job'];e=ROOT/j['experiment'];r=event_json(e/'record.json');entry={'scene':j['scene'],'status':'completed' if rc==0 else 'failed',
+        j=state['job'];e=workspace/j['experiment'];r=event_json(e/'record.json');entry={'scene':j['scene'],'status':'completed' if rc==0 else 'failed',
             'started_at':state['start'],'ended_at':now(),'log':state['log'],'returncode':rc}
         if rc==0:
             m=event_json(e/'results'/f'{j["scene"]}.json');entry['split_fingerprint']=m['split_fingerprint']
@@ -101,7 +111,7 @@ def main():
         save_json(e/'record.json',r)
         arts=event_json(e/'artifacts.json');items={x['path']:x for x in arts['artifacts']}
         paths=[e/'results'/f'{j["scene"]}.json',e/'results'/f'{j["scene"]}_scores.csv',e/'results'/f'{j["scene"]}_status.json',
-               ROOT/state['log'],e/'ckpt'/f'{j["scene"]}_final.pth',e/'ckpt'/f'{j["scene"]}_resume.pth']
+               workspace/state['log'],e/'ckpt'/f'{j["scene"]}_final.pth',e/'ckpt'/f'{j["scene"]}_resume.pth']
         if done:paths += [e/'results/summary.json',e/'results/summary.md']
         for p in paths:
             if not p.exists():continue

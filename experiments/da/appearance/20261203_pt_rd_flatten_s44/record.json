@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "id": "20261203_pt_rd_flatten_s44",
+  "path": "experiments/da/appearance/20261203_pt_rd_flatten_s44",
+  "dataset": "da",
+  "family": "appearance",
+  "variant": "pt_rd_flatten",
+  "status": "planned",
+  "source_commit": null,
+  "scripts": [
+    "scripts/run_scene.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "baseline": "ablation/da/publication/20261117_pt_rd_s44",
+  "publication_path": "ablation/da/publication/20261203_pt_rd_flatten_s44",
+  "limitations": [
+    "DA seven scene-specific models per seed. Seed-level metrics are macro averages over scenes.",
+    "The matched comparison changes the training loss and test score together.",
+    "Three paired seeds provide descriptive comparisons."
+  ]
+}

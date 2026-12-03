@@ -11,6 +11,7 @@ from torch.nn import functional as F
 from .bottleneck import OCBE
 from .bottleneck_depthrank_learnable import LearnableDepthRank2OCBE
 from .bottleneck_depthrank_group_learnable import GroupLearnableDepthRank2OCBE
+from .loss import loss_score
 from .student_structural import GlobalMixerBlock, LocalMixerBlock, GatedFFN
 
 SPECS = {
@@ -81,6 +82,8 @@ class PublicationDecoder(nn.Module):
         return [out[t] for t in self.spec['taps']]
 
 def model_spec(name):
+    if name == 'pt_rd_flatten':
+        name = 'pt_rd'
     if name not in SPECS: raise ValueError(f'unknown publication variant {name}')
     return deepcopy(SPECS[name])
 
@@ -102,11 +105,12 @@ def publication_match(taps, recons, name):
     """Returns B scores; training = batch mean, evaluation keeps B scores."""
     spec = model_spec(name)
     if len(taps) != len(spec['taps']) or len(recons) != len(taps): raise ValueError('tap count mismatch')
-    per = []
     for t, r in zip(taps,recons):
         if t.shape != r.shape or t.ndim != 3 or t.shape[1:] != (256,768):
             raise ValueError(f'expected Bx256x768 teacher/reconstruction, got {t.shape}, {r.shape}')
-        per.append((1-F.cosine_similarity(t,r,dim=-1)).topk(5,dim=-1).values.mean(-1))
+    if name == 'pt_rd_flatten':
+        return loss_score(taps, recons, error='flatten', aggregation='mean12')
+    per = [(1-F.cosine_similarity(t,r,dim=-1)).topk(5,dim=-1).values.mean(-1) for t,r in zip(taps,recons)]
     values = torch.stack(per,dim=1)
     if len(taps)==4: return values.mean(1)
     groups = values.reshape(values.size(0),4,3)
@@ -157,7 +161,9 @@ def architecture_guard(bn, dec, name):
             'q_groups':expected_q_groups if spec['rank2'] else None,
             'q_shared_across_groups':spec['rank2'] and expected_q_groups == 1,
             'q_init':'random_orthonormal' if spec['rank2'] else None,
-            'match':{'error':'patch_cosine','k':5,'groups':4 if len(spec['taps'])==12 else None,'alpha':spec['alpha']},
+            'match':{'error':'flatten_cosine' if name=='pt_rd_flatten' else 'patch_cosine',
+                     'k':None if name=='pt_rd_flatten' else 5,
+                     'groups':4 if len(spec['taps'])==12 else None,'alpha':spec['alpha']},
             'trainable_parameters':sum(p.numel() for p in bn.parameters())+sum(p.numel() for p in dec.parameters())}
 
 def load_historical_weights(bn, dec, payload):

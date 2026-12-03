@@ -1,11 +1,11 @@
 # 实验导航
 
-共 176 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 179 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
 | `da` | `aggregation` | 7 | [查看](#da-aggregation) |
-| `da` | `appearance` | 98 | [查看](#da-appearance) |
+| `da` | `appearance` | 101 | [查看](#da-appearance) |
 | `da` | `audit` | 9 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
 | `da` | `boundary` | 30 | [查看](#da-boundary) |
@@ -117,6 +117,9 @@
 | [20261203_heatmaps_pt_rd_s42](da/appearance/20261203_heatmaps_pt_rd_s42/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s42/results/summary.md) | 1 |  |
 | [20261203_heatmaps_pt_rd_s43](da/appearance/20261203_heatmaps_pt_rd_s43/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s43/results/summary.md) | 1 |  |
 | [20261203_heatmaps_pt_rd_s44](da/appearance/20261203_heatmaps_pt_rd_s44/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s44/results/summary.md) | 1 |  |
+| [20261203_pt_rd_flatten_s42](da/appearance/20261203_pt_rd_flatten_s42/README.md) | `planned` | 未生成 | 2 |  |
+| [20261203_pt_rd_flatten_s43](da/appearance/20261203_pt_rd_flatten_s43/README.md) | `planned` | 未生成 | 1 |  |
+| [20261203_pt_rd_flatten_s44](da/appearance/20261203_pt_rd_flatten_s44/README.md) | `planned` | 未生成 | 1 |  |
 | [ablations](da/appearance/ablations/RECORD.md) | `unknown` | 未找到 | 1 | 0 |
 | [202606_code_dim16_all_scenes](da/appearance/codedim/202606_code_dim16_all_scenes/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/202606_code_dim16_all_scenes/results.csv) | 1 | 7 |
 | [cd128](da/appearance/codedim/cd128/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/cd128/results.csv) | 1 | 1 |

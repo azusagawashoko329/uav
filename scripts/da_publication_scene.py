@@ -110,6 +110,8 @@ def main(default_experiment=None):
               'data_root':c['training']['data_root'],'cuda':torch.cuda.get_device_name(device),
               'environment':{'python':sys.version,'torch':torch.__version__,'cuda':torch.version.cuda},
               'match':'publication_match train=batch mean; test=per-frame score','code_hashes':code_hashes}
+    if name == 'pt_rd_flatten':
+        metadata['match'] += '; flatten cosine per tap, mean over four taps'
     start_epoch=0;last_loss=None
     if a.resume and progress.exists():
         state=torch.load(progress,map_location='cpu',weights_only=False)
