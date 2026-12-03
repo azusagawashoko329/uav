@@ -6,7 +6,17 @@
 
 [PT-RD w/o Top-K 三种子补充消融](pt_rd_flatten/README.md) 使用相同论文基线结构，训练目标与测试评分均改用整图余弦距离。
 
-## 完成结果（2026-11-19）
+## 当前 HAP-RD-Lite（独立 Q）
+
+论文使用四个独立的 `2×3 Q_g`，可训练参数为 3,761,240。三个种子的实验副本包含逐帧分数、日志和最终权重，训练来源见各自记录。[三种子汇总](lite_per_q_summary.md)
+
+| Seed | 正式独立 Q | 共享 Q 历史归档 |
+|---:|---|---|
+| 42 | [20261126_hap_rd_lite_s42](20261126_hap_rd_lite_s42/README.md) | [20261117_hap_rd_lite_s42_legacy](20261117_hap_rd_lite_s42_legacy/README.md) |
+| 43 | [20261126_hap_rd_lite_s43](20261126_hap_rd_lite_s43/README.md) | [20261117_hap_rd_lite_s43_legacy](20261117_hap_rd_lite_s43_legacy/README.md) |
+| 44 | [20261126_hap_rd_lite_s44](20261126_hap_rd_lite_s44/README.md) | [20261117_hap_rd_lite_s44_legacy](20261117_hap_rd_lite_s44_legacy/README.md) |
+
+## 2026-11-19 历史消融链
 
 24 个实验、168 个场景结果已齐全；119 个新任务完成，49 个结果复用，无失败。
 
@@ -25,7 +35,7 @@
 | HAP-RD | LLLG + gate ratio2 | 12 / 12 | 768 | 512 | 无 | 0.5 | 30,248,000 | 42/43/44 | 0 |
 | F1 | LLLG + gate ratio2 | 12 / 12 | 192 | 512 | 无 | 0.5 | 7,718,336 | — | 3 |
 | F2 | LLLG + gate ratio2 | 12 / 12 | 192 | 128 | 无 | 0.5 | 4,154,432 | — | 3 |
-| HAP-RD-Lite | LLLG + gate ratio2 | 12 / 12 | 192 | 128 | 共享可学习2×3 Q | 0.5 | 3,761,222 | — | 3 |
+| HAP-RD-Lite（共享 Q，legacy） | LLLG + gate ratio2 | 12 / 12 | 192 | 128 | 共享可学习2×3 Q | 0.5 | 3,761,222 | — | 3 |
 
 共24个实验，7个复制复用、17个从头训练；七场景对应49个复用结果、119个新训练任务，整条链最终应有168个场景结果。
 

@@ -19,7 +19,7 @@
 
 | 数据集 | 历史实验 | Q形状 | 参数量 | 状态 |
 |---|---|---:|---:|---|
-| DA | `ablation/da/publication/20261117_hap_rd_lite_s42/s43/s44` | `2×3`，四组共用 | 3,761,222 | 历史正式共享-Q |
+| DA | `ablation/da/publication/20261117_hap_rd_lite_s{42,43,44}_legacy` | `2×3`，四组共用 | 3,761,222 | 历史正式共享-Q |
 | UIT | `experiments/uit/appearance/20261120_formal_lllg_hap_rd_lite_s42/s43/s44` | `2×3`，四组共用 | 3,761,222 | 历史正式共享-Q |
 
 这些目录中的配置、source commit、checkpoint、日志和指标保持不变。引用它们时应注明“shared-Q historical run”。
@@ -28,7 +28,7 @@
 
 | 数据集 | 实验 | Q形状 | 参数量 | 状态 |
 |---|---|---:|---:|---|
-| DA | `experiments/da/appearance/20261126_podp_q_per_group_s42/s43/s44` | `4×2×3` | 3,761,240 | 已完成 |
+| DA | `experiments/da/appearance/20261126_podp_q_per_group_s{42,43,44}` | `4×2×3` | 3,761,240 | 已完成，论文副本见 [DA publication](../ablation/da/publication/lite_per_q_summary.md) |
 | UIT | `experiments/uit/appearance/20261127_formal_lllg_hap_rd_lite_per_q_s42/s43/s44` | `4×2×3` | 3,761,240 | 已完成 |
 
 新旧结果不得按同一 variant 混合汇总。DA 和 UIT 的共享-Q与独立-Q配对分析分别保存在各自实验目录中。

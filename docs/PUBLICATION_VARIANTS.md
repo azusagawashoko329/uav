@@ -127,7 +127,7 @@ B、C、D、F1、F2作为非正式论文模型的过程消融版本保存，完�
 
 ## DA 三种子完成汇总（2026-11-19）
 
-[完整分析及矩阵](../ablation/da/publication/summary.md)：24 个实验、168 个场景结果完成并复核。HAP-RD 的宏平均 AUC 为 85.6552±0.2803%，HAP-RD-Lite 为 84.0755±0.1740%，PT-RD 为 84.8582±0.2730%（三个种子的均值及样本标准差）。过程消融的结果是架构证据，不改变上述模型定义。C→D 的 LAGA 在标准 Transformer 模板上未表现出稳定增益，不能宣称各步都改善。
+[历史消融链](../ablation/da/publication/summary.md)：24 个实验、168 个场景结果完成并复核。HAP-RD 的宏平均 AUC 为 85.6552±0.2803%，共享 Q Lite 为 84.0755±0.1740%，PT-RD 为 84.8582±0.2730%（三个种子的均值及样本标准差）。[当前独立 Q Lite](../ablation/da/publication/lite_per_q_summary.md) 的宏平均 AUC 为 83.9501±0.3000%。C→D 的 LAGA 在标准 Transformer 模板上未表现出稳定增益。
 
 ## LAGA 补充证据（2026-11-19）
 

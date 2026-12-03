@@ -234,4 +234,6 @@
 
 DA 热力图及配套视频位于 `Visualization/da/<模型>/heatmap/`，见 [输出说明](../Visualization/README.md)。
 
+DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication 索引](../ablation/da/publication/lite_per_q_summary.md)。
+
 旧路径请查 [迁移表](../docs/MIGRATION_MAP.csv)；跨分支历史见 [历史索引](../docs/LEGACY_EXPERIMENTS.md)。

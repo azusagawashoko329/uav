@@ -1,0 +1,119 @@
+{
+  "schema_version": 2,
+  "id": "20261126_hap_rd_lite_s44",
+  "path": "ablation/da/publication/20261126_hap_rd_lite_s44",
+  "dataset": "da",
+  "family": "appearance",
+  "status": "completed",
+  "source_commit": "7756e25e98869910e3af02274124e8a55de34eed",
+  "variant": "hap_rd_lite_q4",
+  "scripts": [
+    "scripts/run_scene.py"
+  ],
+  "runs": [
+    {
+      "run_id": "20261126T093800Z_da_podp_q_per_group_s42_s43_s44",
+      "source_commit": "6cc1fe2add3dc7dad05d752c465bc444fea99da0",
+      "status": "completed",
+      "seed": 44,
+      "script": "scripts/da_publication_scheduler.py",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "scripts/da_publication_scheduler.py",
+        "--manifest",
+        "experiments/da/appearance/20261126_podp_q_per_group_s42/run_manifest.json"
+      ],
+      "started_at": "20261126T100622Z",
+      "ended_at": "20261126T155013Z",
+      "log": "logs/scheduler_20261126T093800Z_da_podp_q_per_group_s42_s43_s44.jsonl",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "scene_jobs": [
+        {
+          "scene": "crossroads",
+          "status": "completed",
+          "started_at": "20261126T105442Z",
+          "ended_at": "20261126T114026Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/crossroads.log",
+          "returncode": 0,
+          "split_fingerprint": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238",
+          "checkpoint_sha256": "e479a4d39435f46fd2f62cfec75757d48df7cf3361e856b7f9f817f12d55c44c"
+        },
+        {
+          "scene": "farmland",
+          "status": "completed",
+          "started_at": "20261126T120951Z",
+          "ended_at": "20261126T123758Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/farmland.log",
+          "returncode": 0,
+          "split_fingerprint": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3",
+          "checkpoint_sha256": "7a74a7b1f602bdef3bfb7cd5bf4db245eea9521783725669ca9a0bcdd6e7b257"
+        },
+        {
+          "scene": "highway",
+          "status": "completed",
+          "started_at": "20261126T131256Z",
+          "ended_at": "20261126T141328Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/highway.log",
+          "returncode": 0,
+          "split_fingerprint": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+          "checkpoint_sha256": "078993c0e11da9d6266a9f206a9f537055a6fb44c80390a6b98e44a4ae273485"
+        },
+        {
+          "scene": "bike",
+          "status": "completed",
+          "started_at": "20261126T141328Z",
+          "ended_at": "20261126T145715Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/bike.log",
+          "returncode": 0,
+          "split_fingerprint": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
+          "checkpoint_sha256": "36b146860e417e54c35748cce8875201bc41bdc670574b54b969f3708740cbe7"
+        },
+        {
+          "scene": "vehicle",
+          "status": "completed",
+          "started_at": "20261126T152133Z",
+          "ended_at": "20261126T153634Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/vehicle.log",
+          "returncode": 0,
+          "split_fingerprint": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+          "checkpoint_sha256": "9528b7345bf5acb78e6dd835ab68fcab55aef5d664441133c020c611b4553aad"
+        },
+        {
+          "scene": "solar",
+          "status": "completed",
+          "started_at": "20261126T153628Z",
+          "ended_at": "20261126T154547Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/solar.log",
+          "returncode": 0,
+          "split_fingerprint": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+          "checkpoint_sha256": "346035d9e101ffbe98b914ec7a05b307a3b3adafe3c2b7808e74279df5e54d57"
+        },
+        {
+          "scene": "railway",
+          "status": "completed",
+          "started_at": "20261126T154547Z",
+          "ended_at": "20261126T155013Z",
+          "log": "experiments/da/appearance/20261126_podp_q_per_group_s44/logs/railway.log",
+          "returncode": 0,
+          "split_fingerprint": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+          "checkpoint_sha256": "296cb51a97987d9eaad11b51d4e2f2d744f0f5688d992f6c1446f14fbc01be82"
+        }
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1"
+      }
+    }
+  ],
+  "result_summary": "results/summary.md",
+  "limitations": [
+    "DA七场景分别训练独立模型，每个seed对应七个独立场景任务。",
+    "唯一结构变化是PODP从四组共享一个2x3 Q改为四组各自一个2x3 Q，新增18个可学习标量。",
+    "每个Q以seeded random orthonormal初始化，并在前向Gram-Schmidt中保持行正交。",
+    "训练与HAP-RD-Lite基线保持30 epoch、数据划分、损失、匹配和评测口径一致。"
+  ],
+  "publication_role": "formal_per_group_q",
+  "source_experiment_id": "20261126_podp_q_per_group_s44",
+  "reused_from": "experiments/da/appearance/20261126_podp_q_per_group_s44"
+}
