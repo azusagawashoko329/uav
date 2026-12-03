@@ -217,6 +217,75 @@
         "opencv": "4.8.1"
       },
       "split_fingerprint": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825"
+    },
+    {
+      "run_id": "20261203T084723Z_media",
+      "status": "completed",
+      "phase": "media",
+      "source_commit": "6c1d0b3515bcd744b481ee4dc9182d3d1252450a",
+      "seed": 42,
+      "script": "scripts/assemble_da_heatmap_media.py",
+      "started_at": "2026-12-03T08:48:35.266584+00:00",
+      "ended_at": "2026-12-03T09:14:22.803435+00:00",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "test_split_fingerprints": {
+        "Bike": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab",
+        "Crossroads": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829",
+        "Railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825"
+      },
+      "input_index": "Visualization/da_index.csv",
+      "settings": {
+        "fps": 15,
+        "gif_max_width": 480
+      },
+      "environment": {
+        "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+        "ffmpeg": "ffmpeg version n9.0.2-17-g2a571b6068-20260930 Copyright (c) 2000-2026 the FFmpeg developers",
+        "ffmpeg_sha256": "0d709a0bed1a43f24cd2c420878c63afea4580671b6949ad19ed124572f3bc3d"
+      },
+      "command": [
+        "/home/lyx/miniconda3/bin/python",
+        "/tmp/uav-da-media-source/scripts/assemble_da_heatmap_media.py",
+        "--workspace",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--ffmpeg",
+        "/tmp/uav-heatmap-media-tools/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+        "--run-id",
+        "20261203T084723Z_media",
+        "--workers",
+        "10"
+      ],
+      "log": "logs/media_20261203T084723Z_media.jsonl",
+      "outputs": [
+        "visualizations/20261203T084723Z_media/Bike/sequence1/01/Bike_s101.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/01/Bike_s101.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/02/Bike_s102.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/02/Bike_s102.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/03/Bike_s103.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/03/Bike_s103.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/04/Bike_s104.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/04/Bike_s104.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/05/Bike_s105.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/05/Bike_s105.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/06/Bike_s106.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/06/Bike_s106.gif",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/07/Bike_s107.mp4",
+        "visualizations/20261203T084723Z_media/Bike/sequence1/07/Bike_s107.gif",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence1/01/Crossroads_s101.mp4",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence1/01/Crossroads_s101.gif",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence2/01/Crossroads_s201.mp4",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence2/01/Crossroads_s201.gif",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/01/Crossroads_s301.mp4",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/01/Crossroads_s301.gif",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/02/Crossroads_s302.mp4",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/02/Crossroads_s302.gif",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/03/Crossroads_s303.mp4",
+        "visualizations/20261203T084723Z_media/Crossroads/sequence3/03/Crossroads_s303.gif",
+        "visualizations/20261203T084723Z_media/Railway/sequence1/01/Railway_s101.mp4",
+        "visualizations/20261203T084723Z_media/Railway/sequence1/01/Railway_s101.gif"
+      ],
+      "notes": "Post-processing of existing full test heatmap JPGs in numeric order."
     }
   ],
   "result_summary": "results/summary.md",

@@ -217,6 +217,65 @@
         "opencv": "4.8.1"
       },
       "split_fingerprint": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2"
+    },
+    {
+      "run_id": "20261203T084723Z_media",
+      "status": "completed",
+      "phase": "media",
+      "source_commit": "6c1d0b3515bcd744b481ee4dc9182d3d1252450a",
+      "seed": 44,
+      "script": "scripts/assemble_da_heatmap_media.py",
+      "started_at": "2026-12-03T09:00:47.403360+00:00",
+      "ended_at": "2026-12-03T09:14:08.881027+00:00",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "test_split_fingerprints": {
+        "Highway": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+        "Solar": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+        "Vehicle": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2"
+      },
+      "input_index": "Visualization/da_index.csv",
+      "settings": {
+        "fps": 15,
+        "gif_max_width": 480
+      },
+      "environment": {
+        "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:09:02) [GCC 11.2.0]",
+        "ffmpeg": "ffmpeg version n9.0.2-17-g2a571b6068-20260930 Copyright (c) 2000-2026 the FFmpeg developers",
+        "ffmpeg_sha256": "0d709a0bed1a43f24cd2c420878c63afea4580671b6949ad19ed124572f3bc3d"
+      },
+      "command": [
+        "/home/lyx/miniconda3/bin/python",
+        "/tmp/uav-da-media-source/scripts/assemble_da_heatmap_media.py",
+        "--workspace",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--ffmpeg",
+        "/tmp/uav-heatmap-media-tools/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+        "--run-id",
+        "20261203T084723Z_media",
+        "--workers",
+        "10"
+      ],
+      "log": "logs/media_20261203T084723Z_media.jsonl",
+      "outputs": [
+        "visualizations/20261203T084723Z_media/Highway/sequence1/01/Highway_s101.mp4",
+        "visualizations/20261203T084723Z_media/Highway/sequence1/01/Highway_s101.gif",
+        "visualizations/20261203T084723Z_media/Highway/sequence2/01/Highway_s201.mp4",
+        "visualizations/20261203T084723Z_media/Highway/sequence2/01/Highway_s201.gif",
+        "visualizations/20261203T084723Z_media/Highway/sequence3/01/Highway_s301.mp4",
+        "visualizations/20261203T084723Z_media/Highway/sequence3/01/Highway_s301.gif",
+        "visualizations/20261203T084723Z_media/Solar/sequence1/01/Solar_s101.mp4",
+        "visualizations/20261203T084723Z_media/Solar/sequence1/01/Solar_s101.gif",
+        "visualizations/20261203T084723Z_media/Solar/sequence1/02/Solar_s102.mp4",
+        "visualizations/20261203T084723Z_media/Solar/sequence1/02/Solar_s102.gif",
+        "visualizations/20261203T084723Z_media/Solar/sequence2/01/Solar_s201.mp4",
+        "visualizations/20261203T084723Z_media/Solar/sequence2/01/Solar_s201.gif",
+        "visualizations/20261203T084723Z_media/Vehicle/sequence1/01/Vehicle_s101.mp4",
+        "visualizations/20261203T084723Z_media/Vehicle/sequence1/01/Vehicle_s101.gif",
+        "visualizations/20261203T084723Z_media/Vehicle/sequence2/01/Vehicle_s201.mp4",
+        "visualizations/20261203T084723Z_media/Vehicle/sequence2/01/Vehicle_s201.gif"
+      ],
+      "notes": "Post-processing of existing full test heatmap JPGs in numeric order."
     }
   ],
   "result_summary": "results/summary.md",
