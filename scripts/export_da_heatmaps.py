@@ -19,7 +19,7 @@ def export_report(path):
     task = config["scenes"][report["scene"]]
     rendering = report["renderings"][config["rendering"]["calibration"]]
     source = Path(report["output"])
-    destination = OUTPUT / config["method"] / task["display_scene"]
+    destination = OUTPUT / config["method"] / "heatmap" / task["display_scene"]
     dataset = Path(config["data_root"]) / task["dataset_scene"]
     videos = {
         f"{p.parents[1].name}/{p.name}": p for p in dataset.glob("sequence*/test/*") if p.is_dir()
