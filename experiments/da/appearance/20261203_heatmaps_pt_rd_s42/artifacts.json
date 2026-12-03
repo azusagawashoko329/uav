@@ -1,4 +1,221 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/farmland_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_farmland.log",
+      "size_bytes": 389,
+      "sha256": "b355b9be5decab69ff5d49fa550a323fcaa1718dfaaa8fb1eb68577063b62d26",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/farmland_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/farmland_20261203T081905Z_full_farmland.json",
+      "size_bytes": 1693,
+      "sha256": "8d3f717dac7a23bb45e8be822b812f50382ac2e7dea5f81ebbd8346171d87fd5",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/farmland_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_farmland/Farmland/sequence1/01",
+      "storage": "local",
+      "size_bytes": 495275808,
+      "sha256": "fdb212df9872e4b71225e574d0eba7573be8f09f06a9a11e8ee117d6fbc1fe22",
+      "frames": 2387,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Farmland/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_solar.log",
+      "size_bytes": 387,
+      "sha256": "e54e73df0d6d3c8097d26e733a5da159e45eb789ca53d6326c979fb3597981cf",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/solar_20261203T081905Z_full_solar.json",
+      "size_bytes": 2130,
+      "sha256": "d0cccc9ec05eabb289f2f398af6388665c3b6c7561830d8c8ac776dbcbe7b22b",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence1/01",
+      "storage": "local",
+      "size_bytes": 100717354,
+      "sha256": "c8b831a7c5128be3b55369967ed2d69d05ed14d0b8833613069acff8b19f591b",
+      "frames": 772,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Solar/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence1/02",
+      "storage": "local",
+      "size_bytes": 101421218,
+      "sha256": "99eb100247d0c7fbf25a79556b57c237d0f3e032268f454b47e373f944675a46",
+      "frames": 772,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Solar/sequence1/02",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence2/01",
+      "storage": "local",
+      "size_bytes": 375701882,
+      "sha256": "4e635983a30618fd00aa128705aa0a59dbbfed6492e91c1caa812888a1a01c15",
+      "frames": 906,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Solar/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_vehicle.log",
+      "size_bytes": 407,
+      "sha256": "3c5eb89168de5e8c5094adf59fb4a7cd4928bfbb2b0f21c8a8d8f11b42656def",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/vehicle_20261203T081905Z_full_vehicle.json",
+      "size_bytes": 1906,
+      "sha256": "e6292ff912ee074bffdc0b2f2bc3fb0e0d9f29269522ef0212edf7d49affcbc3",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence1/01",
+      "storage": "local",
+      "size_bytes": 90824972,
+      "sha256": "0b833e69d0e206d8d27510495afe530ac72e7dc81d5bd28728672f66a76a2849",
+      "frames": 923,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Vehicle/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence2/01",
+      "storage": "local",
+      "size_bytes": 383907753,
+      "sha256": "388f2b3ce525fbf7a6c6b53ecfea4b5493dbb9909be011d0796e875ef8115f9b",
+      "frames": 1710,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Vehicle/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    }
+  ]
 }

@@ -1,4 +1,371 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081636Z_preview_railway.log",
+      "size_bytes": 428,
+      "sha256": "fb79ae6596b5d12f26027d7943cad22d32e0b1d5a364c737fb15fed051d61ee7",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/railway_20261203T081636Z_preview_railway.json",
+      "size_bytes": 2138,
+      "sha256": "843d362f7cd7740771f79ac3a929402d91869256c2fe4c136a3fa78c4a2a7bb1",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_railway/Railway/legacy/sequence1/01",
+      "storage": "local",
+      "size_bytes": 420703,
+      "sha256": "849d3810a2c71d8f58492f430c90ef88144fd6166d8ab7e95fb6e6432fdca882",
+      "frames": 3,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_railway/Railway/smoothed/sequence1/01",
+      "storage": "local",
+      "size_bytes": 420481,
+      "sha256": "a91885a2c2ee6bd035450bb3397aec87edb289bafa38c682908b0336db9b86d8",
+      "frames": 3,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_bike.log",
+      "size_bytes": 748,
+      "sha256": "3202cfe25df70f7c4699b746cfb7aea6cf37d80c41c4d5caec2142463b3c87a5",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/bike_20261203T081905Z_full_bike.json",
+      "size_bytes": 3051,
+      "sha256": "423b4addd26c68abffb1a59bec2cc49fc8d3da3cb01f300801131425f2fce6c8",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/01",
+      "storage": "local",
+      "size_bytes": 171592010,
+      "sha256": "3d930216c3012792046394e17790bdfe28c394459d22586e2ebf7926e4427ca3",
+      "frames": 1200,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/02",
+      "storage": "local",
+      "size_bytes": 323214790,
+      "sha256": "a765b2346e5763b168eef38574f9ad6b97c58a4c24474ab0e6b2062470816982",
+      "frames": 2250,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/02",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/03",
+      "storage": "local",
+      "size_bytes": 262697942,
+      "sha256": "c8f9513007031cda02b24202eeaddc197dc5325fe84595a9d20f93a9f2b3985b",
+      "frames": 1800,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/03",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/04",
+      "storage": "local",
+      "size_bytes": 863455459,
+      "sha256": "64ff49dcdb25ddebc14b6f7ee6357a082e9964d24c9c00d9f7365d745529ae49",
+      "frames": 5700,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/04",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/05",
+      "storage": "local",
+      "size_bytes": 538726429,
+      "sha256": "9d77a5edee8734528abcb6c4a1bcfec9cac1f579369dc047b1998e7ae2d64022",
+      "frames": 3600,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/05",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/06",
+      "storage": "local",
+      "size_bytes": 348717438,
+      "sha256": "80130785de463d1b5deba406ad0a7db26d9534d3a5f1955c6a4a9007a9e0f632",
+      "frames": 2400,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/06",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_bike",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/bike_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_bike/Bike/sequence1/07",
+      "storage": "local",
+      "size_bytes": 212046753,
+      "sha256": "d1f15b9b656793d5e974a63c8fc25ea0310a49bcc39a5794a6f7ee4c2616d89e",
+      "frames": 1477,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Bike/sequence1/07",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_railway.log",
+      "size_bytes": 358,
+      "sha256": "150dd3661ffe2fc5d07ec95959b8e5aa760dfe63583bc92037fa0b29bcdc063e",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/railway_20261203T081905Z_full_railway.json",
+      "size_bytes": 1669,
+      "sha256": "1857dcc7e2e1209db74d50ee1e36060b439ed7542fadf5091a7ca667414a4c9a",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_railway",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/railway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_railway/Railway/sequence1/01",
+      "storage": "local",
+      "size_bytes": 124493556,
+      "sha256": "b4bd8e187d58d2a5143e5d2ff03bd6c209fd0d6e9205465b925e2d0053a2c8e9",
+      "frames": 882,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Railway/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_vehicle.log",
+      "size_bytes": 395,
+      "sha256": "c97be6dc05892d8c6db64d9448494613cec07ccf0e1c609f7b5ff1b462d7418e",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/vehicle_20261203T081905Z_full_vehicle.json",
+      "size_bytes": 1896,
+      "sha256": "b41b3a51dc8ada7cf73ce07f86745d12ec901572fcdcfe11f945f147a402e060",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence1/01",
+      "storage": "local",
+      "size_bytes": 90816017,
+      "sha256": "0fab21c8afdf145737b5118d1137aa66eaeb9c9640234d1afafd30fff924d630",
+      "frames": 923,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Vehicle/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "ablation/da/publication/20261117_hap_rd_s43/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle.json",
+        "ablation/da/publication/20261117_hap_rd_s43/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence2/01",
+      "storage": "local",
+      "size_bytes": 383894722,
+      "sha256": "80a868c0e6283e433292974658403748dd99e1ecdde2d60e84cffe4098dcf500",
+      "frames": 1710,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD/Vehicle/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    }
+  ]
 }

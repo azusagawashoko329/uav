@@ -1,0 +1,51 @@
+{
+  "method": "PT-RD",
+  "variant": "pt_rd",
+  "scene": "vehicle",
+  "seed": 42,
+  "run_id": "20261203T081905Z_full_vehicle",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+  "checkpoint_sha256": "2c8ebe24af966b75f6a8a82ba9036ff731787efd24591da4922d48105aa925fe",
+  "evaluation": "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+  "evaluation_auc_percent": 60.24650503349472,
+  "evaluation_max_score_delta": 5.960464477539063e-08,
+  "evaluation_split_fingerprint": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+  "test_split_fingerprint": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 2633,
+  "rendered_frames": 2633,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s42/visualizations/20261203T081905Z_full_vehicle/Vehicle",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.19776118874549864,
+        0.25113371580839144
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 923,
+          "size_bytes": 90824972,
+          "max_warm_fraction": 0.10677001953125,
+          "sha256": "0b833e69d0e206d8d27510495afe530ac72e7dc81d5bd28728672f66a76a2849"
+        },
+        "sequence2/01": {
+          "frames": 1710,
+          "size_bytes": 383907753,
+          "max_warm_fraction": 0.0,
+          "sha256": "388f2b3ce525fbf7a6c6b53ecfea4b5493dbb9909be011d0796e875ef8115f9b"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation",
+    "opencv": "4.8.1"
+  }
+}

@@ -4,7 +4,7 @@
   "path": "experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44",
   "dataset": "da",
   "family": "appearance",
-  "status": "running",
+  "status": "completed",
   "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
   "scripts": [
     "scripts/render.py"
@@ -47,10 +47,179 @@
       "gpu_index": 1,
       "started_at": "20261203T081652Z",
       "ended_at": "20261203T081707Z",
-      "returncode": 0
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081636Z_preview_highway.log",
+        "results/highway_20261203T081636Z_preview_highway.json",
+        "visualizations/20261203T081636Z_preview_highway/Highway"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7"
+    },
+    {
+      "run_id": "20261203T081905Z_full_highway",
+      "status": "completed",
+      "phase": "full",
+      "scene": "highway",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_highway.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/scripts/render.py",
+        "--scene",
+        "highway",
+        "--run-id",
+        "20261203T081905Z_full_highway",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/highway_20261203T081905Z_full_highway.json",
+      "gpu_index": 0,
+      "started_at": "20261203T083040Z",
+      "ended_at": "20261203T083150Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_highway.log",
+        "results/highway_20261203T081905Z_full_highway.json",
+        "visualizations/20261203T081905Z_full_highway/Highway"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7"
+    },
+    {
+      "run_id": "20261203T081905Z_full_solar",
+      "status": "completed",
+      "phase": "full",
+      "scene": "solar",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_solar.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/scripts/render.py",
+        "--scene",
+        "solar",
+        "--run-id",
+        "20261203T081905Z_full_solar",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/solar_20261203T081905Z_full_solar.json",
+      "gpu_index": 0,
+      "started_at": "20261203T083408Z",
+      "ended_at": "20261203T083536Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_solar.log",
+        "results/solar_20261203T081905Z_full_solar.json",
+        "visualizations/20261203T081905Z_full_solar/Solar"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2"
+    },
+    {
+      "run_id": "20261203T081905Z_full_vehicle",
+      "status": "completed",
+      "phase": "full",
+      "scene": "vehicle",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/vehicle_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_vehicle.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/scripts/render.py",
+        "--scene",
+        "vehicle",
+        "--run-id",
+        "20261203T081905Z_full_vehicle",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/vehicle_20261203T081905Z_full_vehicle.json",
+      "gpu_index": 1,
+      "started_at": "20261203T083107Z",
+      "ended_at": "20261203T083209Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_vehicle.log",
+        "results/vehicle_20261203T081905Z_full_vehicle.json",
+        "visualizations/20261203T081905Z_full_vehicle/Vehicle"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2"
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.md",
   "limitations": [
     "The exact historical handpicked frame list has not been recovered. Preview candidates are attributed to the surviving RD videos and one label-0 control.",
     "The visualization uses scene-specific color limits. Heatmap colors do not compare absolute reconstruction errors across models or scenes.",

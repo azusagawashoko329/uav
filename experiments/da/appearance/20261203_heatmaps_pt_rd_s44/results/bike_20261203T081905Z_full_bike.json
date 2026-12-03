@@ -1,0 +1,81 @@
+{
+  "method": "PT-RD",
+  "variant": "pt_rd",
+  "scene": "bike",
+  "seed": 44,
+  "run_id": "20261203T081905Z_full_bike",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_pt_rd_s44/ckpt/bike_final.pth",
+  "checkpoint_sha256": "47a8cec8a7fd95fede89886cb4557e4e973832c554404039c7dacd5e84d2d537",
+  "evaluation": "ablation/da/publication/20261117_pt_rd_s44/results/bike.json",
+  "evaluation_auc_percent": 98.0915154119607,
+  "evaluation_max_score_delta": 1.0658055543899536e-05,
+  "evaluation_split_fingerprint": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
+  "test_split_fingerprint": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 18427,
+  "rendered_frames": 18427,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s44/visualizations/20261203T081905Z_full_bike/Bike",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.049382547140121344,
+        0.21698906221985687
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 1200,
+          "size_bytes": 171588578,
+          "max_warm_fraction": 0.04203369140625,
+          "sha256": "73f95f93258304e12dd641de2ccf99f366c810a5a583f7d4e1812da6505792fa"
+        },
+        "sequence1/02": {
+          "frames": 2250,
+          "size_bytes": 323208723,
+          "max_warm_fraction": 0.0012841796875,
+          "sha256": "37322d2da03930cb71cfef051019c2f23ecbe889e1fe4e0522069aca19dca7d2"
+        },
+        "sequence1/03": {
+          "frames": 1800,
+          "size_bytes": 262699853,
+          "max_warm_fraction": 0.0,
+          "sha256": "b599a9d41a7d320e0c7508327811a4dfdd73d77213c61eba1bf7fdfb25bd605e"
+        },
+        "sequence1/04": {
+          "frames": 5700,
+          "size_bytes": 863416173,
+          "max_warm_fraction": 0.01014404296875,
+          "sha256": "9695f309e3d10ae182877870d97f671c8b920d114eb92b7f5aadd0848f6bc46b"
+        },
+        "sequence1/05": {
+          "frames": 3600,
+          "size_bytes": 538749184,
+          "max_warm_fraction": 0.0507275390625,
+          "sha256": "9445fe63effea5e5cb0f4ab449ac5cd311d6394bf88e95916abe5e9b4df4e93d"
+        },
+        "sequence1/06": {
+          "frames": 2400,
+          "size_bytes": 348696880,
+          "max_warm_fraction": 0.0,
+          "sha256": "c2d22044096a4dbb30dffd97e819c96c6abf2f68c7206a4a79bd82e3ef3cfc2f"
+        },
+        "sequence1/07": {
+          "frames": 1477,
+          "size_bytes": 212058048,
+          "max_warm_fraction": 0.04140380859375,
+          "sha256": "682e5a5ba5c08ad41a0d54a4dbedbb0e755c271eadf227f0e9d8037204a107b1"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000",
+    "opencv": "4.8.1"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "method": "PT-RD",
+  "variant": "pt_rd",
+  "scene": "highway",
+  "seed": 43,
+  "run_id": "20261203T081905Z_full_highway",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+  "checkpoint_sha256": "e6c7b470e5f22a048df4a6f4f42c9697375f0a08083706796c3710a9703d2d78",
+  "evaluation": "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+  "evaluation_auc_percent": 93.58622678819366,
+  "evaluation_max_score_delta": 1.93864107131958e-05,
+  "evaluation_split_fingerprint": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+  "test_split_fingerprint": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 2820,
+  "rendered_frames": 2820,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s43/visualizations/20261203T081905Z_full_highway/Highway",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.12664476156234739,
+        0.21517993670702013
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 1500,
+          "size_bytes": 194612477,
+          "max_warm_fraction": 0.0331298828125,
+          "sha256": "5bdadb84d00c22b9b14650a7db5b2ba7e78ade7ff0283a28e65bae66c38a3915"
+        },
+        "sequence2/01": {
+          "frames": 775,
+          "size_bytes": 121982108,
+          "max_warm_fraction": 0.0,
+          "sha256": "9b5c6c86b218f5a8f66e00a4636571513c9e115f772256a5830e47061d8d241d"
+        },
+        "sequence3/01": {
+          "frames": 545,
+          "size_bytes": 47918546,
+          "max_warm_fraction": 0.0278125,
+          "sha256": "20fdd75c269632c54a34a743034e16daaba4aba5976dc0c598be0c6505a8ee80"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000",
+    "opencv": "4.8.1"
+  }
+}

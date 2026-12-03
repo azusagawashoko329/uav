@@ -1,0 +1,57 @@
+{
+  "method": "PT-RD",
+  "variant": "pt_rd",
+  "scene": "solar",
+  "seed": 42,
+  "run_id": "20261203T081905Z_full_solar",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+  "checkpoint_sha256": "a15a82d3ec5c1008a134566115764f5e12c79ab870c295136f292c54a8292de7",
+  "evaluation": "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+  "evaluation_auc_percent": 87.13682360395268,
+  "evaluation_max_score_delta": 1.6063451766967773e-05,
+  "evaluation_split_fingerprint": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+  "test_split_fingerprint": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 2450,
+  "rendered_frames": 2450,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s42/visualizations/20261203T081905Z_full_solar/Solar",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.12320383429527282,
+        0.19059787690639496
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 772,
+          "size_bytes": 100717354,
+          "max_warm_fraction": 0.0206103515625,
+          "sha256": "c8b831a7c5128be3b55369967ed2d69d05ed14d0b8833613069acff8b19f591b"
+        },
+        "sequence1/02": {
+          "frames": 772,
+          "size_bytes": 101421218,
+          "max_warm_fraction": 0.02512451171875,
+          "sha256": "99eb100247d0c7fbf25a79556b57c237d0f3e032268f454b47e373f944675a46"
+        },
+        "sequence2/01": {
+          "frames": 906,
+          "size_bytes": 375701882,
+          "max_warm_fraction": 0.019108072916666666,
+          "sha256": "4e635983a30618fd00aa128705aa0a59dbbfed6492e91c1caa812888a1a01c15"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000",
+    "opencv": "4.8.1"
+  }
+}

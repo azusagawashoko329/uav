@@ -1,0 +1,69 @@
+{
+  "method": "HAP-RD",
+  "variant": "hap_rd",
+  "scene": "crossroads",
+  "seed": 44,
+  "run_id": "20261203T081905Z_full_crossroads",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_hap_rd_s44/ckpt/crossroads_final.pth",
+  "checkpoint_sha256": "0de70e070d172685ac821ea945f513b8c6bbef486f6b5f609db98f1b51ff6882",
+  "evaluation": "ablation/da/publication/20261117_hap_rd_s44/results/crossroads.json",
+  "evaluation_auc_percent": 60.91961154884731,
+  "evaluation_max_score_delta": 1.5869736671447754e-05,
+  "evaluation_split_fingerprint": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238",
+  "test_split_fingerprint": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 6244,
+  "rendered_frames": 6244,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_s44/visualizations/20261203T081905Z_full_crossroads/Crossroads",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.154805029630661,
+        0.20407460665702826
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 542,
+          "size_bytes": 82277740,
+          "max_warm_fraction": 0.1248583984375,
+          "sha256": "dd5060e98f426b0c645081f65d4751620b7dae93cfc232eaf25f96e699e74b45"
+        },
+        "sequence2/01": {
+          "frames": 2468,
+          "size_bytes": 406145996,
+          "max_warm_fraction": 0.01123291015625,
+          "sha256": "001ef8cc7c0fe60b515b3fe8ff253c725d0bfcd34220a8604079e45e4d7a78e2"
+        },
+        "sequence3/01": {
+          "frames": 1078,
+          "size_bytes": 167982108,
+          "max_warm_fraction": 0.007099609375,
+          "sha256": "27e9f6be5257e6c93c500ba5f710a03f841fc53375d10079cfc2e3084e0db627"
+        },
+        "sequence3/02": {
+          "frames": 1078,
+          "size_bytes": 154712526,
+          "max_warm_fraction": 0.01748046875,
+          "sha256": "d2e05193c80925cd9b1428730e41251167f3d7ab4fcb120c0419f1efc0e3b1f3"
+        },
+        "sequence3/03": {
+          "frames": 1078,
+          "size_bytes": 118937130,
+          "max_warm_fraction": 0.0,
+          "sha256": "b9363e1f8b523049cd55176d5acc5e5fff64d5495554159897c8a57375c023a8"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation",
+    "opencv": "4.8.1"
+  }
+}

@@ -1,4 +1,236 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081636Z_preview_highway.log",
+      "size_bytes": 459,
+      "sha256": "3b6103b7cbe607daf203da8744ec363d447db1b3de8da2db5e915d400e870c35",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/highway_20261203T081636Z_preview_highway.json",
+      "size_bytes": 3072,
+      "sha256": "47949bdb7589d84662657978becb8a74bc7764618db714f753108197b0128d51",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence1/01",
+      "storage": "local",
+      "size_bytes": 264675,
+      "sha256": "904ceb8eeefdc663317b8bf2aa1972737e314c7478c52cb44472108f8536c3d9",
+      "frames": 2,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence2/01",
+      "storage": "local",
+      "size_bytes": 145914,
+      "sha256": "26431f8d8a950136dd0dfdced4fdd80e65584f972324c4c55db21a83a6ce658d",
+      "frames": 1,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence3/01",
+      "storage": "local",
+      "size_bytes": 92625,
+      "sha256": "c401a0327ecd770abd0b1d3a0c12c7f4ad6574e3a2649303403369adf06fd1c0",
+      "frames": 1,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence1/01",
+      "storage": "local",
+      "size_bytes": 263394,
+      "sha256": "c2bcb51bb03dc9f396fae89db9688081f4aab159269968d7e8dc89eca6224e0c",
+      "frames": 2,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence2/01",
+      "storage": "local",
+      "size_bytes": 145958,
+      "sha256": "7d37d69483297648f367ad6883665ad8d4b580e05d173b3b7ec072477f0ecc93",
+      "frames": 1,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence3/01",
+      "storage": "local",
+      "size_bytes": 95038,
+      "sha256": "e3bb094e2183b6198484f80a0a54fbf1e7ffbcba036d9026e5da525b0cdde412",
+      "frames": 1,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_highway.log",
+      "size_bytes": 393,
+      "sha256": "960a90b42bd01971ad96e2022d84678949f59df048c53605e25a2e69f2f55795",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/highway_20261203T081905Z_full_highway.json",
+      "size_bytes": 2116,
+      "sha256": "c26e9a0386ad1e0db93573a13636583edf5d8c7612cbd1d2702c0787996d4267",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence1/01",
+      "storage": "local",
+      "size_bytes": 194612477,
+      "sha256": "5bdadb84d00c22b9b14650a7db5b2ba7e78ade7ff0283a28e65bae66c38a3915",
+      "frames": 1500,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Highway/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence2/01",
+      "storage": "local",
+      "size_bytes": 121982108,
+      "sha256": "9b5c6c86b218f5a8f66e00a4636571513c9e115f772256a5830e47061d8d241d",
+      "frames": 775,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Highway/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s43/ckpt/highway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway.json",
+        "ablation/da/publication/20261117_pt_rd_s43/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence3/01",
+      "storage": "local",
+      "size_bytes": 47918546,
+      "sha256": "20fdd75c269632c54a34a743034e16daaba4aba5976dc0c598be0c6505a8ee80",
+      "frames": 545,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/PT-RD/Highway/sequence3/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    }
+  ]
 }

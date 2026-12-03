@@ -4,7 +4,7 @@
   "path": "experiments/da/appearance/20261203_heatmaps_pt_rd_s44",
   "dataset": "da",
   "family": "appearance",
-  "status": "running",
+  "status": "completed",
   "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
   "scripts": [
     "scripts/render.py"
@@ -47,10 +47,179 @@
       "gpu_index": 0,
       "started_at": "20261203T081652Z",
       "ended_at": "20261203T081707Z",
-      "returncode": 0
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081636Z_preview_railway.log",
+        "results/railway_20261203T081636Z_preview_railway.json",
+        "visualizations/20261203T081636Z_preview_railway/Railway"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825"
+    },
+    {
+      "run_id": "20261203T081905Z_full_bike",
+      "status": "completed",
+      "phase": "full",
+      "scene": "bike",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s44/ckpt/bike_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s44/results/bike.json",
+        "ablation/da/publication/20261117_pt_rd_s44/results/bike_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_bike.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s44/scripts/render.py",
+        "--scene",
+        "bike",
+        "--run-id",
+        "20261203T081905Z_full_bike",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/bike_20261203T081905Z_full_bike.json",
+      "gpu_index": 0,
+      "started_at": "20261203T082409Z",
+      "ended_at": "20261203T083040Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_bike.log",
+        "results/bike_20261203T081905Z_full_bike.json",
+        "visualizations/20261203T081905Z_full_bike/Bike"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab"
+    },
+    {
+      "run_id": "20261203T081905Z_full_crossroads",
+      "status": "completed",
+      "phase": "full",
+      "scene": "crossroads",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s44/ckpt/crossroads_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s44/results/crossroads.json",
+        "ablation/da/publication/20261117_pt_rd_s44/results/crossroads_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_crossroads.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s44/scripts/render.py",
+        "--scene",
+        "crossroads",
+        "--run-id",
+        "20261203T081905Z_full_crossroads",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/crossroads_20261203T081905Z_full_crossroads.json",
+      "gpu_index": 1,
+      "started_at": "20261203T082751Z",
+      "ended_at": "20261203T083008Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_crossroads.log",
+        "results/crossroads_20261203T081905Z_full_crossroads.json",
+        "visualizations/20261203T081905Z_full_crossroads/Crossroads"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829"
+    },
+    {
+      "run_id": "20261203T081905Z_full_railway",
+      "status": "completed",
+      "phase": "full",
+      "scene": "railway",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 44,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s44/ckpt/railway_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s44/results/railway.json",
+        "ablation/da/publication/20261117_pt_rd_s44/results/railway_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_railway.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s44/scripts/render.py",
+        "--scene",
+        "railway",
+        "--run-id",
+        "20261203T081905Z_full_railway",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s44",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/railway_20261203T081905Z_full_railway.json",
+      "gpu_index": 0,
+      "started_at": "20261203T083758Z",
+      "ended_at": "20261203T083825Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_railway.log",
+        "results/railway_20261203T081905Z_full_railway.json",
+        "visualizations/20261203T081905Z_full_railway/Railway"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825"
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.md",
   "limitations": [
     "The exact historical handpicked frame list has not been recovered. Preview candidates are attributed to the surviving RD videos and one label-0 control.",
     "The visualization uses scene-specific color limits. Heatmap colors do not compare absolute reconstruction errors across models or scenes.",

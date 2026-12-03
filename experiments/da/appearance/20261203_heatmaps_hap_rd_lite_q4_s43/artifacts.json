@@ -1,4 +1,56 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/ckpt/farmland_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_farmland.log",
+      "size_bytes": 404,
+      "sha256": "773a8f01005a4ed97dcf2e22914ee8de700d8ead6b29e25bd109a9d95fe3caa9",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/ckpt/farmland_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/farmland_20261203T081905Z_full_farmland.json",
+      "size_bytes": 1741,
+      "sha256": "00bb78dac6335fc3a9a3642a711204b0b3feba74aa6018440a5584323119ea2c",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_farmland",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/ckpt/farmland_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s43/results/farmland_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_farmland/Farmland/sequence1/01",
+      "storage": "local",
+      "size_bytes": 495164228,
+      "sha256": "e072873b80ed49f345dfa34ccdd615c0f970fa80c75fe39fd514f6a2bd459858",
+      "frames": 2387,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Farmland/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    }
+  ]
 }

@@ -4,13 +4,170 @@
   "path": "experiments/da/appearance/20261203_heatmaps_pt_rd_s42",
   "dataset": "da",
   "family": "appearance",
-  "status": "planned",
-  "source_commit": null,
+  "status": "completed",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
   "scripts": [
     "scripts/render.py"
   ],
-  "runs": [],
-  "result_summary": null,
+  "runs": [
+    {
+      "run_id": "20261203T081905Z_full_farmland",
+      "status": "completed",
+      "phase": "full",
+      "scene": "farmland",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 42,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/farmland_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/farmland_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_farmland.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s42/scripts/render.py",
+        "--scene",
+        "farmland",
+        "--run-id",
+        "20261203T081905Z_full_farmland",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s42",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/farmland_20261203T081905Z_full_farmland.json",
+      "gpu_index": 1,
+      "started_at": "20261203T083546Z",
+      "ended_at": "20261203T083639Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_farmland.log",
+        "results/farmland_20261203T081905Z_full_farmland.json",
+        "visualizations/20261203T081905Z_full_farmland/Farmland"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "b84903fb2911f67563fca2ee20cc023451176a297729b069a5e2e15cd0a71d56"
+    },
+    {
+      "run_id": "20261203T081905Z_full_solar",
+      "status": "completed",
+      "phase": "full",
+      "scene": "solar",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 42,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/solar_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/solar_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_solar.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s42/scripts/render.py",
+        "--scene",
+        "solar",
+        "--run-id",
+        "20261203T081905Z_full_solar",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s42",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/solar_20261203T081905Z_full_solar.json",
+      "gpu_index": 0,
+      "started_at": "20261203T083536Z",
+      "ended_at": "20261203T083646Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_solar.log",
+        "results/solar_20261203T081905Z_full_solar.json",
+        "visualizations/20261203T081905Z_full_solar/Solar"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2"
+    },
+    {
+      "run_id": "20261203T081905Z_full_vehicle",
+      "status": "completed",
+      "phase": "full",
+      "scene": "vehicle",
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "seed": 42,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split": "test",
+      "script": "scripts/render.py",
+      "inputs": [
+        "ablation/da/publication/20261117_pt_rd_s42/ckpt/vehicle_final.pth",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle.json",
+        "ablation/da/publication/20261117_pt_rd_s42/results/vehicle_scores.csv"
+      ],
+      "log": "logs/20261203T081905Z_full_vehicle.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "-u",
+        "/tmp/uav-da-heatmap-source/experiments/da/appearance/20261203_heatmaps_pt_rd_s42/scripts/render.py",
+        "--scene",
+        "vehicle",
+        "--run-id",
+        "20261203T081905Z_full_vehicle",
+        "--input-repo",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--experiment-dir",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_pt_rd_s42",
+        "--phase",
+        "full",
+        "--source-commit",
+        "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61"
+      ],
+      "expected_result": "results/vehicle_20261203T081905Z_full_vehicle.json",
+      "gpu_index": 1,
+      "started_at": "20261203T083209Z",
+      "ended_at": "20261203T083257Z",
+      "returncode": 0,
+      "outputs": [
+        "logs/20261203T081905Z_full_vehicle.log",
+        "results/vehicle_20261203T081905Z_full_vehicle.json",
+        "visualizations/20261203T081905Z_full_vehicle/Vehicle"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "opencv": "4.8.1"
+      },
+      "split_fingerprint": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2"
+    }
+  ],
+  "result_summary": "results/summary.md",
   "limitations": [
     "The exact historical handpicked frame list has not been recovered. Preview candidates are attributed to the surviving RD videos and one label-0 control.",
     "The visualization uses scene-specific color limits. Heatmap colors do not compare absolute reconstruction errors across models or scenes.",

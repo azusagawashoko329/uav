@@ -1,0 +1,57 @@
+{
+  "method": "HAP-RD-Lite",
+  "variant": "hap_rd_lite_q4",
+  "scene": "solar",
+  "seed": 44,
+  "run_id": "20261203T081905Z_full_solar",
+  "phase": "full",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+  "checkpoint_sha256": "346035d9e101ffbe98b914ec7a05b307a3b3adafe3c2b7808e74279df5e54d57",
+  "evaluation": "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+  "evaluation_auc_percent": 86.46240754956074,
+  "evaluation_max_score_delta": 1.7017126083374023e-05,
+  "evaluation_split_fingerprint": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+  "test_split_fingerprint": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 2450,
+  "rendered_frames": 2450,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/visualizations/20261203T081905Z_full_solar/Solar",
+  "preview_frames": [],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.18546367585659013,
+        0.25600941807031524
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 772,
+          "size_bytes": 100733930,
+          "max_warm_fraction": 0.00875732421875,
+          "sha256": "2bbb239f01d651cc29bacfbc556a518638aaf3970d501e70ff0104fa7b9f84ba"
+        },
+        "sequence1/02": {
+          "frames": 772,
+          "size_bytes": 101447964,
+          "max_warm_fraction": 0.0205908203125,
+          "sha256": "2810f33b1a9a5ac5a6dc39eb693a133f4528b9fa059b6d974d75dd3e41265d75"
+        },
+        "sequence2/01": {
+          "frames": 906,
+          "size_bytes": 375715864,
+          "max_warm_fraction": 0.01602105034722222,
+          "sha256": "a70ebb663688227fbaa0e9f0da5cb8494928aee0711f87d0fe3ac7c5d26ac204"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000",
+    "opencv": "4.8.1"
+  }
+}

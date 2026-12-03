@@ -1,4 +1,401 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081636Z_preview_highway.log",
+      "size_bytes": 472,
+      "sha256": "217a68e1c137f398dd0115c0663131bd61343628ffcf62c74f8a217d1c7e3a6c",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/highway_20261203T081636Z_preview_highway.json",
+      "size_bytes": 3114,
+      "sha256": "34ba520cadb79438407cf0c1ce006864f4b5c3fc058a06725fcfc2db4398282e",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence1/01",
+      "storage": "local",
+      "size_bytes": 264661,
+      "sha256": "4028ef00f5d353389fbb146a25c3e6764644dde6874bc47d6d0fe17a5338aa76",
+      "frames": 2,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence2/01",
+      "storage": "local",
+      "size_bytes": 145876,
+      "sha256": "8c59d2aff6b79cbecd663db07c3f1aeb8fe6af01761ab6fd09043231952a5cd4",
+      "frames": 1,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/legacy/sequence3/01",
+      "storage": "local",
+      "size_bytes": 91958,
+      "sha256": "75d9c8775aaecb74d71d966573abdf9cf829bd1bb9ccf0b2ca2ff6a649c7e63d",
+      "frames": 1,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence1/01",
+      "storage": "local",
+      "size_bytes": 263438,
+      "sha256": "9a70172bc7e0a7998f70c20000fb3f99ef8378b5c4f00af9964a7ef31d809c7f",
+      "frames": 2,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence2/01",
+      "storage": "local",
+      "size_bytes": 146061,
+      "sha256": "cc471cade1949a47d2d6ea75578ec50a249052724e505778fb4ba7531e7515bf",
+      "frames": 1,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081636Z_preview_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081636Z_preview_highway/Highway/smoothed/sequence3/01",
+      "storage": "local",
+      "size_bytes": 94300,
+      "sha256": "abf90b3552b1b826e5dd40e5c798fb475e371a7ecd6818825407e3ec180e40b7",
+      "frames": 1,
+      "calibration": "smoothed",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_highway.log",
+      "size_bytes": 407,
+      "sha256": "1d3a69853937d6272cef2c4c52152d260a43eeec4aee37149bb087a8d7898526",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/highway_20261203T081905Z_full_highway.json",
+      "size_bytes": 2168,
+      "sha256": "9887c060cab1306c311c65a6f796bb320de8744c892c8cc3e2edb55c4168caf2",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence1/01",
+      "storage": "local",
+      "size_bytes": 194583618,
+      "sha256": "369956c9a3ec296a696112051045cd62832f99a86a3ebd69fdab56da2d0cc03f",
+      "frames": 1500,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Highway/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence2/01",
+      "storage": "local",
+      "size_bytes": 121992782,
+      "sha256": "4719d43d7d474dfdb26722684f87ccbf01dd16e9830771fbcee72b4e08342689",
+      "frames": 775,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Highway/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_highway",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_highway/Highway/sequence3/01",
+      "storage": "local",
+      "size_bytes": 47894970,
+      "sha256": "e5f800cfaab654bb80418d55b7bca26c7d5e275726ed737a0ae9205996a64242",
+      "frames": 545,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Highway/sequence3/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_solar.log",
+      "size_bytes": 402,
+      "sha256": "12243d6759994433be95165d78a994c09c9a1b32f03f8a51ff697cfca4c9f4fc",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/solar_20261203T081905Z_full_solar.json",
+      "size_bytes": 2179,
+      "sha256": "1c6deeb439e56e347e01377ec3e59ad8fcc162bfab6976d4d85d2a22d7d9a29b",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence1/01",
+      "storage": "local",
+      "size_bytes": 100733930,
+      "sha256": "2bbb239f01d651cc29bacfbc556a518638aaf3970d501e70ff0104fa7b9f84ba",
+      "frames": 772,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Solar/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence1/02",
+      "storage": "local",
+      "size_bytes": 101447964,
+      "sha256": "2810f33b1a9a5ac5a6dc39eb693a133f4528b9fa059b6d974d75dd3e41265d75",
+      "frames": 772,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Solar/sequence1/02",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_solar",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/solar_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/solar_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_solar/Solar/sequence2/01",
+      "storage": "local",
+      "size_bytes": 375715864,
+      "sha256": "a70ebb663688227fbaa0e9f0da5cb8494928aee0711f87d0fe3ac7c5d26ac204",
+      "frames": 906,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Solar/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/vehicle_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "logs/20261203T081905Z_full_vehicle.log",
+      "size_bytes": 421,
+      "sha256": "b90a7f8927c7fb4c01cb275bdc1c2d7b4eeec93ceb51a53bb491dc30e77fc06f",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/vehicle_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "results/vehicle_20261203T081905Z_full_vehicle.json",
+      "size_bytes": 1956,
+      "sha256": "22e55206ce7f4a5f7d71929300cde1c6a0cd508a0957268178589097e444bcc6",
+      "storage": "git"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/vehicle_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence1/01",
+      "storage": "local",
+      "size_bytes": 90840354,
+      "sha256": "d944aeea293efbce06290b39e3f1ee8c1f99834949d6fa81405a088c111d31d4",
+      "frames": 923,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Vehicle/sequence1/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    },
+    {
+      "producer_script": "scripts/render.py",
+      "run_id": "20261203T081905Z_full_vehicle",
+      "inputs": [
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/vehicle_final.pth",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle.json",
+        "experiments/da/appearance/20261126_podp_q_per_group_s44/results/vehicle_scores.csv"
+      ],
+      "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+      "status": "completed",
+      "path": "visualizations/20261203T081905Z_full_vehicle/Vehicle/sequence2/01",
+      "storage": "local",
+      "size_bytes": 383903551,
+      "sha256": "1ba5c6abdc4842a3f125a1ee17d86d8b2eb9b9862cddceecd54535e29b277d5a",
+      "frames": 1710,
+      "calibration": "legacy",
+      "digest_scope": "SHA-256 over frame-number-sorted filename:file-sha256 lines",
+      "export_path": "Visualization/da/HAP-RD-Lite/Vehicle/sequence2/01",
+      "export_script": "scripts/export_da_heatmaps.py",
+      "export_source_commit": "df675d783d4acc887cb770a3f70c380fb811e326"
+    }
+  ]
 }
