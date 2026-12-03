@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "base": "ablation/da/publication/pt_rd_flatten",
+  "preflight": "experiments/da/appearance/20261203_pt_rd_flatten_s42/results/preflight.json",
+  "experiments": [
+    "experiments/da/appearance/20261203_pt_rd_flatten_s42",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s43",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s44"
+  ],
+  "baseline_experiments": {
+    "42": "ablation/da/publication/20261117_pt_rd_s42",
+    "43": "ablation/da/publication/20261117_pt_rd_s43",
+    "44": "ablation/da/publication/20261117_pt_rd_s44"
+  },
+  "gpus": [
+    0,
+    1
+  ],
+  "scene_train_frames": {
+    "bike": 7950,
+    "crossroads": 15772,
+    "farmland": 9548,
+    "highway": 9045,
+    "railway": 1206,
+    "solar": 2848,
+    "vehicle": 5266
+  },
+  "policy": "dynamic two-GPU refill",
+  "source_commit": "79afd5e3624f902d3eb0693a1b63f9ed7ac94c93",
+  "run_id": "20261203T151506Z_da_pt_rd_flatten_s42_s43_s44"
+}
