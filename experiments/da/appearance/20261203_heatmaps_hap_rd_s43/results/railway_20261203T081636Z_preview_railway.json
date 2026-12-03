@@ -1,0 +1,63 @@
+{
+  "method": "HAP-RD",
+  "variant": "hap_rd",
+  "scene": "railway",
+  "seed": 43,
+  "run_id": "20261203T081636Z_preview_railway",
+  "phase": "preview",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "ablation/da/publication/20261117_hap_rd_s43/ckpt/railway_final.pth",
+  "checkpoint_sha256": "15acfc66f486b57dda46b471543af58b291841525176067484761444be4c91ee",
+  "evaluation": "ablation/da/publication/20261117_hap_rd_s43/results/railway.json",
+  "evaluation_auc_percent": 95.71108541696776,
+  "evaluation_max_score_delta": 0.0,
+  "evaluation_split_fingerprint": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+  "test_split_fingerprint": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 882,
+  "rendered_frames": 3,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_s43/visualizations/20261203T081636Z_preview_railway/Railway",
+  "preview_frames": [
+    "sequence1/test/01/497.jpg",
+    "sequence1/test/01/464.jpg",
+    "sequence1/test/01/0.jpg"
+  ],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.14943627059459685,
+        0.20995961979031574
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 3,
+          "size_bytes": 420703,
+          "max_warm_fraction": 0.01961181640625,
+          "sha256": "849d3810a2c71d8f58492f430c90ef88144fd6166d8ab7e95fb6e6432fdca882"
+        }
+      }
+    },
+    "smoothed": {
+      "color_limits": [
+        0.13993870854377746,
+        0.186755907863379
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 3,
+          "size_bytes": 420481,
+          "max_warm_fraction": 0.03127685546875,
+          "sha256": "a91885a2c2ee6bd035450bb3397aec87edb289bafa38c682908b0336db9b86d8"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation",
+    "opencv": "4.8.1"
+  }
+}

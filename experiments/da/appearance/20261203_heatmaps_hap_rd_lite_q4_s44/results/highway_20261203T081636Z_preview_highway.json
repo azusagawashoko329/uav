@@ -1,0 +1,88 @@
+{
+  "method": "HAP-RD-Lite",
+  "variant": "hap_rd_lite_q4",
+  "scene": "highway",
+  "seed": 44,
+  "run_id": "20261203T081636Z_preview_highway",
+  "phase": "preview",
+  "source_commit": "19b25ca1c0cba47c3ebf431e9a79a6df392f5a61",
+  "checkpoint": "experiments/da/appearance/20261126_podp_q_per_group_s44/ckpt/highway_final.pth",
+  "checkpoint_sha256": "078993c0e11da9d6266a9f206a9f537055a6fb44c80390a6b98e44a4ae273485",
+  "evaluation": "experiments/da/appearance/20261126_podp_q_per_group_s44/results/highway.json",
+  "evaluation_auc_percent": 94.76679274961,
+  "evaluation_max_score_delta": 2.3365020751953125e-05,
+  "evaluation_split_fingerprint": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+  "test_split_fingerprint": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "split": "test",
+  "test_frames": 2820,
+  "rendered_frames": 4,
+  "output": "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261203_heatmaps_hap_rd_lite_q4_s44/visualizations/20261203T081636Z_preview_highway/Highway",
+  "preview_frames": [
+    "sequence1/test/01/166.jpg",
+    "sequence2/test/01/774.jpg",
+    "sequence3/test/01/475.jpg",
+    "sequence1/test/01/300.jpg"
+  ],
+  "renderings": {
+    "legacy": {
+      "color_limits": [
+        0.17219587445259094,
+        0.2649976584911351
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 2,
+          "size_bytes": 264661,
+          "max_warm_fraction": 0.0296923828125,
+          "sha256": "4028ef00f5d353389fbb146a25c3e6764644dde6874bc47d6d0fe17a5338aa76"
+        },
+        "sequence2/01": {
+          "frames": 1,
+          "size_bytes": 145876,
+          "max_warm_fraction": 0.0,
+          "sha256": "8c59d2aff6b79cbecd663db07c3f1aeb8fe6af01761ab6fd09043231952a5cd4"
+        },
+        "sequence3/01": {
+          "frames": 1,
+          "size_bytes": 91958,
+          "max_warm_fraction": 0.00138671875,
+          "sha256": "75d9c8775aaecb74d71d966573abdf9cf829bd1bb9ccf0b2ca2ff6a649c7e63d"
+        }
+      }
+    },
+    "smoothed": {
+      "color_limits": [
+        0.16420152246952058,
+        0.21108617475628857
+      ],
+      "videos": {
+        "sequence1/01": {
+          "frames": 2,
+          "size_bytes": 263438,
+          "max_warm_fraction": 0.08627197265625,
+          "sha256": "9a70172bc7e0a7998f70c20000fb3f99ef8378b5c4f00af9964a7ef31d809c7f"
+        },
+        "sequence2/01": {
+          "frames": 1,
+          "size_bytes": 146061,
+          "max_warm_fraction": 0.0,
+          "sha256": "cc471cade1949a47d2d6ea75578ec50a249052724e505778fb4ba7531e7515bf"
+        },
+        "sequence3/01": {
+          "frames": 1,
+          "size_bytes": 94300,
+          "max_warm_fraction": 0.095458984375,
+          "sha256": "abf90b3552b1b826e5dd40e5c798fb475e371a7ecd6818825407e3ec180e40b7"
+        }
+      }
+    }
+  },
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation",
+    "opencv": "4.8.1"
+  }
+}
