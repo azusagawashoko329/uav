@@ -117,9 +117,9 @@
 | [20261203_heatmaps_pt_rd_s42](da/appearance/20261203_heatmaps_pt_rd_s42/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s42/results/summary.md) | 1 |  |
 | [20261203_heatmaps_pt_rd_s43](da/appearance/20261203_heatmaps_pt_rd_s43/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s43/results/summary.md) | 1 |  |
 | [20261203_heatmaps_pt_rd_s44](da/appearance/20261203_heatmaps_pt_rd_s44/README.md) | `completed` | [results/summary.md](da/appearance/20261203_heatmaps_pt_rd_s44/results/summary.md) | 1 |  |
-| [20261203_pt_rd_flatten_s42](da/appearance/20261203_pt_rd_flatten_s42/README.md) | `planned` | 未生成 | 2 |  |
-| [20261203_pt_rd_flatten_s43](da/appearance/20261203_pt_rd_flatten_s43/README.md) | `planned` | 未生成 | 1 |  |
-| [20261203_pt_rd_flatten_s44](da/appearance/20261203_pt_rd_flatten_s44/README.md) | `planned` | 未生成 | 1 |  |
+| [20261203_pt_rd_flatten_s42](da/appearance/20261203_pt_rd_flatten_s42/README.md) | `running` | 未生成 | 2 |  |
+| [20261203_pt_rd_flatten_s43](da/appearance/20261203_pt_rd_flatten_s43/README.md) | `running` | 未生成 | 1 |  |
+| [20261203_pt_rd_flatten_s44](da/appearance/20261203_pt_rd_flatten_s44/README.md) | `running` | 未生成 | 1 |  |
 | [ablations](da/appearance/ablations/RECORD.md) | `unknown` | 未找到 | 1 | 0 |
 | [202606_code_dim16_all_scenes](da/appearance/codedim/202606_code_dim16_all_scenes/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/202606_code_dim16_all_scenes/results.csv) | 1 | 7 |
 | [cd128](da/appearance/codedim/cd128/RECORD.md) | `completed` | [results.csv](da/appearance/codedim/cd128/results.csv) | 1 | 1 |
