@@ -1,0 +1,124 @@
+{
+  "dataset": "Drone-Anomaly",
+  "experiment_id": "20261203_pt_rd_flatten_s42",
+  "variant": "pt_rd_flatten",
+  "seed": 42,
+  "scene": "vehicle",
+  "epochs": 30,
+  "source_commit": "79afd5e3624f902d3eb0693a1b63f9ed7ac94c93",
+  "run_id": "20261203T151506Z_da_pt_rd_flatten_s42_s43_s44",
+  "guard": {
+    "variant": "pt_rd_flatten",
+    "teacher_taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "student_blocks": 12,
+    "actual_block_order": "GGGGGGGGGGGG",
+    "ffn": "gelumlp",
+    "ffn_hidden_ratio": 4,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 4,
+    "routes": {
+      "2": [
+        [
+          0,
+          11
+        ]
+      ],
+      "5": [
+        [
+          1,
+          9
+        ]
+      ],
+      "8": [
+        [
+          2,
+          7
+        ]
+      ],
+      "11": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "flatten_cosine",
+      "k": null,
+      "groups": null,
+      "alpha": 0.0
+    },
+    "trainable_parameters": 89079104
+  },
+  "split_fingerprint": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+  "train_frames": 5266,
+  "test_videos": 2,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "cuda": "NVIDIA RTX A6000",
+  "environment": {
+    "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1"
+  },
+  "match": "publication_match train=batch mean; test=per-frame score; flatten cosine per tap, mean over four taps",
+  "code_hashes": {
+    "model/__init__.py": "e98319f42111722dc5fc104d48dbfadad89c0d16da55ee970a66ad2f66821355",
+    "model/bottleneck.py": "02666ae398c7a7c24753e0e32acae0dba7e68dd4bca4f9b225394d483b2a881c",
+    "model/bottleneck_crossdepth_mixer.py": "db554b5ab01ec79fc1479f65e1aff8cd794991c2f940c274d23c1692cc42e0f8",
+    "model/bottleneck_depthrank.py": "e7007431f796b839629b76e517305bce4ed74c8c378d59be0e5c736bd300f951",
+    "model/bottleneck_depthrank_group_learnable.py": "567bc0e6383714235adf16d974f5c8890ed3e0af8c9bbd2946edffe4c7961241",
+    "model/bottleneck_depthrank_learnable.py": "0d2cdd10800b55092f15e43aadfc3b2805ad184326482cf85f30ae452af4f835",
+    "model/bottleneck_dgt.py": "397b2f0870e08812e96c6558fc4c206a47e61ee788839801f09f60ce6f019373",
+    "model/bottleneck_dgt_variants.py": "6652cf90a9c5c999c2b2939acea406df21e2f53086c9d0a531f95bd195dd516d",
+    "model/bottleneck_dgt_vectorized.py": "bc13191dcf82f445bdc2661064afccbb976be610e9d0db61a46d775c4b99a4ce",
+    "model/bottleneck_group_block_lr.py": "f5ba0ad68a7401f988dbc4eaaf1f443750a5ed451bc6d5574ed1a178e1b9cd21",
+    "model/bottleneck_group_context.py": "1bc9889e23464a9774300aa69d2f15df8912395990aace725d1771ed18aa4484",
+    "model/bottleneck_lcdb.py": "31c72995ae61408a5ba381ee77dd0d21ef823b077b8388fd25a3fa51166cc984",
+    "model/bottleneck_rank2_extensions.py": "c6ba061dadef19d6be6e39971b1c950babaeef1da4a0b6575265c12f3af732ba",
+    "model/bottleneck_rank2_svd.py": "e1356c67a825be92b4e81bb483076d1faaa206d0bc925ac27e2c6eecab1c26c8",
+    "model/bottleneck_sgf.py": "d15c86dd21cc330e242b35439792231184ec059d2e678887a04674d3c708a00b",
+    "model/depthrank_projection.py": "d94ffb227d4f7b7ac0104d9e14edf3dc721a0359eb9723b2293e48bccf5383fa",
+    "model/hap_lllg.py": "beae87238fb5bcab24910feca1a6f04dbc6e29361f50c72cd2fced87074fcf7a",
+    "model/hap_lllg_per_q.py": "a53a3e2535118903fc730ef6d9bbb28d0eb021f5b137f98f889d035b43a0592a",
+    "model/lggd_no_laga.py": "11a62c1411cb03a0b794a334a4e490adc9c2dcc433721242499ec854d32a1948",
+    "model/loss.py": "498d81e8963f58666d291788e8d9fcefe55adb4893ff053b161ea5ab2452bd13",
+    "model/publication_rd.py": "12e38fa3902b2fb2105c54b9089b962c3639242565aa6169998fc160a97ef6c1",
+    "model/student.py": "f1ce6704b854e230f7de6ab6b2dfa94e2a10504031111ba7099303f3c1c24b05",
+    "model/student_adapter.py": "aa009fa737c4087a83ec6a393589d05891fde8e2195197c70b48b7ea7b10fa58",
+    "model/student_structural.py": "c6355e5437ef8649d02a2ed3474e1e2c20e4859b7a6d6be76755ff559794cf44",
+    "model/teacher.py": "1db28d5d41c39ea107ac4f40e52dea6715a25297cdedf60abe2adf496515bdb4",
+    "model/teacher_deit.py": "1c321fb48323b6e3be1bd2be31cd6be8de08eed97e9a721e71845a59514d8c95",
+    "scripts/da_publication_scene.py": "fb9964777423a06443c8d57825b55f6695e327563b7b1a612436cd852b7e7f70",
+    "scripts/da_publication_scheduler.py": "0362fd22ed17229ecf9a1355946f53adbcdee969b869e7f4c8656565babe4619",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s42/config.json": "48a28bcff2104a15011f28043d10f23387be2251578eb3a154141edb56fae87a",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s42/run_plan.json": "2540e73e3e8afaf5db7e8f525447ee2e2d2ee4193273edcdba773d90e793011f",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s42/scripts/batch.py": "9cf4793fbe9016d559d97a087a1d8f7ba1969e3f80169caaf93bd4cd71d64ee4",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s42/scripts/run_scene.py": "348add3aa41a04c15fe9dbc3d9e61cd388fca3336cee04c3348aa31da14f1176",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s43/config.json": "3f4b7e6cec5ac03834dc3aa00f0fa507c4c99f57c70a80b54e9ea1c8bb435c32",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s43/scripts/run_scene.py": "348add3aa41a04c15fe9dbc3d9e61cd388fca3336cee04c3348aa31da14f1176",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s44/config.json": "5b8444d6ab78d3d3877928be104485ecf6327c2eefdcc4a6845b83e06c7c56f9",
+    "experiments/da/appearance/20261203_pt_rd_flatten_s44/scripts/run_scene.py": "348add3aa41a04c15fe9dbc3d9e61cd388fca3336cee04c3348aa31da14f1176"
+  },
+  "auc_percent": 63.99744920070829,
+  "eer": 0.3566265060240964,
+  "frames": 2633,
+  "positive_frames": 973,
+  "train_loss": 0.021652308269971755,
+  "checkpoint": "ckpt/vehicle_final.pth",
+  "checkpoint_sha256": "0cc41a94a46fcba81024ab12ad6c22aa79bbcfd88449c276495ff526092431ca",
+  "elapsed_s": 2663.2823502810024,
+  "finished_at": "20261204T012915Z"
+}

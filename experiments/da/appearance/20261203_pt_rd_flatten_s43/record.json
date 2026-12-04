@@ -5,7 +5,7 @@
   "dataset": "da",
   "family": "appearance",
   "variant": "pt_rd_flatten",
-  "status": "running",
+  "status": "completed",
   "source_commit": "79afd5e3624f902d3eb0693a1b63f9ed7ac94c93",
   "scripts": [
     "scripts/run_scene.py"
@@ -14,7 +14,7 @@
     {
       "run_id": "20261203T151506Z_da_pt_rd_flatten_s42_s43_s44",
       "source_commit": "79afd5e3624f902d3eb0693a1b63f9ed7ac94c93",
-      "status": "running",
+      "status": "completed",
       "seed": 43,
       "script": "scripts/da_publication_scheduler.py",
       "command": [
@@ -26,7 +26,7 @@
         "/data1/data8tb/liangyuxuan/code/uav"
       ],
       "started_at": "20261203T151543Z",
-      "ended_at": null,
+      "ended_at": "20261204T034755Z",
       "log": "logs/scheduler_20261203T151506Z_da_pt_rd_flatten_s42_s43_s44.jsonl",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
       "scene_jobs": [
@@ -39,20 +39,82 @@
           "log": "logs/crossroads.log",
           "last_saved_epoch": 14,
           "recorded_in_recovery": "20261203T164649Z_watchdog_recovery"
+        },
+        {
+          "scene": "crossroads",
+          "status": "completed",
+          "started_at": "20261203T164700Z",
+          "ended_at": "20261203T173731Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/crossroads.log",
+          "returncode": 0,
+          "split_fingerprint": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238",
+          "checkpoint_sha256": "57040dc6d29b3df11a76c1ddca827306539bb3e161e6a3b43ac229e239f69e73"
+        },
+        {
+          "scene": "farmland",
+          "status": "completed",
+          "started_at": "20261203T193554Z",
+          "ended_at": "20261203T205556Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/farmland.log",
+          "returncode": 0,
+          "split_fingerprint": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3",
+          "checkpoint_sha256": "c85b5d8694f82ee34ebe48a38dcdbeff847bfe0b666f1773381c6024e8607f18"
+        },
+        {
+          "scene": "highway",
+          "status": "completed",
+          "started_at": "20261203T214846Z",
+          "ended_at": "20261203T233952Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/highway.log",
+          "returncode": 0,
+          "split_fingerprint": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+          "checkpoint_sha256": "509c19de74489f6e02ef73538dacc59cf3f90d057266b6ae8f5b958073615ec4"
+        },
+        {
+          "scene": "bike",
+          "status": "completed",
+          "started_at": "20261203T233952Z",
+          "ended_at": "20261204T004444Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/bike.log",
+          "returncode": 0,
+          "split_fingerprint": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
+          "checkpoint_sha256": "09d57f2179a57f39bbd9030c3fccfa2773339e1d63751e307ece006d29227b39"
+        },
+        {
+          "scene": "vehicle",
+          "status": "completed",
+          "started_at": "20261204T012918Z",
+          "ended_at": "20261204T021340Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/vehicle.log",
+          "returncode": 0,
+          "split_fingerprint": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+          "checkpoint_sha256": "5b391cd21c3a6b815ca6f11880b2777366b2415b3713192fb30350ab6affb7c5"
+        },
+        {
+          "scene": "solar",
+          "status": "completed",
+          "started_at": "20261204T024048Z",
+          "ended_at": "20261204T031138Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/solar.log",
+          "returncode": 0,
+          "split_fingerprint": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+          "checkpoint_sha256": "f71542c76aecc913966c963b359c713703f9179062ad1ec98c76835202a9a4b9"
+        },
+        {
+          "scene": "railway",
+          "status": "completed",
+          "started_at": "20261204T032613Z",
+          "ended_at": "20261204T034755Z",
+          "log": "experiments/da/appearance/20261203_pt_rd_flatten_s43/logs/railway.log",
+          "returncode": 0,
+          "split_fingerprint": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+          "checkpoint_sha256": "811d7716ef86e36bf73e0076aca3c75490794c8698aea7282861d3ebc79b7881"
         }
       ],
       "environment": {
-        "gpus": {
-          "0": {
-            "uuid": "GPU-35e64f7f-e95e-d3f8-95f0-01ec8531c08f",
-            "name": "NVIDIA RTX A6000"
-          },
-          "1": {
-            "uuid": "GPU-3ae8a423-c7fb-db6c-8c0a-f7da0c5cc8f6",
-            "name": "NVIDIA RTX 5880 Ada Generation"
-          }
-        },
-        "torch": "2.1.0+cu121"
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1"
       },
       "recoveries": [
         {
@@ -101,12 +163,14 @@
       ]
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.md",
   "baseline": "ablation/da/publication/20261117_pt_rd_s43",
   "publication_path": "ablation/da/publication/20261203_pt_rd_flatten_s43",
   "limitations": [
     "DA seven scene-specific models per seed. Seed-level metrics are macro averages over scenes.",
     "The matched comparison changes the training loss and test score together.",
     "Three paired seeds provide descriptive comparisons."
-  ]
+  ],
+  "review_status": "passed_postrun_audit",
+  "review_report": "ablation/da/publication/pt_rd_flatten/results/review.json"
 }
