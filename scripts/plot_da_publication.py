@@ -81,7 +81,7 @@ def plot_style():
     plt.rcParams.update({
         "font.family": "DejaVu Sans", "font.size": 9, "axes.labelcolor": "#1d2838",
         "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": "#6d7884",
-        "axes.titleweight": "semibold", "axes.titlelocation": "left",
+        "axes.titleweight": "bold", "axes.titlelocation": "left",
         "xtick.color": "#465366", "ytick.color": "#465366", "legend.frameon": False,
         "pdf.fonttype": 42, "svg.fonttype": "none", "figure.dpi": 120,
     })
@@ -259,7 +259,7 @@ def make_timelines(output, scenes, data_root):
         stem = f"case_{index:02d}_{case.scene}_{case.video.replace('/test/', '_')}"
         examples = rgb_examples(data_root, case, data, labels)
         case_rows.append((stem, category, case.scene, case.video, frames[0], frames[-1],
-                          data.keys[case.event][1], case.normal, case.anomaly,
+                          int(Path(data.keys[case.event][1]).stem), case.normal, case.anomaly,
                           case.median_auc, case.auc_range))
         frame_rows.extend((stem, frame, label, str(path)) for _, frame, label, path in examples)
         fig = plt.figure(figsize=(7.6, 6.7), layout="constrained")
@@ -267,7 +267,7 @@ def make_timelines(output, scenes, data_root):
         thumbnails = outer[0].subgridspec(1, len(examples))
         for slot, (rgb, frame, label, _) in enumerate(examples):
             axis = fig.add_subplot(thumbnails[slot])
-            axis.imshow(rgb, interpolation="nearest")
+            axis.imshow(rgb, interpolation="none")
             axis.set_title(f"Frame {Path(frame).stem}  |  {'Anomaly' if label else 'Normal'}",
                            fontsize=8, color=ANOMALY if label else NORMAL, loc="center")
             axis.set_axis_off()
@@ -304,10 +304,11 @@ def make_timelines(output, scenes, data_root):
                   (*[f"s{seed}" for seed in SEEDS], "mean", "sample_sd")]
         columns = [col for scores in series for col in (*scores, scores.mean(0), scores.std(0, ddof=1))]
         write_csv(comparison / f"{stem}.csv", ("frame_index", "label", *fields), zip(frames, labels, *columns))
-        if category in {"difficult_example", "method_disagreement"} or case.scene == "highway" and category == "scene_example":
+        paper_example = category == "scene_example" and case.scene in {"farmland", "highway"}
+        if paper_example or category == "difficult_example":
             compact_rows.append((title, frames, spans, series))
     write_csv(comparison / "cases.csv",
-              ("case", "selection", "scene", "video", "start_frame", "end_frame", "event_start",
+              ("case", "selection", "scene", "video", "start_frame", "end_frame", "full_event_start_frame",
                "normal_frames", "anomaly_frames", "median_window_auc_9_runs", "method_mean_auc_range"),
               case_rows)
     write_csv(comparison / "illustrated_frames.csv", ("case", "frame", "label", "original_rgb_path"), frame_rows)
@@ -322,8 +323,9 @@ def make_timelines(output, scenes, data_root):
                 axis.set_ylabel("")
             if row == len(compact_rows) - 1:
                 axis.set_xlabel("Original frame index")
-    fig.legend(handles=[Patch(facecolor=SPAN, label="GT anomaly")],
-               loc="outside lower center", fontsize=8)
+    fig.legend(handles=[Patch(facecolor=SPAN, label="GT anomaly"),
+                        Line2D([0], [0], color="#526372", label="3-seed mean ± sample SD")],
+               loc="outside lower center", ncols=2, fontsize=8)
     save_plot(fig, comparison / "paper_panels", svg=True)
     return case_rows
 
@@ -372,9 +374,13 @@ def make_distributions(output, scenes):
             if scene in choices:
                 panel = panels[mi, choices.index(scene)]
                 draw_distribution(panel, edges, groups)
-                panel.set_title(SCENES[scene], fontsize=8)
+                panel.set_title(SCENES[scene] if mi == 0 else "", fontsize=8)
+                if mi != len(METHODS) - 1:
+                    panel.set_xlabel("")
                 if scene == choices[0]:
                     panel.set_ylabel(f"{method}\nDensity")
+                else:
+                    panel.set_ylabel("")
         axes.flat[-1].axis("off")
         fig.legend(handles=handles, loc="outside lower center", ncols=2)
         fig.suptitle(method, weight="bold")
