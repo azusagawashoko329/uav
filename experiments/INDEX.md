@@ -243,12 +243,12 @@ DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261207_official5_match_pt_rd_s42](Ins/appearance/20261207_official5_match_pt_rd_s42/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_s42](Ins/appearance/20261207_official5_match_hap_rd_s42/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_lite_q4_s42](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s42/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_pt_rd_s43](Ins/appearance/20261207_official5_match_pt_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_s43](Ins/appearance/20261207_official5_match_hap_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_lite_q4_s43](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s43/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_pt_rd_s44](Ins/appearance/20261207_official5_match_pt_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_s44](Ins/appearance/20261207_official5_match_hap_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
-| [20261207_official5_match_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s44/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_match_pt_rd_s42](Ins/appearance/20261207_official5_match_pt_rd_s42/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_s42](Ins/appearance/20261207_official5_match_hap_rd_s42/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_lite_q4_s42](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s42/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_pt_rd_s43](Ins/appearance/20261207_official5_match_pt_rd_s43/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_s43](Ins/appearance/20261207_official5_match_hap_rd_s43/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_lite_q4_s43](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s43/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_pt_rd_s44](Ins/appearance/20261207_official5_match_pt_rd_s44/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_s44](Ins/appearance/20261207_official5_match_hap_rd_s44/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_match_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s44/README.md) | `running` | 未生成 | 1 |  |
