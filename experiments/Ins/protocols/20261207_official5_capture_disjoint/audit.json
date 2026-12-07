@@ -1,0 +1,147 @@
+{
+  "dataset": "Ins",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
+  "categories": {
+    "glass-insulator": {
+      "official_train": 2298,
+      "train": 2229,
+      "excluded_train": 69,
+      "exclusion_reasons": {
+        "same_source_photo": 68,
+        "same_source_photo+identical_file": 1
+      },
+      "shared_capture_groups_before_filtering": 63,
+      "test_by_condition": {
+        "good": 581,
+        "missingcap": 90
+      },
+      "test": 671,
+      "files": {
+        "train": {
+          "path": "glass-insulator/train.csv",
+          "sha256": "36d3843aad0833f8d618effbf4db7fb75a6d53463bc46dea4c285ce734988d21"
+        },
+        "test": {
+          "path": "glass-insulator/test.csv",
+          "sha256": "a53a4f90345de4a84f5f2c9d0b46640fcfb4c11441d446e079c795b09e16de91"
+        },
+        "excluded": {
+          "path": "glass-insulator/excluded.csv",
+          "sha256": "eb63e840c47b258a8ec3a92050a3c148dcb6a7233d235c5c1ac53004ebbdbcc9"
+        }
+      }
+    },
+    "lightning-rod-suspension": {
+      "official_train": 462,
+      "train": 462,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "shared_capture_groups_before_filtering": 0,
+      "test_by_condition": {
+        "good": 117,
+        "rust": 50
+      },
+      "test": 167,
+      "files": {
+        "train": {
+          "path": "lightning-rod-suspension/train.csv",
+          "sha256": "b728e8f1bf7a1f7ffc7ebc444ef0dc536c70bb5dc5eb7456817002728f224c6d"
+        },
+        "test": {
+          "path": "lightning-rod-suspension/test.csv",
+          "sha256": "51599aed8cd0170f9b86239cd621f1b56dc4082b44d8450eabbb6798fe699a15"
+        },
+        "excluded": {
+          "path": "lightning-rod-suspension/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "polymer-insulator-upper-shackle": {
+      "official_train": 935,
+      "train": 935,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "shared_capture_groups_before_filtering": 0,
+      "test_by_condition": {
+        "good": 235,
+        "rust": 102
+      },
+      "test": 337,
+      "files": {
+        "train": {
+          "path": "polymer-insulator-upper-shackle/train.csv",
+          "sha256": "72d5673b92a044416252400738eb9ff9f023582dfae0ea32baca226d5d0f3ce9"
+        },
+        "test": {
+          "path": "polymer-insulator-upper-shackle/test.csv",
+          "sha256": "df097913bd07739277643a8490fb83e0cec85891f15914d4d43b267b8245d0fc"
+        },
+        "excluded": {
+          "path": "polymer-insulator-upper-shackle/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "vari-grip": {
+      "official_train": 477,
+      "train": 391,
+      "excluded_train": 86,
+      "exclusion_reasons": {
+        "same_source_photo": 86
+      },
+      "shared_capture_groups_before_filtering": 84,
+      "test_by_condition": {
+        "good": 114,
+        "nest": 63,
+        "rust": 48
+      },
+      "test": 225,
+      "files": {
+        "train": {
+          "path": "vari-grip/train.csv",
+          "sha256": "959f1c7d67fb44d7d98707eeeb2d9565e7045269bbc386a189369d0fbd9f1375"
+        },
+        "test": {
+          "path": "vari-grip/test.csv",
+          "sha256": "daca875ea7d927fd6c1ece39f235bdd36db79f7a6c61954fc48a3743e81f6d89"
+        },
+        "excluded": {
+          "path": "vari-grip/excluded.csv",
+          "sha256": "f209bad2491c4263f49ecf961a0b9c3e75f3dfd532ee93d09804317ccf3c060c"
+        }
+      }
+    },
+    "yoke-suspension": {
+      "official_train": 4834,
+      "train": 3393,
+      "excluded_train": 1441,
+      "exclusion_reasons": {
+        "same_source_photo": 1441
+      },
+      "shared_capture_groups_before_filtering": 879,
+      "test_by_condition": {
+        "good": 1207,
+        "rust": 49
+      },
+      "test": 1256,
+      "files": {
+        "train": {
+          "path": "yoke-suspension/train.csv",
+          "sha256": "267c576ba6bd964e50e25ecd1b0f888fcd944528e5810e06b24558d6d6e4e724"
+        },
+        "test": {
+          "path": "yoke-suspension/test.csv",
+          "sha256": "b7ec05e81b6fb2ba6b9080b8ce2ab99a52a1c1569613a7ad6fed4761f9b7bf59"
+        },
+        "excluded": {
+          "path": "yoke-suspension/excluded.csv",
+          "sha256": "c7c5c86de87b27b6a4f86004717d10c3ce1d4020d10518f7eb17184f3f1ff8ce"
+        }
+      }
+    }
+  },
+  "capture_id": "File-name prefix through DJI number and optional parenthesized capture suffix, case-folded.",
+  "policy": "Preserve the full official test split. Within each independently trained category, exclude normal training images sharing a source photograph or byte SHA-256 with any test image.",
+  "limitation": "The archive does not provide verified tower or flight identities for group-level disjointness."
+}

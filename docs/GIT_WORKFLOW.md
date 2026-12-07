@@ -6,7 +6,7 @@
 
 ```
 Experiment: <id 或 none>
-Dataset: da|uit|da_uit|none
+Dataset: da|uit|da_uit|Ins|none
 Source-Commit: <40 位运行源码提交，未知填 unknown>
 Evidence: <相对路径，多个用逗号>
 Status: planned|running|completed|failed|cancelled|unknown

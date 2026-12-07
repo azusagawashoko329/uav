@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXP = ROOT / 'experiments'
 STATES = {'planned','running','completed','failed','cancelled','unknown'}
-DATASETS = {'da','uit','da_uit'}
+DATASETS = {'da','uit','da_uit','Ins'}
 FAMILIES = {'appearance','behavior','fusion','aggregation','boundary','gating','audit'}
 NEW_ID = re.compile(r'^\d{8}_[a-z0-9]+(?:_[a-z0-9]+)*_s\d+$')
 REQUIRED = {'schema_version','id','path','dataset','family','status','source_commit','scripts','runs','result_summary','limitations'}

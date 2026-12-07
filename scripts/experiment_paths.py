@@ -4,7 +4,7 @@ from __future__ import annotations
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VALID_DATASETS = {'da','uit','da_uit'}
+VALID_DATASETS = {'da','uit','da_uit','Ins'}
 VALID_FAMILIES = {'appearance','behavior','fusion','aggregation','boundary','gating','audit'}
 
 
