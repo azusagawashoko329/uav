@@ -1,0 +1,52 @@
+{
+  "schema_version": 2,
+  "dataset": "Ins",
+  "family": "appearance",
+  "seed": 44,
+  "variant": "pt_rd",
+  "model": {
+    "label": "PT-RD",
+    "depth": 12,
+    "taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "width": 768,
+    "hidden": 512,
+    "order": "GGGGGGGGGGGG",
+    "ffn": "gelumlp",
+    "rank2": false,
+    "alpha": 0.0,
+    "params": 89079104
+  },
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
+  "split": "experiments/Ins/protocols/20261207_official5_capture_disjoint",
+  "categories": [
+    "glass-insulator",
+    "lightning-rod-suspension",
+    "polymer-insulator-upper-shackle",
+    "vari-grip",
+    "yoke-suspension"
+  ],
+  "training": {
+    "epochs": 200,
+    "checkpoint_interval": 10,
+    "batch": 64,
+    "workers": 8,
+    "image_size": 256,
+    "optimizer": "AdamW",
+    "max_lr": 0.0005,
+    "weight_decay": 0.05,
+    "scheduler": "OneCycleLR",
+    "drop_last": true,
+    "deterministic": true
+  },
+  "evaluation": {
+    "batch": 32,
+    "workers": 4,
+    "checkpoint_epoch": 200,
+    "scoring": "publication_match"
+  }
+}

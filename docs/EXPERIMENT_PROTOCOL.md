@@ -15,7 +15,7 @@ experiments/<dataset>/<family>/YYYYMMDD_<question>_<variant>_s<seed>/
   visualizations/     # 本地大图/视频，Git 忽略
 ```
 
-目录名是 `YYYYMMDD_<question>_<variant>_s<seed>`（ASCII 小写字母、数字、下划线）。dataset 为 `da`（Drone-Anomaly）、`uit`（UIT-ADrone）或 `da_uit`；family 从 `appearance`、`behavior`、`fusion`、`aggregation`、`boundary`、`gating`、`audit` 中选。日期为运行开始日（Asia/Shanghai）。单独种子单独目录；多个变体不能共用结果目录。不用 `final`、`new`、`test2` 充当唯一差异说明。
+目录名是 `YYYYMMDD_<question>_<variant>_s<seed>`（ASCII 小写字母、数字、下划线）。dataset 为 `da`（Drone-Anomaly）、`uit`（UIT-ADrone）、`Ins`（InsPLAD）或 `da_uit`；family 从 `appearance`、`behavior`、`fusion`、`aggregation`、`boundary`、`gating`、`audit` 中选。日期为运行开始日（Asia/Shanghai）。单独种子单独目录；多个变体不能共用结果目录。不用 `final`、`new`、`test2` 充当唯一差异说明。
 
 现存旧实验沿用原始 ID，如 `20260611_rd_baseline`，但已物理归入数据集/方向。旧运行可能缺完整配置、确切源码或脚本；通过 `RECORD.md` 与 `record.json` 表示缺口，不伪造事实。旧路径到新路径见 [迁移表](MIGRATION_MAP.csv)。`source_snapshot_*` 目录是历史分支代码证据，不能作为当前分支的运行入口。
 

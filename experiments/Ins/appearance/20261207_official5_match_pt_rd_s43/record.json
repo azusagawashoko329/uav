@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "id": "20261207_official5_match_pt_rd_s43",
+  "path": "experiments/Ins/appearance/20261207_official5_match_pt_rd_s43",
+  "dataset": "Ins",
+  "family": "appearance",
+  "variant": "pt_rd",
+  "status": "planned",
+  "source_commit": null,
+  "scripts": [
+    "scripts/run_category.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "limitations": [
+    "Five official device categories evaluated with the full published test split.",
+    "Training excludes same-source-photo or byte-identical crops shared with test within each device category.",
+    "Source photo is inferred from the crop name. Independence across towers or flights was not verified.",
+    "Image scores use the fixed epoch-200 checkpoint and publication_match without test-driven selection."
+  ]
+}
