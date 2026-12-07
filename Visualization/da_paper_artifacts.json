@@ -1,0 +1,1081 @@
+{
+  "dataset": "Drone-Anomaly",
+  "split": "test",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "render_source_commit": "0c541f4b038319e6dd017dbdb5c31ca67aeb8e04",
+  "verified_score_tables": 63,
+  "cases": 12,
+  "producer_script": "scripts/plot_da_publication.py",
+  "score_sources": "comparison/sources.csv",
+  "path_base": "Visualization/da",
+  "artifacts": [
+    {
+      "path": "HAP-RD/auc_params/points.csv",
+      "status": "present",
+      "size_bytes": 232,
+      "sha256": "4fe637bc93867207dc73696466a0de321c9bb40f3e0bd05be86486e5f22a5e52",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_01_bike_sequence1_05.csv",
+      "status": "present",
+      "size_bytes": 24461,
+      "sha256": "de30afb757479e2ff2813b4c2744863a2a81037d51d2795aebd72e109049e595",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_01_bike_sequence1_05.pdf",
+      "status": "present",
+      "size_bytes": 25351,
+      "sha256": "742bc7973181e925451107d0e6c9ec76fb386901b565e9e465f4b231834dae80",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_02_crossroads_sequence3_02.csv",
+      "status": "present",
+      "size_bytes": 37341,
+      "sha256": "d211f194f18f04d05745635c2ed2268d2791b4f3fd032fba3c1833e3b58669f1",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_02_crossroads_sequence3_02.pdf",
+      "status": "present",
+      "size_bytes": 28481,
+      "sha256": "3b2176cc5cddd6c7f1fb76484ba955c8dfb6b1021ea88d8304ed3e24a7f94da0",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_03_farmland_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24179,
+      "sha256": "28ded47348a7da2e101d901b86a606d40037dfd075a973d322cf471e8dd61034",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_03_farmland_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25385,
+      "sha256": "d002e0d99f6aca78b2318db0e4c33afc5e52812fed4cead0007b1842e998375a",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_04_highway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24252,
+      "sha256": "253737563fe50555135d031e002ca652e47c35f44102ba119690d440003be1e6",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_04_highway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 24972,
+      "sha256": "e5e7c3de043072377e4921f07e830d1aa082e5d83e51abfb451ccdcbd9d6f1b6",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_05_railway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 22554,
+      "sha256": "6a54151229b96a9b0b83a639849a7d790da18a2bec3c0b504ebf3726097888ba",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_05_railway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25583,
+      "sha256": "9b437f2e5527a2dfcae8460920437c919239f316616b87d31e69aba8d59ca4c2",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_06_solar_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24354,
+      "sha256": "4e104b3bafa2f4518c7761bb6ada2807c99a692e420f0c81d5b7231d82ea2189",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_06_solar_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25044,
+      "sha256": "b20f05f36e7d35ae0bed7e0814dd7a34ab87782dbb0f00e5915ca19fca73da0d",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_07_vehicle_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24588,
+      "sha256": "60241456f87144344cdf92d3ded6aa91d348e5e2f6b00aa2f7491978535e9f00",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_07_vehicle_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25547,
+      "sha256": "895091767ada7a8c3dfe761d0ab4ebbd0a84a81280531c2630143d30b01007e7",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_08_bike_sequence1_07.csv",
+      "status": "present",
+      "size_bytes": 20205,
+      "sha256": "4baaac93cd3c611f3dccd6c14a32a495754afcf332dbe0d8c3059826a7850e9d",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_08_bike_sequence1_07.pdf",
+      "status": "present",
+      "size_bytes": 24292,
+      "sha256": "9e8fbbef083f2d677f2200528892dadf957bd28ff97a59d35dd16a3b3db9f18e",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_09_solar_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 14574,
+      "sha256": "5bd76910a4ae5f9032190dbcd1a6127fdd7052a9d641c85870fac943d6e0b1bc",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_09_solar_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 22710,
+      "sha256": "bb9ac6e5f82b8652d8f8a044b6bbf1b0879c1a77ea0fbb979c9ee488237a7f18",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_10_highway_sequence3_01.csv",
+      "status": "present",
+      "size_bytes": 22308,
+      "sha256": "4ade76ef5bb33cc324964cfe19324be5201b6ee8400035d7ef60fa6591e579df",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_10_highway_sequence3_01.pdf",
+      "status": "present",
+      "size_bytes": 25465,
+      "sha256": "5fdb6690705bcaaa34b842388c65ffcdcbcad9921462c6e0390fe145b520c80c",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_11_crossroads_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24345,
+      "sha256": "7cb9ae7d4685db3d0014050f0faed193ad4f52e7da23630cdbcf51887ef2013a",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_11_crossroads_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 24967,
+      "sha256": "213b75210ad7341b2a3fa540a68c97ef544e0978ade6eff3379841b38763eeea",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_12_highway_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 21056,
+      "sha256": "cf02f681981a6df4c9af6ad93e20405a46a9785cd810a01a277d567d911808bd",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/frame_scores/case_12_highway_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 24868,
+      "sha256": "ab1c70f82f7828db16d7df3333db01498fccb08a60bcd138eeddab0386e1487f",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/macro.csv",
+      "status": "present",
+      "size_bytes": 491275,
+      "sha256": "ebcfcf16cba6c82d20353743145872fb8261e3a2eba04b47f64d7d5490597212",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/macro.pdf",
+      "status": "present",
+      "size_bytes": 23597,
+      "sha256": "67b592fa38bd478604a5003aaac08dffa4599e8178004e8e7bb3042683b98089",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/macro.svg",
+      "status": "present",
+      "size_bytes": 42184,
+      "sha256": "e5928f31e4eadd05ebaf80be836c7b054674d166b2bf695b375200fe7addd491",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/scenes.csv",
+      "status": "present",
+      "size_bytes": 1155461,
+      "sha256": "63f585972498114a045c21b7ef00544cf4da351988ce505f707cafea8f663030",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/scenes.pdf",
+      "status": "present",
+      "size_bytes": 46219,
+      "sha256": "f564ad986266d34de304935babb322f54173f90d310abfbdf37489fc151035ef",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/roc/scenes.svg",
+      "status": "present",
+      "size_bytes": 129998,
+      "sha256": "5c40059541fe8e9fb56efb8edabaf1acd3d33ee543d557c3e1a9786c4749d981",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/score_distribution/test_scores.csv",
+      "status": "present",
+      "size_bytes": 122297,
+      "sha256": "0bcd56d45e266743eb44737f113ea885dcb063d142b1d72afd3a4d0c460ce8bd",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/score_distribution/test_scores.pdf",
+      "status": "present",
+      "size_bytes": 27848,
+      "sha256": "6a3d5a32e520136c47b5c04e971fe7b69df65fcfe15c3df49aa2e0abb9403a2f",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD/score_distribution/test_scores.svg",
+      "status": "present",
+      "size_bytes": 101687,
+      "sha256": "bc2ec91e04f9677aa24b98101ba60ebd921d5d764507f02e4b45e6b905e70617",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/auc_params/points.csv",
+      "status": "present",
+      "size_bytes": 242,
+      "sha256": "b9207401925652737d964511b49339c1e7d3cf263d189265c6874cdd7b252007",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_01_bike_sequence1_05.csv",
+      "status": "present",
+      "size_bytes": 24455,
+      "sha256": "2a39a6e30a286fa7831293bdc5fe024f9da22ca6e35af06be49240880e7fa3ce",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_01_bike_sequence1_05.pdf",
+      "status": "present",
+      "size_bytes": 25487,
+      "sha256": "abe39b553cd0281676030801549878ec15eeb560480660c3bbaf4c0383e36fc9",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_02_crossroads_sequence3_02.csv",
+      "status": "present",
+      "size_bytes": 37315,
+      "sha256": "70195ae3001d6f7c00bd5846737d6709ef54bc27e4f867d9ae70f06a78f1eaca",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_02_crossroads_sequence3_02.pdf",
+      "status": "present",
+      "size_bytes": 28623,
+      "sha256": "ef2dcae5a92f8676d667865f1ba36498e1b5eecd8d55b8e2c62a26a1c362b4a7",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_03_farmland_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24070,
+      "sha256": "a05fc02567b82a65f1b41c12673ddc76255a1d3e3c1b1ff8c23844d3b3eaaf81",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_03_farmland_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25433,
+      "sha256": "46fee4c7aba2832bf36af31df606ce6de3b316b3bdef88d56b6c0b86149ff0cd",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_04_highway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24134,
+      "sha256": "ca1eda07973a323351f08a3c5a0141a137d86281963cfe4b1d86d256044cd779",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_04_highway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25205,
+      "sha256": "e825699a94d6ed1fbb3a5fa4560e13086f727def29db6cf40a11c126b2bdeaa8",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_05_railway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 22476,
+      "sha256": "a0d83e6dcc7543c7de2d2706840ac860de3a1b4db4f51ccd9fc35f561d068810",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_05_railway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25556,
+      "sha256": "f18e9ba90502ec5ad03b7313fc01cfd92943c121429a345b2a2ebfe815d316cd",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_06_solar_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24253,
+      "sha256": "82d20b13954f03fc77622d8d10a2354f50e1f678799e2a413f0f5fe792291903",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_06_solar_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25432,
+      "sha256": "7e3037b3aadb677c6ed292506c5f6f313c918a4e1728036e6a27c863ad5e3f4e",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_07_vehicle_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24625,
+      "sha256": "0d47dacbc144926aff2d97e10af0fda1b79c66a7ecd3a161f1e06bf89a777186",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_07_vehicle_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25577,
+      "sha256": "2d6d6315614114ceeeb2611038b2b73bdbc93a079bdd8eca7ac1f7a02732d09d",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_08_bike_sequence1_07.csv",
+      "status": "present",
+      "size_bytes": 20231,
+      "sha256": "eab0d97a02df7b114879edb1dd43c94418c714da133857b16a9b073c0c501ee3",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_08_bike_sequence1_07.pdf",
+      "status": "present",
+      "size_bytes": 24261,
+      "sha256": "a3da78fad816d7c88097eb56022bbf821ade3125aad67a71bda3e5b63e02e09f",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_09_solar_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 14540,
+      "sha256": "90fdbab4f2bd96d870663bc32e75ebd6c32f2bc19cff3851e6a0282efe77a442",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_09_solar_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 22874,
+      "sha256": "d96eafdbc474c758dbac181dba2ebf3f6a0e0def5b00c5fc40bfa5edee765e99",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_10_highway_sequence3_01.csv",
+      "status": "present",
+      "size_bytes": 22346,
+      "sha256": "5528370eb388de29b17035a14f8e4dd4304aad4234d1fecdd613e9c42bc5eeb5",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_10_highway_sequence3_01.pdf",
+      "status": "present",
+      "size_bytes": 25421,
+      "sha256": "64e123bfbbcfbbfdcf6117004249ff9502ae24f1eaf1a2e54580190359a5541c",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_11_crossroads_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24312,
+      "sha256": "387c2a4f3ebb0156cf3ee6205d22e4b6f203f739edb5c2dee4e8e10755a267ee",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_11_crossroads_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 24810,
+      "sha256": "d2c16b93020c45af2137a74d5eb81a95c572687cec78bdc9b648cede9f386d81",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_12_highway_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 21070,
+      "sha256": "dbf514a264783ee4eeed3e195aa8190e695a5d09486b9e583213b0e3f777325f",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/frame_scores/case_12_highway_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25096,
+      "sha256": "559643b1a692c7aca36a56d9c9f77d5d6f79e7883b36c477f372e37b4c4ae895",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/macro.csv",
+      "status": "present",
+      "size_bytes": 497173,
+      "sha256": "d0b7324206e73c0100a7c5767d8c49093c4aaa3a0adb30f1d53fda25d7df7e92",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/macro.pdf",
+      "status": "present",
+      "size_bytes": 24824,
+      "sha256": "b959ef446397ed94beed5daa76ba02fd03b1bc8cc39409cd3820ea403a5ba582",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/macro.svg",
+      "status": "present",
+      "size_bytes": 43709,
+      "sha256": "4945039953db7552749ec28aca33b602379175c6db64df8fcbd4727bfb8299cc",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/scenes.csv",
+      "status": "present",
+      "size_bytes": 1176864,
+      "sha256": "d61438b5948b0ecae91249d1446573f5dfb6ff3aadab0d05c6290efc86839ce1",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/scenes.pdf",
+      "status": "present",
+      "size_bytes": 47136,
+      "sha256": "9caf03ba3bfdcbd79f824a236c5db028b1cc01e334b862857d1b9b2a714eb642",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/roc/scenes.svg",
+      "status": "present",
+      "size_bytes": 131954,
+      "sha256": "f2a81da53457bf070d3a6f0b93c54cbb0ebbe10b52dc363ba8e518abfb16bc4c",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/score_distribution/test_scores.csv",
+      "status": "present",
+      "size_bytes": 122142,
+      "sha256": "a2aadb42840e01088bff5805fa450d3854d6c412827392f1e448b5d4cf0380ab",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/score_distribution/test_scores.pdf",
+      "status": "present",
+      "size_bytes": 27138,
+      "sha256": "be746d36db192aee2df406eaeb996f2d5b755de59e1d37eac868fc97185b29f4",
+      "storage": "git"
+    },
+    {
+      "path": "HAP-RD-Lite/score_distribution/test_scores.svg",
+      "status": "present",
+      "size_bytes": 100091,
+      "sha256": "cc11a6bd65062156bb91aff0b874ecff5b570d58b142d0ba2ca5b059e3b47798",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/auc_params/points.csv",
+      "status": "present",
+      "size_bytes": 225,
+      "sha256": "bf220d0999344aaeb6d5e92173ef1533c528b594091a7fb620f06e7b9b1505cb",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_01_bike_sequence1_05.csv",
+      "status": "present",
+      "size_bytes": 24563,
+      "sha256": "0e678f73f647047b98f0d71eea2d45ca80a26847a3b54383a1257177ebd8d19a",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_01_bike_sequence1_05.pdf",
+      "status": "present",
+      "size_bytes": 25075,
+      "sha256": "6c554048db4eff83ad5d9079fb37f425fb3960275594e041eab12dfa1b205002",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_02_crossroads_sequence3_02.csv",
+      "status": "present",
+      "size_bytes": 37258,
+      "sha256": "0de546a3a905685dcfa80132533b8a6247dbcfbc8d4634d8ab4010db40bbcda3",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_02_crossroads_sequence3_02.pdf",
+      "status": "present",
+      "size_bytes": 28475,
+      "sha256": "f9db530546f2e5987868dedb4909999387c4dd37ba7dbe40a9ebfac6bc7d0bbe",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_03_farmland_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24190,
+      "sha256": "4eb3b8fa1cbe50bbbe6266080c823d281f7c874af1373ee5fc2bcf5bfbb53af2",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_03_farmland_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25095,
+      "sha256": "8da341004d4a17a2d68b8fa874e6e2c21c9fdd2700f067ce187bda5fc9c0e81c",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_04_highway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24300,
+      "sha256": "8eef2135c6ae606cf65dad13dadad82600b33cb95fdd87ef4a7b1b60c8eb36b4",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_04_highway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 24839,
+      "sha256": "0b8369dd6b65d313f010d1e7391a88c77ebad83438f1b956796895aafb573e24",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_05_railway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 22630,
+      "sha256": "6a52dba11b393cda27af47b2acb28d49ce00e68ff1064e7ed26741ea694cafac",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_05_railway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 25268,
+      "sha256": "867cdf5121456c530c906edb626e8e526459903775d40c9842caf2f7acba1a90",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_06_solar_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24344,
+      "sha256": "de26670e3aaacc3b0c8570c61f7f5efaa6948eb21802c51e0578225b3dcccc55",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_06_solar_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 24773,
+      "sha256": "450888f3893f5718f83422fb5a31a2a96aded1630711273d919b484171a39e48",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_07_vehicle_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 24575,
+      "sha256": "778b177e9bed4e825ca2aa0f86d232b2d64671c81d125e192f287f23ebd8a2cc",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_07_vehicle_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 25073,
+      "sha256": "312a9c290dbf85cac2e6511230de3f2f067b0e4d00ce507b94f82f9480302939",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_08_bike_sequence1_07.csv",
+      "status": "present",
+      "size_bytes": 20288,
+      "sha256": "4943c5bfc0573e6b0397caaefd5d8654aba08aff23fbb0e051e5adec57f32af2",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_08_bike_sequence1_07.pdf",
+      "status": "present",
+      "size_bytes": 23987,
+      "sha256": "c26c5a44856a8d5b836f966ec1319074491dc6a2cc4d802c0cdfc0ca86cde71b",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_09_solar_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 14569,
+      "sha256": "072d6b8ad89750e85085207036054abe5ea0d331d48a50d986f95b5b94d0a34e",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_09_solar_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 22439,
+      "sha256": "12b6985f9fbc0e282bb70adfc0ac5690d13fb8c0d97bae0caa939882f08b8269",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_10_highway_sequence3_01.csv",
+      "status": "present",
+      "size_bytes": 22300,
+      "sha256": "5f51b6dfe662a8f9654e46bbf35e3577c23d0caf376908269b6038375d43ec7c",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_10_highway_sequence3_01.pdf",
+      "status": "present",
+      "size_bytes": 25405,
+      "sha256": "6ce859487394d8a0b6eddc93b37afe62cfd4f586aa9b075b90b7fdce5dba2df0",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_11_crossroads_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 24293,
+      "sha256": "df729cb63e79c5e228d14c40d5dcc2365e5ef8a219ffff70c99f35a1c6d0329b",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_11_crossroads_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 24711,
+      "sha256": "6e29d1d3d34ab1a8c78652e73eea2c9f39f7842d92d3205bea2979f896394e95",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_12_highway_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 21039,
+      "sha256": "38f3bb17f709063b945bdcfd49c9b9d228a587ee2ccd70749090330723da1245",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/frame_scores/case_12_highway_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 24742,
+      "sha256": "4c39680378b258e24b9e145a98e9e082fc1de8b1618176d5a28ed53ff4356cae",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/macro.csv",
+      "status": "present",
+      "size_bytes": 483288,
+      "sha256": "7bba28db04391f5ce4833d2b3ca2e80c2b0a6fe219c03372361c13a3bd62fa56",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/macro.pdf",
+      "status": "present",
+      "size_bytes": 23894,
+      "sha256": "e31bb3ab162103a1b90f913a78d5d0065abcdde1bec6e10fc019c3680aa12fda",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/macro.svg",
+      "status": "present",
+      "size_bytes": 43892,
+      "sha256": "a86e278884c3e0c1a7329b5b9cadcf2f5857308bd7de3356f4d301fe9a8d5312",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/scenes.csv",
+      "status": "present",
+      "size_bytes": 1143975,
+      "sha256": "3efcaaca4dbb971e4fc65c1b23527dfc592261370a27481f0a4b63be4594549c",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/scenes.pdf",
+      "status": "present",
+      "size_bytes": 46300,
+      "sha256": "431ed2ee1996a7551f8c568bdd09fde4e65548d4c252151d70681c0d34965bf5",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/roc/scenes.svg",
+      "status": "present",
+      "size_bytes": 130928,
+      "sha256": "e2ede673b140bb13caef3e1f8875b11117484bb67ecf531129408eca6c1f216e",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/score_distribution/test_scores.csv",
+      "status": "present",
+      "size_bytes": 122440,
+      "sha256": "5effe05db0f4e2598e23bf0d45d7a1e66cfafe373b533bc7a2c23cc2b8bff062",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/score_distribution/test_scores.pdf",
+      "status": "present",
+      "size_bytes": 27396,
+      "sha256": "bf2acbb8ac748f5cc54b75c2b606a807a8e7f751c67398a2fc78939dff5444e8",
+      "storage": "git"
+    },
+    {
+      "path": "PT-RD/score_distribution/test_scores.svg",
+      "status": "present",
+      "size_bytes": 99142,
+      "sha256": "36b2a795e18041261177479cbea1b3aaa924200d82c5d0d2d2380da1bcb78761",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/auc_params/auc_params.pdf",
+      "status": "present",
+      "size_bytes": 15351,
+      "sha256": "549c0e05b259dcab727890a6c7a34b4a8049b0c0e0092e8948ddaa91060a78c1",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/auc_params/auc_params.svg",
+      "status": "present",
+      "size_bytes": 17748,
+      "sha256": "1efce3b246bf887f7b4d7dac9ddeb6ff1149747502b11b5ae5a2be0cffc21414",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/auc_params/points.csv",
+      "status": "present",
+      "size_bytes": 577,
+      "sha256": "29c52317d2cbc9adfa7b046df018831a39cd2eff8f817f3b9834b3fd6af28b80",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_01_bike_sequence1_05.csv",
+      "status": "present",
+      "size_bytes": 70304,
+      "sha256": "d3b6ab0f9cb55c0553afcbe0c4f27fb46b12f45afa93ce38508da5264c1b8e17",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_01_bike_sequence1_05.pdf",
+      "status": "present",
+      "size_bytes": 692184,
+      "sha256": "16764f46b8f503b2fc072473deb14eb85630fa88b31094b53ed14f9500aecfb6",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_01_bike_sequence1_05.svg",
+      "status": "present",
+      "size_bytes": 1025281,
+      "sha256": "3ccdd9a07e80cc3d724474893ff142f90ccc3ac2d7354e90a564345337b69afb",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_02_crossroads_sequence3_02.csv",
+      "status": "present",
+      "size_bytes": 107731,
+      "sha256": "6f8db83a9afef540e757eeb66b3cd0ace94217a82481d42fcb4ac77b5424fdca",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_02_crossroads_sequence3_02.pdf",
+      "status": "present",
+      "size_bytes": 626922,
+      "sha256": "467c734c8ad58943f20cfbe4088bed2b88c318aeb89036f8121a599feb824dd4",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_02_crossroads_sequence3_02.svg",
+      "status": "present",
+      "size_bytes": 983838,
+      "sha256": "8f703a4cabf38f18045d8414bdfde315407946e6f0801b1ec9353ebef869a843",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_03_farmland_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 69320,
+      "sha256": "922a3a4db47931cf26072adca3c1723e4a2104da52ad0d1b03079e99da9c95c9",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_03_farmland_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 680809,
+      "sha256": "f7952538869f7f06d771937254b9e9982095bdeec7e6c7359caf3962fa177951",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_03_farmland_sequence1_01.svg",
+      "status": "present",
+      "size_bytes": 1001159,
+      "sha256": "33a0ab5e8cfe5373529023d46e3105de427961821c33320b4195194dec97216e",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_04_highway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 69967,
+      "sha256": "8187cae4a83bbfee7543287ba4c366c1f6020221f7caa319ae85e5b604d9d9d9",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_04_highway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 595266,
+      "sha256": "6dbee7924d5688c156611b2afffa77f732ea75180532938c73bc5d3e092ae2df",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_04_highway_sequence1_01.svg",
+      "status": "present",
+      "size_bytes": 891204,
+      "sha256": "27d11a36414bbd905bbc648a9f37df9a3c556ea50cc64bbf70d9152ed788ab44",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_05_railway_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 65133,
+      "sha256": "42c293d4ee414834c8849c1d26b0809bce8c22da5a28dabfb59db6ef7be390bc",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_05_railway_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 624803,
+      "sha256": "8b9ef4bbf50874933f0478cfe450a9d463f3440ef21628e21f9ef88ca3ae0369",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_05_railway_sequence1_01.svg",
+      "status": "present",
+      "size_bytes": 926972,
+      "sha256": "7df4ca299e31115cd20dd4ebd07a401d84dbfc598b1f985132270bce663df4e6",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_06_solar_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 70232,
+      "sha256": "141a9f8fae7a8e8e7ac133edf1d4e98e8fa8685130e5152513355fe4819e8c66",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_06_solar_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 768911,
+      "sha256": "d4aa0b0be021563f3145d4a708e0caeaf06303ac96e8f69dfdaca17340ecb8f4",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_06_solar_sequence2_01.svg",
+      "status": "present",
+      "size_bytes": 1129776,
+      "sha256": "ace1defe1dfe7663a55cce0d46e35d0d5a2986d2eda72c8b1e3f11453e1799cb",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_07_vehicle_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 70613,
+      "sha256": "436be45adde25b23ca200d088111c3018526aa8977044bed63f08d5fe43c4345",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_07_vehicle_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 810213,
+      "sha256": "063e7979549ad28be5a0162aa1dfbbeb014519df3540167c35ab9650d38f12f1",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_07_vehicle_sequence2_01.svg",
+      "status": "present",
+      "size_bytes": 1204981,
+      "sha256": "be725866ec3883b04cc1ef688a26ab2692f9d2fd9da3b6c6fd080b45d5cb82e0",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_08_bike_sequence1_07.csv",
+      "status": "present",
+      "size_bytes": 58095,
+      "sha256": "5762255172d6f38d465d93784173f742400c2c129df06dfc6ef65e0a675da71f",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_08_bike_sequence1_07.pdf",
+      "status": "present",
+      "size_bytes": 670916,
+      "sha256": "0f89f6974d8affcafac75e1844384d4b30af405e2bd2429f54c5ea10dd9db670",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_08_bike_sequence1_07.svg",
+      "status": "present",
+      "size_bytes": 991449,
+      "sha256": "5e351a9989cc42ed551a154ff632d081e603e835d6041d582c1ad316d11c3d9f",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_09_solar_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 42276,
+      "sha256": "a4ee0c988c767b392abe5acf47b9fb5090ba41f13e1da967ed6ce88a5e5e5e06",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_09_solar_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 603175,
+      "sha256": "6316fc5d56ff0e597323058b2bbc376f708cdefa5f2f14db4d6e3c2af56dd9e1",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_09_solar_sequence1_01.svg",
+      "status": "present",
+      "size_bytes": 887458,
+      "sha256": "857b026833c867634aea1b2c28354e99a74522d25f6c2e714ff507115deb4d02",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_10_highway_sequence3_01.csv",
+      "status": "present",
+      "size_bytes": 64463,
+      "sha256": "e5de76390fcacfc3dbed2473e041645fe026766c3f6f79ec9cc674251646bf22",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_10_highway_sequence3_01.pdf",
+      "status": "present",
+      "size_bytes": 420520,
+      "sha256": "32331bcdf337ddad03687408206b49cfec585b8262adadeac766ddbad9909933",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_10_highway_sequence3_01.svg",
+      "status": "present",
+      "size_bytes": 641129,
+      "sha256": "3fc5b3e1acafd8e650bc6c1169807ecd60c5de66b7aabce482395aeda2d48b93",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_11_crossroads_sequence1_01.csv",
+      "status": "present",
+      "size_bytes": 70231,
+      "sha256": "35816c6fbcf42023e5f77af03395d2183f75286f12cf9c4ee292630a39b9b607",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_11_crossroads_sequence1_01.pdf",
+      "status": "present",
+      "size_bytes": 623460,
+      "sha256": "06658d62b1f8f1ae43cd9a8a5bc1c378588c639fd3d9ec7c550449d753a0513c",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_11_crossroads_sequence1_01.svg",
+      "status": "present",
+      "size_bytes": 946995,
+      "sha256": "22e544234907bac2b3321ea3ed3f7c191c82fc9e46dd8e2dcf2d372976b8699b",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_12_highway_sequence2_01.csv",
+      "status": "present",
+      "size_bytes": 60818,
+      "sha256": "f072eb811fd4f3913b2176102dc89a923df5b5bf789016f2e54385a85513b472",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_12_highway_sequence2_01.pdf",
+      "status": "present",
+      "size_bytes": 655511,
+      "sha256": "a263655fd2f69dcf50e1273b11d5c3c4bd91165bb373d83294b6ee6d57378baf",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/case_12_highway_sequence2_01.svg",
+      "status": "present",
+      "size_bytes": 976772,
+      "sha256": "6c7db11aff5999871b5716ffd6052304e0c286f22d5c3349e8956c34cb423188",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/cases.csv",
+      "status": "present",
+      "size_bytes": 1665,
+      "sha256": "5f9551bd31286921c9f4a9bf913f013830a9c54ce841010be0975148eb4932ba",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/illustrated_frames.csv",
+      "status": "present",
+      "size_bytes": 2930,
+      "sha256": "5e6d86d5eb6f2b0824dbc5b6babd26113b0b86033bf367211ba8f51fbdef17cf",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/paper_panels.pdf",
+      "status": "present",
+      "size_bytes": 75409,
+      "sha256": "6953dfa8fefa6e412f5d527bcd77024c4b91abb6976c2d35214b55fbc78ae827",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/frame_scores/paper_panels.svg",
+      "status": "present",
+      "size_bytes": 204198,
+      "sha256": "50d159a3b61f3e6dec13f82f58538ce3777bb50976dad92503cffc316514a374",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/roc/macro.csv",
+      "status": "present",
+      "size_bytes": 1793435,
+      "sha256": "57a94cc2d60e1a44ee044d85dfdfdda56872402cf36f1ff3b8d43d8187574d6e",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/roc/macro.pdf",
+      "status": "present",
+      "size_bytes": 54193,
+      "sha256": "6242db390acf8c06b425bc34775a23a2dc6601863e71ec96fd21a6f7e68ff1f6",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/roc/macro.svg",
+      "status": "present",
+      "size_bytes": 116842,
+      "sha256": "08da36b4e21a66522f78740d7d8e572102f62b48f509b377a286f496a4f0c98a",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/score_distribution/paper_panels.csv",
+      "status": "present",
+      "size_bytes": 229578,
+      "sha256": "84dc25f7b40d6b341fb01db5773f699c6e582426a24bb5f91af86502d12a6696",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/score_distribution/paper_panels.pdf",
+      "status": "present",
+      "size_bytes": 32963,
+      "sha256": "218c13d39e3b340fa68f8bb59a1b90e04b8c281004232348b6dc8946ee098e24",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/score_distribution/paper_panels.svg",
+      "status": "present",
+      "size_bytes": 164265,
+      "sha256": "cfd231dd50cde77646b8b41279b1afd28a4f0c1257699dc9cc47ebcde0e6df69",
+      "storage": "git"
+    },
+    {
+      "path": "comparison/sources.csv",
+      "status": "present",
+      "size_bytes": 18414,
+      "sha256": "aa433d5856e83d1e3a7911247907125d1fa39fca3316c12b5c0200e3dd3e0128",
+      "storage": "git"
+    }
+  ]
+}

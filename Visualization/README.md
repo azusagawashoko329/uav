@@ -1,4 +1,25 @@
-# Drone-Anomaly 测试集热力图
+# Drone-Anomaly 论文可视化
+
+## 定量图与编辑数据
+
+`da/<模型>/<图表类型>/` 保存各模型自己的图与数据。`da/comparison/` 保存使用同一批测试帧的三模型对照。论文版 Lite 使用四组独立 Q。图表以英文标注，曲线和文字保存为矢量 PDF，主要图附可编辑 SVG。带原帧预览的时间轴内嵌缩略 RGB 图像。
+
+| 图表类型 | 论文对照入口 | 绘图数据 |
+|---|---|---|
+| 帧级异常分数 | [主文拼图](da/comparison/frame_scores/paper_panels.pdf)、[案例目录](da/comparison/frame_scores) | [入选片段](da/comparison/frame_scores/cases.csv)、[插图帧键](da/comparison/frame_scores/illustrated_frames.csv)、每片段同名 CSV |
+| 正常与异常分数分布 | [对照 PDF](da/comparison/score_distribution/paper_panels.pdf) | [绘图分箱](da/comparison/score_distribution/paper_panels.csv)、各模型七场景 `score_distribution/test_scores.csv` |
+| ROC | [DA 宏平均 PDF](da/comparison/roc/macro.pdf) | [宏平均坐标](da/comparison/roc/macro.csv)、各模型 `roc/scenes.csv` 的逐场景、逐种子 ROC 点 |
+| AUC–Params | [三模型对照 PDF](da/comparison/auc_params/auc_params.pdf) | [逐种子 AUC/EER 与可训练参数](da/comparison/auc_params/points.csv) |
+
+帧级曲线复用三个种子 42、43、44 的原始分数，线为均值，阴影为样本标准差。各方法用独立的分数纵轴，粉色背景对应帧级异常标签。先按二值标签找有正常帧上下文的连续异常片段，再用九组方法与种子的片段 AUC 中位数筛选清晰案例。保留每场景一个示例、额外清晰案例，以及分离度低和方法差异大的示例。片段 AUC 用于选例，正式 AUC 采用全部测试帧。原帧路径相对于 Drone-Anomaly 数据根。
+
+时间轴主文拼图选用 Farmland `case_03`、Highway `case_04` 和 Crossroads `case_11`。各片段也有单独的三方法图、同帧 RGB 预览和逐帧 CSV，可按需要拆分排版。
+
+分数分布在各模型、各场景内为两类使用相同分箱，每个种子按类别归一为概率密度，再等权平均三个种子。ROC 按七场景、三个种子等权平均，宏平均曲线面积与正式宏平均 AUC 一致。参数量统计可训练部分。两类全量统计的数据源、原始提交和划分指纹见 [输入索引](da/comparison/sources.csv)。
+
+使用 [出图脚本](../scripts/plot_da_publication.py) 从现有正式评分表重建，依赖 NumPy、scikit-learn、Matplotlib（3.7 或更高版本）和 Pillow。[产物索引](da_paper_artifacts.json) 登记出图提交、文件大小和 SHA-256。
+
+## 测试集热力图
 
 PT-RD、HAP-RD 和四组独立 Q 的 HAP-RD-Lite 各覆盖 DA 七个场景。逐模型、逐场景从 seed 42、43、44 中选正式测试 AUC 最高的 checkpoint，AUC 完全相同时选较小 seed。选用的 checkpoint、AUC、JPG 数和色阶记录见 [DA 输出索引](da_index.csv)。
 

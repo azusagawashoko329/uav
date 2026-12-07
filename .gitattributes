@@ -5,3 +5,5 @@ ablation/da/publication/**/*.csv -text whitespace=cr-at-eol
 experiments/da/appearance/20261203_pt_rd_flatten_s*/results/*_scores.csv -text whitespace=cr-at-eol
 experiments/da/aggregation/20261119_laga_lggd_a0_s*/results/*.csv -text whitespace=cr-at-eol
 experiments/uit/appearance/20261120_formal_lllg_hap_rd_*/results/*.csv -text whitespace=cr-at-eol
+# Preserve Matplotlib's SVG path wrapping in archived paper figures.
+Visualization/da/**/*.svg -text whitespace=-blank-at-eol
