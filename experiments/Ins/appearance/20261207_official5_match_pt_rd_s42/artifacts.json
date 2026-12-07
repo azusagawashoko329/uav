@@ -1,4 +1,45 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "path": "ckpt/yoke-suspension/epoch_010.pth",
+      "epoch": 10,
+      "size_bytes": 1069169398,
+      "sha256": "604a0bbbf72aa913ec1987b142323151eb4db1fa2bf5d8266c6dd2ec5c9efae3",
+      "status": "present",
+      "run_id": "20261207T155021Z_ins_official5_match_200ep",
+      "storage": "local ignored; no external backup registered",
+      "producer_script": "scripts/insplad_publication.py",
+      "inputs": [
+        "config.json"
+      ]
+    },
+    {
+      "path": "results/yoke-suspension/status.json",
+      "run_id": "20261207T155021Z_ins_official5_match_200ep",
+      "status": "present",
+      "size_bytes": 725,
+      "sha256": "79811bfe77b33d02b1532ad67601ae914bc8d1d1e3794076107d036792273ec5",
+      "storage": "git",
+      "producer_script": "scripts/insplad_publication.py"
+    },
+    {
+      "path": "results/yoke-suspension/checkpoints.json",
+      "run_id": "20261207T155021Z_ins_official5_match_200ep",
+      "status": "present",
+      "size_bytes": 485,
+      "sha256": "1c0e0ee9b4f34b03f2bcd19a8ee4bbf7cc686bbf6c00fb70d2388ed41d19b785",
+      "storage": "git",
+      "producer_script": "scripts/insplad_publication.py"
+    },
+    {
+      "path": "logs/yoke-suspension.01.log",
+      "run_id": "20261207T155021Z_ins_official5_match_200ep",
+      "status": "present",
+      "size_bytes": 1647,
+      "sha256": "d0caf82c0fcffdc0117708a0d343166c55e3a858dac3a775e0b61dc7b0772af1",
+      "storage": "git",
+      "producer_script": "scripts/insplad_publication.py"
+    }
+  ]
 }

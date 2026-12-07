@@ -1,0 +1,40 @@
+{
+  "status": "cancelled",
+  "run_id": "20261207T155021Z_ins_official5_match_200ep",
+  "time": "20261207T160027Z",
+  "recorded_at": "20261207T160131Z",
+  "replacement_run": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "reason": "Superseded by the complete official training split. Per-image match scoring and final evaluation protocol were retained.",
+  "started_jobs": [
+    {
+      "experiment": "experiments/Ins/appearance/20261207_official5_match_pt_rd_s42",
+      "category": "yoke-suspension",
+      "pid": 158019,
+      "gpu": 0,
+      "log": "logs/yoke-suspension.01.log",
+      "started_at": "20261207T155025Z",
+      "status": "cancelled",
+      "ended_at": "20261207T160027Z",
+      "last_completed_epoch": 12,
+      "saved_checkpoint_epochs": [
+        10
+      ]
+    },
+    {
+      "experiment": "experiments/Ins/appearance/20261207_official5_match_hap_rd_s42",
+      "category": "yoke-suspension",
+      "pid": 158020,
+      "gpu": 1,
+      "log": "logs/yoke-suspension.01.log",
+      "started_at": "20261207T155025Z",
+      "status": "cancelled",
+      "ended_at": "20261207T160027Z",
+      "last_completed_epoch": 20,
+      "saved_checkpoint_epochs": [
+        10,
+        20
+      ]
+    }
+  ],
+  "queued_cancelled": 43
+}
