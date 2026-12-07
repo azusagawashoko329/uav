@@ -5,7 +5,7 @@
   "dataset": "Ins",
   "family": "appearance",
   "variant": "hap_rd",
-  "status": "running",
+  "status": "cancelled",
   "source_commit": "0eb3d750a7460130dccfb1691e662eec50da96b7",
   "scripts": [
     "scripts/run_category.py"
@@ -15,9 +15,9 @@
       "run_id": "20261207T155021Z_ins_official5_match_200ep",
       "source_commit": "0eb3d750a7460130dccfb1691e662eec50da96b7",
       "seed": 44,
-      "status": "running",
+      "status": "cancelled",
       "started_at": "20261207T155025Z",
-      "ended_at": null,
+      "ended_at": "20261207T160027Z",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
       "split": "experiments/Ins/protocols/20261207_official5_capture_disjoint",
       "log": "experiments/Ins/runs/20261207T155021Z_ins_official5_match_200ep/scheduler.jsonl",
@@ -46,7 +46,8 @@
             "free_mib": 32536
           }
         }
-      }
+      },
+      "cancellation_reason": "Superseded by the complete official training split. Per-image match scoring and final evaluation protocol were retained."
     }
   ],
   "result_summary": null,
