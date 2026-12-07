@@ -64,7 +64,7 @@ def image_rows(root, folder):
     return rows
 
 
-def prepare(data_root, output):
+def prepare(data_root, output, *, keep_official_split=False):
     root = data_root.resolve(strict=True)
     output.mkdir(parents=True, exist_ok=False)
     results = {}
@@ -82,14 +82,18 @@ def prepare(data_root, output):
         test_captures = {row["capture"] for row in test}
         test_hashes = {row["sha256"] for row in test}
         train, excluded = [], []
+        overlap = Counter()
         for row in original_train:
             reasons = []
             if row["capture"] in test_captures:
                 reasons.append("same_source_photo")
             if row["sha256"] in test_hashes:
                 reasons.append("identical_file")
-            if reasons:
-                excluded.append({**row, "reason": "+".join(reasons)})
+            reason = "+".join(reasons)
+            if reason:
+                overlap[reason] += 1
+            if reason and not keep_official_split:
+                excluded.append({**row, "reason": reason})
             else:
                 train.append(row)
         paths = {name: output / category / f"{name}.csv" for name in ("train", "test", "excluded")}
@@ -99,6 +103,7 @@ def prepare(data_root, output):
         results[category] = {
             "official_train": train_count, "train": len(train),
             "excluded_train": len(excluded), "exclusion_reasons": dict(Counter(row["reason"] for row in excluded)),
+            "observed_train_overlap_with_test": dict(overlap),
             "shared_capture_groups_before_filtering": len({row["capture"] for row in original_train} & test_captures),
             "test_by_condition": test_counts, "test": len(test),
             "files": {name: {"path": path.relative_to(output).as_posix(), "sha256": sha256(path)}
@@ -109,8 +114,10 @@ def prepare(data_root, output):
     atomic_json(output / "audit.json", {
         "dataset": "Ins", "data_root": str(root), "categories": results,
         "capture_id": "File-name prefix through DJI number and optional parenthesized capture suffix, case-folded.",
-        "policy": "Preserve the full official test split. Within each independently trained category, exclude "
-                  "normal training images sharing a source photograph or byte SHA-256 with any test image.",
+        "policy": ("Preserve the complete official train/good and test splits. Record overlaps without filtering."
+                   if keep_official_split else
+                   "Preserve the full official test split. Within each independently trained category, exclude "
+                   "normal training images sharing a source photograph or byte SHA-256 with any test image."),
         "limitation": "The archive does not provide verified tower or flight identities for group-level disjointness.",
     })
 
@@ -119,5 +126,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--data-root", type=Path, default=DATA_ROOT)
+    parser.add_argument("--keep-official-split", action="store_true")
     args = parser.parse_args()
-    prepare(args.data_root, args.output)
+    prepare(args.data_root, args.output, keep_official_split=args.keep_official_split)

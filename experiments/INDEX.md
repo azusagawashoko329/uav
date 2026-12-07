@@ -1,6 +1,6 @@
 # 实验导航
 
-共 188 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 197 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
@@ -12,7 +12,7 @@
 | `da` | `fusion` | 2 | [查看](#da-fusion) |
 | `da` | `gating` | 2 | [查看](#da-gating) |
 | `uit` | `appearance` | 26 | [查看](#uit-appearance) |
-| `Ins` | `appearance` | 9 | [查看](#ins--appearance) |
+| `Ins` | `appearance` | 18 | [查看](#ins--appearance) |
 
 ## da / aggregation
 
@@ -252,3 +252,12 @@ DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication
 | [20261207_official5_match_pt_rd_s44](Ins/appearance/20261207_official5_match_pt_rd_s44/README.md) | `running` | 未生成 | 1 |  |
 | [20261207_official5_match_hap_rd_s44](Ins/appearance/20261207_official5_match_hap_rd_s44/README.md) | `running` | 未生成 | 1 |  |
 | [20261207_official5_match_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s44/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_pt_rd_s42](Ins/appearance/20261207_official5_fulltrain_pt_rd_s42/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_s42/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_lite_q4_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_pt_rd_s43](Ins/appearance/20261207_official5_fulltrain_pt_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_s43](Ins/appearance/20261207_official5_fulltrain_hap_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_lite_q4_s43](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s43/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_pt_rd_s44](Ins/appearance/20261207_official5_fulltrain_pt_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_s44](Ins/appearance/20261207_official5_fulltrain_hap_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s44/README.md) | `planned` | 未生成 | 1 |  |
