@@ -5,12 +5,50 @@
   "dataset": "Ins",
   "family": "appearance",
   "variant": "pt_rd",
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
   "scripts": [
     "scripts/run_category.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+      "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+      "seed": 42,
+      "status": "running",
+      "started_at": "20261207T160030Z",
+      "ended_at": null,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
+      "split": "experiments/Ins/protocols/official5_fulltrain",
+      "log": "experiments/Ins/runs/20261207T160027Z_ins_official5_fulltrain_200ep/scheduler.jsonl",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/data1/data8tb/liangyuxuan/code/.uav-insplad-official-source/scripts/insplad_scheduler.py",
+        "--workspace",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "--plan",
+        "experiments/Ins/20261207_official5_fulltrain_200ep.json",
+        "--run-id",
+        "20261207T160027Z_ins_official5_fulltrain_200ep"
+      ],
+      "scene_jobs": [],
+      "script": "scripts/insplad_scheduler.py",
+      "environment": {
+        "gpus": {
+          "0": {
+            "uuid": "GPU-35e64f7f-e95e-d3f8-95f0-01ec8531c08f",
+            "name": "NVIDIA RTX A6000",
+            "free_mib": 48525
+          },
+          "1": {
+            "uuid": "GPU-3ae8a423-c7fb-db6c-8c0a-f7da0c5cc8f6",
+            "name": "NVIDIA RTX 5880 Ada Generation",
+            "free_mib": 32536
+          }
+        }
+      }
+    }
+  ],
   "result_summary": null,
   "supersedes": "experiments/Ins/appearance/20261207_official5_match_pt_rd_s42",
   "limitations": [
