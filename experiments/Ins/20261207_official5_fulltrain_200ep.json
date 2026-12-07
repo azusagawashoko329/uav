@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "dataset": "Ins",
+  "split": "experiments/Ins/protocols/official5_fulltrain",
+  "experiments": [
+    "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s42",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_s42",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s43",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_s43",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s43",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_s44",
+    "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s44"
+  ],
+  "gpus": [
+    0,
+    1
+  ],
+  "queue_policy": "One worker per GPU; fill free slots dynamically; larger train sets first.",
+  "checkpoint_epoch": 200,
+  "retry": "One retry per failed category from the most recent checkpoint."
+}

@@ -2,19 +2,19 @@
 
 PT-RD、HAP-RD、HAP-RD-Lite（四组独立 Q）使用种子 42、43、44。每个模型和种子独立训练五个官方设备类别，共 45 个类别任务。输入为单张 256×256 的部件图，教师 DINOv3 冻结。训练 200 epoch，batch 64，AdamW 和 OneCycleLR。每 10 轮保存可恢复的完整检查点，固定第 200 轮评测并保存逐图分数。
 
-## 划分和数据泄漏检查
+## 官方训练和测试划分
 
-从原始 train/good 中排除与本类测试图共享源照片标识或 SHA-256 的裁剪，完整保留官方 2,656 张测试图。源照片标识取文件名中相机编号及之前的拍摄标识，保留原文件名的括号编号。每类模型只从该类的过滤训练清单学习。测试目录及测试标签在第 200 轮权重固定后才用于评分，测试阶段保持评估模式。原始包未提供可核实的杆塔或航线 ID。
+当前主实验完整使用官方的 9,006 张 train/good 训练图与 2,656 张 test 测试图。测试模型接收同样预处理的 RGB 图像。test/good 与各缺陷目录用于计算指标时生成标签。提前固定第 200 轮权重，测试集留作最终评测。
 
-| 类别 | 官方训练 | 过滤后训练 | 完整测试 |
-|---|---:|---:|---:|
-| glass-insulator | 2,298 | 2,229 | 671 |
-| lightning-rod-suspension | 462 | 462 | 167 |
-| polymer-insulator-upper-shackle | 935 | 935 | 337 |
-| vari-grip | 477 | 391 | 225 |
-| yoke-suspension | 4,834 | 3,393 | 1,256 |
+| 类别 | 官方训练 | 官方测试 |
+|---|---:|---:|
+| glass-insulator | 2,298 | 671 |
+| lightning-rod-suspension | 462 | 167 |
+| polymer-insulator-upper-shackle | 935 | 337 |
+| vari-grip | 477 | 225 |
+| yoke-suspension | 4,834 | 1,256 |
 
-[划分审计](protocols/20261207_official5_capture_disjoint/audit.json)及同目录 CSV 登记了每个训练、测试和排除样本。比较已发表结果时，应注明训练集经过同源过滤。 [InsPLAD 官方协议](https://arxiv.org/html/2311.01619)
+[官方完整划分审计](protocols/official5_fulltrain/audit.json)保留了同源或字节重复的观察记录。先前的[同源过滤尝试](protocols/20261207_official5_capture_disjoint/audit.json)采用不同训练清单，实验及中断证据按原 ID 保存。 [InsPLAD 官方协议](https://arxiv.org/html/2311.01619)
 
 ## 评分与归档
 

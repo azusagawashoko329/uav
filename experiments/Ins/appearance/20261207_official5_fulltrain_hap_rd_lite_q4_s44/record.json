@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "id": "20261207_official5_fulltrain_hap_rd_lite_q4_s44",
+  "path": "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s44",
+  "dataset": "Ins",
+  "family": "appearance",
+  "variant": "hap_rd_lite_q4",
+  "status": "planned",
+  "source_commit": null,
+  "scripts": [
+    "scripts/run_category.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "supersedes": "experiments/Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s44",
+  "limitations": [
+    "Use the unchanged official category-wise train/good and test manifests.",
+    "The official release contains related crops across splits, as documented in the split audit.",
+    "Test directory labels are used for metrics after evaluation of the fixed epoch-200 weights."
+  ]
+}

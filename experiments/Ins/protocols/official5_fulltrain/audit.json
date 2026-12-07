@@ -1,0 +1,152 @@
+{
+  "dataset": "Ins",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
+  "categories": {
+    "glass-insulator": {
+      "official_train": 2298,
+      "train": 2298,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "observed_train_overlap_with_test": {
+        "same_source_photo": 68,
+        "same_source_photo+identical_file": 1
+      },
+      "shared_capture_groups_before_filtering": 63,
+      "test_by_condition": {
+        "good": 581,
+        "missingcap": 90
+      },
+      "test": 671,
+      "files": {
+        "train": {
+          "path": "glass-insulator/train.csv",
+          "sha256": "5382cb24734878cc597de6159c4fe1e410fc42fa7f10e5a854ebefd60114de43"
+        },
+        "test": {
+          "path": "glass-insulator/test.csv",
+          "sha256": "a53a4f90345de4a84f5f2c9d0b46640fcfb4c11441d446e079c795b09e16de91"
+        },
+        "excluded": {
+          "path": "glass-insulator/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "lightning-rod-suspension": {
+      "official_train": 462,
+      "train": 462,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "observed_train_overlap_with_test": {},
+      "shared_capture_groups_before_filtering": 0,
+      "test_by_condition": {
+        "good": 117,
+        "rust": 50
+      },
+      "test": 167,
+      "files": {
+        "train": {
+          "path": "lightning-rod-suspension/train.csv",
+          "sha256": "b728e8f1bf7a1f7ffc7ebc444ef0dc536c70bb5dc5eb7456817002728f224c6d"
+        },
+        "test": {
+          "path": "lightning-rod-suspension/test.csv",
+          "sha256": "51599aed8cd0170f9b86239cd621f1b56dc4082b44d8450eabbb6798fe699a15"
+        },
+        "excluded": {
+          "path": "lightning-rod-suspension/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "polymer-insulator-upper-shackle": {
+      "official_train": 935,
+      "train": 935,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "observed_train_overlap_with_test": {},
+      "shared_capture_groups_before_filtering": 0,
+      "test_by_condition": {
+        "good": 235,
+        "rust": 102
+      },
+      "test": 337,
+      "files": {
+        "train": {
+          "path": "polymer-insulator-upper-shackle/train.csv",
+          "sha256": "72d5673b92a044416252400738eb9ff9f023582dfae0ea32baca226d5d0f3ce9"
+        },
+        "test": {
+          "path": "polymer-insulator-upper-shackle/test.csv",
+          "sha256": "df097913bd07739277643a8490fb83e0cec85891f15914d4d43b267b8245d0fc"
+        },
+        "excluded": {
+          "path": "polymer-insulator-upper-shackle/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "vari-grip": {
+      "official_train": 477,
+      "train": 477,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "observed_train_overlap_with_test": {
+        "same_source_photo": 86
+      },
+      "shared_capture_groups_before_filtering": 84,
+      "test_by_condition": {
+        "good": 114,
+        "nest": 63,
+        "rust": 48
+      },
+      "test": 225,
+      "files": {
+        "train": {
+          "path": "vari-grip/train.csv",
+          "sha256": "746462f2abdc460d6dfe41c0a27ecc07c4dff47f3270b48f6a6cd4ec1cb28ddb"
+        },
+        "test": {
+          "path": "vari-grip/test.csv",
+          "sha256": "daca875ea7d927fd6c1ece39f235bdd36db79f7a6c61954fc48a3743e81f6d89"
+        },
+        "excluded": {
+          "path": "vari-grip/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    },
+    "yoke-suspension": {
+      "official_train": 4834,
+      "train": 4834,
+      "excluded_train": 0,
+      "exclusion_reasons": {},
+      "observed_train_overlap_with_test": {
+        "same_source_photo": 1441
+      },
+      "shared_capture_groups_before_filtering": 879,
+      "test_by_condition": {
+        "good": 1207,
+        "rust": 49
+      },
+      "test": 1256,
+      "files": {
+        "train": {
+          "path": "yoke-suspension/train.csv",
+          "sha256": "409eb69ed82007bdaeb27ef1b5bd6c6b10e43e154de20122303fdc4adf9d5ba4"
+        },
+        "test": {
+          "path": "yoke-suspension/test.csv",
+          "sha256": "b7ec05e81b6fb2ba6b9080b8ce2ab99a52a1c1569613a7ad6fed4761f9b7bf59"
+        },
+        "excluded": {
+          "path": "yoke-suspension/excluded.csv",
+          "sha256": "799b653115c97b01102049a47dc66e393712ae40a7d7bb9d4d6f0e40cf4762ae"
+        }
+      }
+    }
+  },
+  "capture_id": "File-name prefix through DJI number and optional parenthesized capture suffix, case-folded.",
+  "policy": "Preserve the complete official train/good and test splits. Record overlaps without filtering.",
+  "limitation": "The archive does not provide verified tower or flight identities for group-level disjointness."
+}
