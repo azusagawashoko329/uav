@@ -1,6 +1,6 @@
 # 实验导航
 
-共 197 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 199 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
@@ -13,6 +13,7 @@
 | `da` | `gating` | 2 | [查看](#da-gating) |
 | `uit` | `appearance` | 26 | [查看](#uit-appearance) |
 | `Ins` | `appearance` | 18 | [查看](#ins--appearance) |
+| `Ins` | `aggregation` | 2 | [查看](#ins--aggregation) |
 
 ## da / aggregation
 
@@ -261,3 +262,10 @@ DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication
 | [20261207_official5_fulltrain_pt_rd_s44](Ins/appearance/20261207_official5_fulltrain_pt_rd_s44/README.md) | `running` | 未生成 | 1 |  |
 | [20261207_official5_fulltrain_hap_rd_s44](Ins/appearance/20261207_official5_fulltrain_hap_rd_s44/README.md) | `running` | 未生成 | 1 |  |
 | [20261207_official5_fulltrain_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s44/README.md) | `running` | 未生成 | 1 |  |
+
+## Ins / aggregation
+
+| 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
+|---|---|---|---:|---:|
+| [20261208_rdppscore_yoke_hap_rd_lite_q4_s42](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/README.md) | `planned` | 未找到 | 1 |  |
+| [20261208_rdppscore_yoke_hap_rd_lite_q4_s43](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43/README.md) | `planned` | 未找到 | 1 |  |
