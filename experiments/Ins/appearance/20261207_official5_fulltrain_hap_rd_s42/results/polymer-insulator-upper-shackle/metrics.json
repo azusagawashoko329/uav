@@ -1,0 +1,124 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_hap_rd_s42",
+  "category": "polymer-insulator-upper-shackle",
+  "variant": "hap_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "72d5673b92a044416252400738eb9ff9f023582dfae0ea32baca226d5d0f3ce9",
+  "test_fingerprint": "df097913bd07739277643a8490fb83e0cec85891f15914d4d43b267b8245d0fc",
+  "guard": {
+    "variant": "hap_rd",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 30248000
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 935,
+  "test_images": 337,
+  "positive_images": 102,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/polymer-insulator-upper-shackle/epoch_200.pth",
+  "checkpoint_sha256": "ae4e838b88751755cc5248e9994f5693102a75f9202f3003e26d4a190f9d2069",
+  "scores_sha256": "9e9b6e2a48700d11f90346a090ff4f23b2e0f511a853327d5690df0a909a47a5",
+  "finished_at": "20261208T053325Z",
+  "auc_percent": 81.41843971631207,
+  "eer": 0.2851063829787234,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

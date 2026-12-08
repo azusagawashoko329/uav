@@ -253,9 +253,9 @@ DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication
 | [20261207_official5_match_pt_rd_s44](Ins/appearance/20261207_official5_match_pt_rd_s44/README.md) | `cancelled` | 未生成 | 1 |  |
 | [20261207_official5_match_hap_rd_s44](Ins/appearance/20261207_official5_match_hap_rd_s44/README.md) | `cancelled` | 未生成 | 1 |  |
 | [20261207_official5_match_hap_rd_lite_q4_s44](Ins/appearance/20261207_official5_match_hap_rd_lite_q4_s44/README.md) | `cancelled` | 未生成 | 1 |  |
-| [20261207_official5_fulltrain_pt_rd_s42](Ins/appearance/20261207_official5_fulltrain_pt_rd_s42/README.md) | `running` | 未生成 | 1 |  |
-| [20261207_official5_fulltrain_hap_rd_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_s42/README.md) | `running` | 未生成 | 1 |  |
-| [20261207_official5_fulltrain_hap_rd_lite_q4_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/README.md) | `running` | 未生成 | 1 |  |
+| [20261207_official5_fulltrain_pt_rd_s42](Ins/appearance/20261207_official5_fulltrain_pt_rd_s42/README.md) | `completed` | [results/summary.json](Ins/appearance/20261207_official5_fulltrain_pt_rd_s42/results/summary.json) | 1 | 100 |
+| [20261207_official5_fulltrain_hap_rd_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_s42/README.md) | `completed` | [results/summary.json](Ins/appearance/20261207_official5_fulltrain_hap_rd_s42/results/summary.json) | 1 | 100 |
+| [20261207_official5_fulltrain_hap_rd_lite_q4_s42](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/README.md) | `completed` | [results/summary.json](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/results/summary.json) | 1 | 100 |
 | [20261207_official5_fulltrain_pt_rd_s43](Ins/appearance/20261207_official5_fulltrain_pt_rd_s43/README.md) | `cancelled` | 未生成 | 1 |  |
 | [20261207_official5_fulltrain_hap_rd_s43](Ins/appearance/20261207_official5_fulltrain_hap_rd_s43/README.md) | `cancelled` | 未生成 | 1 |  |
 | [20261207_official5_fulltrain_hap_rd_lite_q4_s43](Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s43/README.md) | `cancelled` | 未生成 | 1 |  |

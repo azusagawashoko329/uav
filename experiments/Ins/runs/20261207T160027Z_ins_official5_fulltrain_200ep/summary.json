@@ -1,0 +1,113 @@
+{
+  "status": "completed",
+  "jobs": 15,
+  "completed": 15,
+  "per_seed": [
+    {
+      "variant": "pt_rd",
+      "seed": 42,
+      "per_category": {
+        "glass-insulator": {
+          "auc_percent": 79.0839548670874,
+          "eer": 0.21686746987951808
+        },
+        "lightning-rod-suspension": {
+          "auc_percent": 88.44444444444444,
+          "eer": 0.18803418803418803
+        },
+        "polymer-insulator-upper-shackle": {
+          "auc_percent": 80.58823529411764,
+          "eer": 0.2765957446808511
+        },
+        "vari-grip": {
+          "auc_percent": 87.73510352457721,
+          "eer": 0.21929824561403508
+        },
+        "yoke-suspension": {
+          "auc_percent": 68.97857734643154,
+          "eer": 0.3869096934548467
+        }
+      },
+      "macro_auc_percent": 80.96606309533165,
+      "macro_eer": 0.2575410683326878
+    },
+    {
+      "variant": "hap_rd",
+      "seed": 42,
+      "per_category": {
+        "glass-insulator": {
+          "auc_percent": 80.21036527060623,
+          "eer": 0.24268502581755594
+        },
+        "lightning-rod-suspension": {
+          "auc_percent": 89.4017094017094,
+          "eer": 0.21367521367521367
+        },
+        "polymer-insulator-upper-shackle": {
+          "auc_percent": 81.41843971631207,
+          "eer": 0.2851063829787234
+        },
+        "vari-grip": {
+          "auc_percent": 88.4700489963648,
+          "eer": 0.21052631578947367
+        },
+        "yoke-suspension": {
+          "auc_percent": 74.01890333598227,
+          "eer": 0.35294117647058826
+        }
+      },
+      "macro_auc_percent": 82.70389334419495,
+      "macro_eer": 0.260986822946311
+    },
+    {
+      "variant": "hap_rd_lite_q4",
+      "seed": 42,
+      "per_category": {
+        "glass-insulator": {
+          "auc_percent": 78.1506980302161,
+          "eer": 0.25645438898450945
+        },
+        "lightning-rod-suspension": {
+          "auc_percent": 88.95726495726495,
+          "eer": 0.20512820512820512
+        },
+        "polymer-insulator-upper-shackle": {
+          "auc_percent": 78.50646641635379,
+          "eer": 0.2936170212765957
+        },
+        "vari-grip": {
+          "auc_percent": 85.60929350403036,
+          "eer": 0.21052631578947367
+        },
+        "yoke-suspension": {
+          "auc_percent": 74.27759836328897,
+          "eer": 0.34382767191383595
+        }
+      },
+      "macro_auc_percent": 81.10026425423084,
+      "macro_eer": 0.261910720618524
+    }
+  ],
+  "failed": [],
+  "methods": {
+    "PT-RD": {
+      "mean_auc_percent": 80.96606309533165,
+      "sd_auc_pp": null,
+      "mean_eer": 0.2575410683326878,
+      "sd_eer": null
+    },
+    "HAP-RD": {
+      "mean_auc_percent": 82.70389334419495,
+      "sd_auc_pp": null,
+      "mean_eer": 0.260986822946311,
+      "sd_eer": null
+    },
+    "HAP-RD-Lite": {
+      "mean_auc_percent": 81.10026425423084,
+      "sd_auc_pp": null,
+      "mean_eer": 0.261910720618524,
+      "sd_eer": null
+    }
+  },
+  "retained_seed": 42
+}

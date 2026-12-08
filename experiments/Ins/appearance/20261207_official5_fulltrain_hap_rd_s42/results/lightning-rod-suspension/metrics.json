@@ -1,0 +1,124 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_hap_rd_s42",
+  "category": "lightning-rod-suspension",
+  "variant": "hap_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "b728e8f1bf7a1f7ffc7ebc444ef0dc536c70bb5dc5eb7456817002728f224c6d",
+  "test_fingerprint": "51599aed8cd0170f9b86239cd621f1b56dc4082b44d8450eabbb6798fe699a15",
+  "guard": {
+    "variant": "hap_rd",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 30248000
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "train_images": 462,
+  "test_images": 167,
+  "positive_images": 50,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/lightning-rod-suspension/epoch_200.pth",
+  "checkpoint_sha256": "e669c194f386160e99ea4d26d93777967096c05c022d0c4d2b33f4c937df046d",
+  "scores_sha256": "80cd1e633baea7958817e930a803060d7fa08afd9b3244fc1c06fcad709ac8e7",
+  "finished_at": "20261208T072620Z",
+  "auc_percent": 89.4017094017094,
+  "eer": 0.21367521367521367,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}
