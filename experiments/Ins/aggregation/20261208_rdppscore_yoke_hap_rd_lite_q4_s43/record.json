@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "id": "20261208_rdppscore_yoke_hap_rd_lite_q4_s43",
+  "path": "experiments/Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43",
+  "dataset": "Ins",
+  "family": "aggregation",
+  "variant": "hap_rd_lite_q4",
+  "status": "planned",
+  "source_commit": null,
+  "scripts": [
+    "scripts/eval_yoke.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "limitations": [
+    "Post-hoc scoring comparison on Yoke Suspension only. The scorer is fixed before inference.",
+    "The scoring rule is adapted from the original RD++ implementation to the twelve available taps."
+  ]
+}
