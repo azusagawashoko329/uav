@@ -34,8 +34,8 @@ class Worker:
     attempt: dict
 
 
-def git(*args):
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
+def git(*args, root=ROOT):
+    return subprocess.check_output(["git", *args], cwd=root, text=True).strip()
 
 
 def gpu_inventory():
@@ -86,22 +86,28 @@ def verified_result(experiment, category, config, split_root, audit, source, run
 class Scheduler:
     def __init__(self, args):
         self.workspace = args.workspace.resolve(strict=True)
-        self.source = git("rev-parse", "HEAD")
+        self.scheduler_source = git("rev-parse", "HEAD")
         if git("status", "--porcelain"):
             raise RuntimeError("InsPLAD requires a clean committed source checkout")
+        self.worker_root = args.worker_source.resolve(strict=True) if args.worker_source else ROOT
+        self.source = git("rev-parse", "HEAD", root=self.worker_root)
+        if args.worker_source and git("status", "--porcelain", root=self.worker_root):
+            raise RuntimeError("Continuation requires a clean original worker checkout")
         self.plan = load_json(ROOT / args.plan)
-        self.split_root = ROOT / self.plan["split"]
+        self.split_root = self.worker_root / self.plan["split"]
         self.audit = load_json(self.split_root / "audit.json")
         self.run_id = args.run_id
         self.directory = self.workspace / "experiments/Ins/runs" / args.run_id
         self.events_path = self.directory / "scheduler.jsonl"
+        self.seed = args.continue_seed
+        self.scope_path = self.directory / "queue_scope.json"
         self.inventory = gpu_inventory()
         self.slots = self.plan["gpus"]
         if len(set(self.slots)) != 2 or any(gpu not in self.inventory for gpu in self.slots):
             raise ValueError("Two distinct physical GPUs must be available")
         self.configs = {}
         for relative in self.plan["experiments"]:
-            expected = ROOT / relative / "config.json"
+            expected = self.worker_root / relative / "config.json"
             actual = self.workspace / relative / "config.json"
             if sha256(expected) != sha256(actual):
                 raise ValueError(f"Workspace configuration differs: {actual}")
@@ -117,11 +123,14 @@ class Scheduler:
             for item in split["files"].values():
                 if sha256(self.split_root / item["path"]) != item["sha256"]:
                     raise ValueError(f"Frozen split file changed: {item['path']}")
-        self.jobs = [
+        self.manifest_jobs = [
             {"experiment": relative, "category": category}
             for category in sorted(OFFICIAL, key=lambda name: -self.audit["categories"][name]["train"])
             for relative in self.configs
         ]
+        if self.seed is not None:
+            self.configs = {path: config for path, config in self.configs.items() if config["seed"] == self.seed}
+        self.jobs = [job for job in self.manifest_jobs if job["experiment"] in self.configs]
         self.pending = deque()
         self.completed = {}
         self.failed = {}
@@ -145,11 +154,21 @@ class Scheduler:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             self.directory.mkdir(parents=True, exist_ok=True)
             manifest_path = self.directory / "run_manifest.json"
-            manifest = {"run_id": self.run_id, "source_commit": self.source, "jobs": self.jobs,
+            manifest = {"run_id": self.run_id, "source_commit": self.source, "jobs": self.manifest_jobs,
                         "split": self.plan["split"], "gpu_slots": self.slots}
+            if self.seed is not None and not manifest_path.exists():
+                raise ValueError("A seed restriction can only continue an existing run")
             if manifest_path.exists() and load_json(manifest_path) != manifest:
                 raise ValueError("Attempt to reuse a run ID with a different plan")
-            atomic_json(manifest_path, manifest)
+            if not manifest_path.exists():
+                atomic_json(manifest_path, manifest)
+            scope = {"run_id": self.run_id, "retained_seed": self.seed, "jobs": self.jobs}
+            if self.scope_path.exists() and load_json(self.scope_path) != scope:
+                raise ValueError("Attempt to change the active scope of a restricted run")
+            if self.seed is not None:
+                atomic_json(self.scope_path, scope)
+                self.event("continue_seed", retained_seed=self.seed, jobs=len(self.jobs),
+                           scheduler_source_commit=self.scheduler_source, worker_source_commit=self.source)
             for relative, config in self.configs.items():
                 exp = self.workspace / relative
                 record = load_json(exp / "record.json")
@@ -186,13 +205,13 @@ class Scheduler:
         logs.mkdir(parents=True, exist_ok=True)
         number = len(list(logs.glob(f"{category}.*.log"))) + 1
         log = logs / f"{category}.{number:02d}.log"
-        command = [sys.executable, "-u", str(ROOT / relative / "scripts/run_category.py"),
+        command = [sys.executable, "-u", str(self.worker_root / relative / "scripts/run_category.py"),
                    "--workspace", str(self.workspace), "--experiment", str(exp), "--category", category,
                    "--run-id", self.run_id, "--source-commit", self.source]
         env = {**os.environ, "CUDA_VISIBLE_DEVICES": self.inventory[gpu]["uuid"], "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
                "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1", "PYTHONUNBUFFERED": "1"}
         with log.open("xb") as file:
-            process = subprocess.Popen(command, cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
+            process = subprocess.Popen(command, cwd=self.worker_root, env=env, stdin=subprocess.DEVNULL,
                                        stdout=file, stderr=subprocess.STDOUT)
         attempt = {"category": category, "started_at": now(), "pid": process.pid, "gpu": gpu,
                    "gpu_uuid": self.inventory[gpu]["uuid"], "log": log.relative_to(exp).as_posix(),
@@ -318,8 +337,12 @@ class Scheduler:
                 rows = [result for result in results if result["variant"] == variant]
                 auc = [result["macro_auc_percent"] for result in rows]
                 eer = [result["macro_eer"] for result in rows]
-                summary["methods"][method] = {"mean_auc_percent": mean(auc), "sd_auc_pp": stdev(auc),
-                                               "mean_eer": mean(eer), "sd_eer": stdev(eer)}
+                summary["methods"][method] = {
+                    "mean_auc_percent": mean(auc), "sd_auc_pp": stdev(auc) if len(auc) > 1 else None,
+                    "mean_eer": mean(eer), "sd_eer": stdev(eer) if len(eer) > 1 else None,
+                }
+        if self.seed is not None:
+            summary["retained_seed"] = self.seed
         atomic_json(self.directory / "summary.json", summary)
         write_csv(self.directory / "category_metrics.csv",
                   ("experiment", "category", "variant", "seed", "auc_percent", "eer", "test_images"),
@@ -335,7 +358,11 @@ def main():
     parser.add_argument("--workspace", type=Path, required=True)
     parser.add_argument("--plan", type=Path, required=True)
     parser.add_argument("--run-id", required=True)
+    parser.add_argument("--continue-seed", type=int, choices=SEEDS)
+    parser.add_argument("--worker-source", type=Path)
     args = parser.parse_args()
+    if (args.continue_seed is None) != (args.worker_source is None):
+        parser.error("--continue-seed and --worker-source must be provided together")
     if Path(args.run_id).name != args.run_id or args.run_id in {".", ".."}:
         parser.error("Invalid run ID")
     return Scheduler(args).start(sys.argv)
