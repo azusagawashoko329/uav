@@ -1,0 +1,84 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_pt_rd_s42",
+  "category": "lightning-rod-suspension",
+  "variant": "pt_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "b728e8f1bf7a1f7ffc7ebc444ef0dc536c70bb5dc5eb7456817002728f224c6d",
+  "test_fingerprint": "51599aed8cd0170f9b86239cd621f1b56dc4082b44d8450eabbb6798fe699a15",
+  "guard": {
+    "variant": "pt_rd",
+    "teacher_taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "student_blocks": 12,
+    "actual_block_order": "GGGGGGGGGGGG",
+    "ffn": "gelumlp",
+    "ffn_hidden_ratio": 4,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 4,
+    "routes": {
+      "2": [
+        [
+          0,
+          11
+        ]
+      ],
+      "5": [
+        [
+          1,
+          9
+        ]
+      ],
+      "8": [
+        [
+          2,
+          7
+        ]
+      ],
+      "11": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": null,
+      "alpha": 0.0
+    },
+    "trainable_parameters": 89079104
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 462,
+  "test_images": 167,
+  "positive_images": 50,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/lightning-rod-suspension/epoch_200.pth",
+  "checkpoint_sha256": "73a3f85302470b2702ae094010defbc8fd3dde27fe6f1d9354e702e1e33c857e",
+  "scores_sha256": "d8df43ac13513860c7d4d8356cf71564e424118b1e0af61f57157a999d73fabf",
+  "finished_at": "20261208T071519Z",
+  "auc_percent": 88.44444444444444,
+  "eer": 0.18803418803418803,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

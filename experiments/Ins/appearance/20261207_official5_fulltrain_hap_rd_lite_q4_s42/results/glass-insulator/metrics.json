@@ -1,0 +1,128 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_hap_rd_lite_q4_s42",
+  "category": "glass-insulator",
+  "variant": "hap_rd_lite_q4",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "5382cb24734878cc597de6159c4fe1e410fc42fa7f10e5a854ebefd60114de43",
+  "test_fingerprint": "a53a4f90345de4a84f5f2c9d0b46640fcfb4c11441d446e079c795b09e16de91",
+  "guard": {
+    "variant": "hap_rd_lite_q4",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 192,
+    "pdfb_hidden": 128,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": true,
+    "q_shape": [
+      4,
+      2,
+      3
+    ],
+    "q_groups": 4,
+    "q_shared_across_groups": false,
+    "q_init": "random_orthonormal",
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 3761240
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 2298,
+  "test_images": 671,
+  "positive_images": 90,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/glass-insulator/epoch_200.pth",
+  "checkpoint_sha256": "c1107889c6e855526b9eb5cc354364372b086542af169201a43e735c657510ea",
+  "scores_sha256": "4589eda457467ef9bab0918d6452a17b7aeb9b0d62efe2c4944952e20da2fee8",
+  "finished_at": "20261208T040840Z",
+  "auc_percent": 78.1506980302161,
+  "eer": 0.25645438898450945,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

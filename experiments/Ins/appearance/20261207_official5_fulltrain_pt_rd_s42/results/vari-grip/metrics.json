@@ -1,0 +1,84 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_pt_rd_s42",
+  "category": "vari-grip",
+  "variant": "pt_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "746462f2abdc460d6dfe41c0a27ecc07c4dff47f3270b48f6a6cd4ec1cb28ddb",
+  "test_fingerprint": "daca875ea7d927fd6c1ece39f235bdd36db79f7a6c61954fc48a3743e81f6d89",
+  "guard": {
+    "variant": "pt_rd",
+    "teacher_taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "student_blocks": 12,
+    "actual_block_order": "GGGGGGGGGGGG",
+    "ffn": "gelumlp",
+    "ffn_hidden_ratio": 4,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 4,
+    "routes": {
+      "2": [
+        [
+          0,
+          11
+        ]
+      ],
+      "5": [
+        [
+          1,
+          9
+        ]
+      ],
+      "8": [
+        [
+          2,
+          7
+        ]
+      ],
+      "11": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": null,
+      "alpha": 0.0
+    },
+    "trainable_parameters": 89079104
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 477,
+  "test_images": 225,
+  "positive_images": 111,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/vari-grip/epoch_200.pth",
+  "checkpoint_sha256": "03333ef33a60849c1f43679c2ad118b7730a7b467f5b648f0b291c1ccc7b18dd",
+  "scores_sha256": "26fa9cbbb82866e08c96eb39eaa851c541818f2392ba389468af2f30e88067f0",
+  "finished_at": "20261208T062552Z",
+  "auc_percent": 87.73510352457721,
+  "eer": 0.21929824561403508,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

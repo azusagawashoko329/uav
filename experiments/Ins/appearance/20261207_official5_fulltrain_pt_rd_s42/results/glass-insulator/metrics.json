@@ -1,0 +1,84 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_pt_rd_s42",
+  "category": "glass-insulator",
+  "variant": "pt_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "5382cb24734878cc597de6159c4fe1e410fc42fa7f10e5a854ebefd60114de43",
+  "test_fingerprint": "a53a4f90345de4a84f5f2c9d0b46640fcfb4c11441d446e079c795b09e16de91",
+  "guard": {
+    "variant": "pt_rd",
+    "teacher_taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "student_blocks": 12,
+    "actual_block_order": "GGGGGGGGGGGG",
+    "ffn": "gelumlp",
+    "ffn_hidden_ratio": 4,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 4,
+    "routes": {
+      "2": [
+        [
+          0,
+          11
+        ]
+      ],
+      "5": [
+        [
+          1,
+          9
+        ]
+      ],
+      "8": [
+        [
+          2,
+          7
+        ]
+      ],
+      "11": [
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": null,
+      "alpha": 0.0
+    },
+    "trainable_parameters": 89079104
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX A6000"
+  },
+  "train_images": 2298,
+  "test_images": 671,
+  "positive_images": 90,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/glass-insulator/epoch_200.pth",
+  "checkpoint_sha256": "bcd621ef3230d43064b799e961aafcb5740b74743b0a8ff13c5ffd4834f3c591",
+  "scores_sha256": "8b06d4d4bb4830c943403f94aed735bc618ac5928b73a0a48b5161521214ac88",
+  "finished_at": "20261208T062729Z",
+  "auc_percent": 79.0839548670874,
+  "eer": 0.21686746987951808,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

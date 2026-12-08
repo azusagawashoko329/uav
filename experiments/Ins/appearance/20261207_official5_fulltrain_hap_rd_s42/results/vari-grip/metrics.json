@@ -1,0 +1,124 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_hap_rd_s42",
+  "category": "vari-grip",
+  "variant": "hap_rd",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "746462f2abdc460d6dfe41c0a27ecc07c4dff47f3270b48f6a6cd4ec1cb28ddb",
+  "test_fingerprint": "daca875ea7d927fd6c1ece39f235bdd36db79f7a6c61954fc48a3743e81f6d89",
+  "guard": {
+    "variant": "hap_rd",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 30248000
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 477,
+  "test_images": 225,
+  "positive_images": 111,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/vari-grip/epoch_200.pth",
+  "checkpoint_sha256": "affe10345fe719448812d0d66cf657dacc515dc26cb62df29edbdac2884335b4",
+  "scores_sha256": "de44181f6050e7916b03d2d2a27a71c9c01d53f6e425c7b33737adadcfc63ab2",
+  "finished_at": "20261208T064258Z",
+  "auc_percent": 88.4700489963648,
+  "eer": 0.21052631578947367,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}

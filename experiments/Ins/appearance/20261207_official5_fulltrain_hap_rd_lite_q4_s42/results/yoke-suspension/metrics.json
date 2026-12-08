@@ -1,0 +1,128 @@
+{
+  "dataset": "Ins",
+  "experiment_id": "20261207_official5_fulltrain_hap_rd_lite_q4_s42",
+  "category": "yoke-suspension",
+  "variant": "hap_rd_lite_q4",
+  "seed": 42,
+  "epochs": 200,
+  "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "train_fingerprint": "409eb69ed82007bdaeb27ef1b5bd6c6b10e43e154de20122303fdc4adf9d5ba4",
+  "test_fingerprint": "b7ec05e81b6fb2ba6b9080b8ce2ab99a52a1c1569613a7ad6fed4761f9b7bf59",
+  "guard": {
+    "variant": "hap_rd_lite_q4",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 192,
+    "pdfb_hidden": 128,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": true,
+    "q_shape": [
+      4,
+      2,
+      3
+    ],
+    "q_groups": 4,
+    "q_shared_across_groups": false,
+    "q_init": "random_orthonormal",
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 3761240
+  },
+  "environment": {
+    "torch": "2.1.0+cu121",
+    "cuda": "12.1",
+    "gpu": "NVIDIA RTX 5880 Ada Generation"
+  },
+  "train_images": 4834,
+  "test_images": 1256,
+  "positive_images": 49,
+  "checkpoint_epoch": 200,
+  "checkpoint": "ckpt/yoke-suspension/epoch_200.pth",
+  "checkpoint_sha256": "7ae5e3fed8f5d505cccbff0bc3e3c86d6acf9f6f555ca0f3f8bc33cc55c798ad",
+  "scores_sha256": "4656864452e6e259eb7361ca58b3761279c4f9d0c8378433c542f4b6275edb72",
+  "finished_at": "20261207T195031Z",
+  "auc_percent": 74.27759836328897,
+  "eer": 0.34382767191383595,
+  "match": "publication_match: batch mean in training, raw per-image score in evaluation"
+}
