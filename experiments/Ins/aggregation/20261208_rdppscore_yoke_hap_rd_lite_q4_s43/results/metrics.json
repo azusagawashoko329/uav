@@ -1,0 +1,39 @@
+{
+  "run_id": "20261208T020428Z_ins_rdppscore_s43",
+  "source_commit": "a781df646875a62c8f96be9f95a98b077c8081ba",
+  "started_at": "20261208T020431Z",
+  "finished_at": "20261208T020458Z",
+  "category": "yoke-suspension",
+  "variant": "hap_rd_lite_q4",
+  "seed": 43,
+  "checkpoint_epoch": 200,
+  "checkpoint_sha256": "b0ada640092633001cb854e85875f07f0c5d940c95f5ce4cfa1c7fab948f3534",
+  "original_run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
+  "training_source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
+  "test_fingerprint": "b7ec05e81b6fb2ba6b9080b8ce2ab99a52a1c1569613a7ad6fed4761f9b7bf59",
+  "test_images": 1256,
+  "positive_images": 49,
+  "archived_match_auroc_percent": 74.79837005224626,
+  "baseline_max_absolute_score_delta": 1.2516975402832031e-06,
+  "match": {
+    "auroc_percent": 74.79837005224626,
+    "ap_percent": 11.198966891499184,
+    "recall_at_fpr_05": 0.12244897959183673
+  },
+  "rdpp_map_peak": {
+    "auroc_percent": 74.16600442994098,
+    "ap_percent": 11.105670218085379,
+    "recall_at_fpr_05": 0.14285714285714285
+  },
+  "gpu": "NVIDIA RTX A6000",
+  "torch": "2.1.0+cu121",
+  "peak_allocated_mib": 1615.6,
+  "command": [
+    "/home/lyx/miniconda3/envs/DMAD/bin/python",
+    "experiments/Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43/scripts/eval_yoke.py",
+    "--input-workspace",
+    "/data1/data8tb/liangyuxuan/code/uav",
+    "--run-id",
+    "20261208T020428Z_ins_rdppscore_s43"
+  ]
+}

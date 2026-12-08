@@ -1,4 +1,50 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "path": "logs/20261208T020428Z_ins_rdppscore_s42.log",
+      "producer_script": "scripts/eval_yoke.py",
+      "run_id": "20261208T020428Z_ins_rdppscore_s42",
+      "inputs": [
+        "experiments/Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/config.json",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/ckpt/yoke-suspension/epoch_200.pth",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/results/yoke-suspension/scores.csv",
+        "experiments/Ins/protocols/official5_fulltrain/yoke-suspension/test.csv"
+      ],
+      "status": "present",
+      "size_bytes": 1626,
+      "sha256": "ecbcdf4394f9290b3969763ccc5f255c7847c8b63da5474afd87c949a3dd6bf2",
+      "storage": "git"
+    },
+    {
+      "path": "results/metrics.json",
+      "producer_script": "scripts/eval_yoke.py",
+      "run_id": "20261208T020428Z_ins_rdppscore_s42",
+      "inputs": [
+        "experiments/Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/config.json",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/ckpt/yoke-suspension/epoch_200.pth",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/results/yoke-suspension/scores.csv",
+        "experiments/Ins/protocols/official5_fulltrain/yoke-suspension/test.csv"
+      ],
+      "status": "present",
+      "size_bytes": 1445,
+      "sha256": "3c7cf274a70c3c547c0dc83c73e1fe39d09116936e88bf698078baf5ba754e7b",
+      "storage": "git"
+    },
+    {
+      "path": "results/scores.csv",
+      "producer_script": "scripts/eval_yoke.py",
+      "run_id": "20261208T020428Z_ins_rdppscore_s42",
+      "inputs": [
+        "experiments/Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/config.json",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/ckpt/yoke-suspension/epoch_200.pth",
+        "experiments/Ins/appearance/20261207_official5_fulltrain_hap_rd_lite_q4_s42/results/yoke-suspension/scores.csv",
+        "experiments/Ins/protocols/official5_fulltrain/yoke-suspension/test.csv"
+      ],
+      "status": "present",
+      "size_bytes": 152472,
+      "sha256": "d40cde3511b3c4a276d785b6415169395ae1b5a7d2c05e83e8b3b227453d8aed",
+      "storage": "git"
+    }
+  ]
 }
