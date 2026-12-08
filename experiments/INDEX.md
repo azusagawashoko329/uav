@@ -267,5 +267,5 @@ DA 正式 HAP-RD-Lite 的独立 Q 实验副本与共享 Q 归档见 [publication
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261208_rdppscore_yoke_hap_rd_lite_q4_s42](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/README.md) | `planned` | 未找到 | 1 |  |
-| [20261208_rdppscore_yoke_hap_rd_lite_q4_s43](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43/README.md) | `planned` | 未找到 | 1 |  |
+| [20261208_rdppscore_yoke_hap_rd_lite_q4_s42](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/README.md) | `completed` | [metrics.json](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s42/results/metrics.json) | 1 |  |
+| [20261208_rdppscore_yoke_hap_rd_lite_q4_s43](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43/README.md) | `completed` | [metrics.json](Ins/aggregation/20261208_rdppscore_yoke_hap_rd_lite_q4_s43/results/metrics.json) | 1 |  |
