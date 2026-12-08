@@ -5,7 +5,7 @@
   "dataset": "Ins",
   "family": "appearance",
   "variant": "pt_rd",
-  "status": "running",
+  "status": "cancelled",
   "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
   "scripts": [
     "scripts/run_category.py"
@@ -15,9 +15,9 @@
       "run_id": "20261207T160027Z_ins_official5_fulltrain_200ep",
       "source_commit": "a9110264320188978c8a4f9cfd830c35633f69e9",
       "seed": 44,
-      "status": "running",
+      "status": "cancelled",
       "started_at": "20261207T160030Z",
-      "ended_at": null,
+      "ended_at": "20261208T021534Z",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/InsPLAD_Dataset/unsupervised_anomaly_detection",
       "split": "experiments/Ins/protocols/official5_fulltrain",
       "log": "experiments/Ins/runs/20261207T160027Z_ins_official5_fulltrain_200ep/scheduler.jsonl",
@@ -31,7 +31,37 @@
         "--run-id",
         "20261207T160027Z_ins_official5_fulltrain_200ep"
       ],
-      "scene_jobs": [],
+      "scene_jobs": [
+        {
+          "category": "yoke-suspension",
+          "started_at": "20261208T005619Z",
+          "pid": 972289,
+          "gpu": 1,
+          "gpu_uuid": "GPU-3ae8a423-c7fb-db6c-8c0a-f7da0c5cc8f6",
+          "log": "logs/yoke-suspension.01.log",
+          "command": [
+            "/home/lyx/miniconda3/envs/DMAD/bin/python",
+            "-u",
+            "/data1/data8tb/liangyuxuan/code/.uav-insplad-official-source/experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44/scripts/run_category.py",
+            "--workspace",
+            "/data1/data8tb/liangyuxuan/code/uav",
+            "--experiment",
+            "/data1/data8tb/liangyuxuan/code/uav/experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+            "--category",
+            "yoke-suspension",
+            "--run-id",
+            "20261207T160027Z_ins_official5_fulltrain_200ep",
+            "--source-commit",
+            "a9110264320188978c8a4f9cfd830c35633f69e9"
+          ],
+          "retry": 0,
+          "ended_at": "20261208T021534Z",
+          "status": "cancelled",
+          "signal": "SIGTERM",
+          "last_completed_epoch": 62,
+          "latest_checkpoint": "ckpt/yoke-suspension/epoch_060.pth"
+        }
+      ],
       "script": "scripts/insplad_scheduler.py",
       "environment": {
         "gpus": {
@@ -46,7 +76,55 @@
             "free_mib": 32536
           }
         }
-      }
+      },
+      "cancel_reason": "User restricted further training to seed 42.",
+      "cancelled_categories": [
+        {
+          "experiment": "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+          "category": "yoke-suspension",
+          "seed": 44,
+          "status": "cancelled",
+          "started": true,
+          "pid": 972289,
+          "gpu": 1,
+          "log": "logs/yoke-suspension.01.log",
+          "last_completed_epoch": 62,
+          "latest_checkpoint": {
+            "epoch": 60,
+            "path": "ckpt/yoke-suspension/epoch_060.pth",
+            "sha256": "f0076dec82084ac79f82368772cd560ca66f1a94e6753be2a623ad985878d89a",
+            "size_bytes": 1069169334
+          }
+        },
+        {
+          "experiment": "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+          "category": "glass-insulator",
+          "seed": 44,
+          "status": "cancelled",
+          "started": false
+        },
+        {
+          "experiment": "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+          "category": "polymer-insulator-upper-shackle",
+          "seed": 44,
+          "status": "cancelled",
+          "started": false
+        },
+        {
+          "experiment": "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+          "category": "vari-grip",
+          "seed": 44,
+          "status": "cancelled",
+          "started": false
+        },
+        {
+          "experiment": "experiments/Ins/appearance/20261207_official5_fulltrain_pt_rd_s44",
+          "category": "lightning-rod-suspension",
+          "seed": 44,
+          "status": "cancelled",
+          "started": false
+        }
+      ]
     }
   ],
   "result_summary": null,
@@ -54,6 +132,7 @@
   "limitations": [
     "Use the unchanged official category-wise train/good and test manifests.",
     "The official release contains related crops across splits, as documented in the split audit.",
-    "Test directory labels are used for metrics after evaluation of the fixed epoch-200 weights."
+    "Test directory labels are used for metrics after evaluation of the fixed epoch-200 weights.",
+    "Further categories were cancelled on request after the initial queue started."
   ]
 }
