@@ -1,11 +1,11 @@
 # 实验导航
 
-共 201 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 202 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
 | `da` | `aggregation` | 7 | [查看](#da-aggregation) |
-| `da` | `appearance` | 103 | [查看](#da-appearance) |
+| `da` | `appearance` | 104 | [查看](#da-appearance) |
 | `da` | `audit` | 9 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
 | `da` | `boundary` | 30 | [查看](#da-boundary) |
@@ -31,6 +31,7 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
+| [20261212_scene_budget10k_dinomaly2_b_s1](da/appearance/20261212_scene_budget10k_dinomaly2_b_s1/README.md) | `planned` | 未生成 | 1 |  |
 | [20261211_scene_dinomaly2_b_s1](da/appearance/20261211_scene_dinomaly2_b_s1/README.md) | `running` | 未生成 | 1 |  |
 | [20261211_pooled_dinomaly2_hap_rd_s42](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/README.md) | `completed` | [results/summary.json](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/results/summary.json) | 1 | 4 |
 | [20260611_rd_baseline](da/appearance/20260611_rd_baseline/RECORD.md) | `completed` | [results_mean.csv](da/appearance/20260611_rd_baseline/results_mean.csv)、[results.csv](da/appearance/20260611_rd_baseline/results.csv)、[report.md](da/appearance/20260611_rd_baseline/report.md) | 2 | 7 |

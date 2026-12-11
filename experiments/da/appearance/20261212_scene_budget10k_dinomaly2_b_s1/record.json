@@ -1,0 +1,22 @@
+{
+  "schema_version": 2,
+  "id": "20261212_scene_budget10k_dinomaly2_b_s1",
+  "dataset": "da",
+  "family": "appearance",
+  "variant": "dinomaly2_b",
+  "seed": 1,
+  "path": "experiments/da/appearance/20261212_scene_budget10k_dinomaly2_b_s1",
+  "source_commit": null,
+  "status": "planned",
+  "scripts": [
+    "scripts/run_da_scenes.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "supersedes": "experiments/da/appearance/20261211_scene_dinomaly2_b_s1",
+  "limitations": [
+    "Keeps the total DA paper budget of 10,000 optimizer updates. Scene updates are allocated by normal-frame count.",
+    "The reported joint DA run has one optimizer. Independent models each apply the official 100-step warmup and cosine schedule.",
+    "Preview code has no complete paper DA command. Unreported DA settings use the public 2D defaults."
+  ]
+}
