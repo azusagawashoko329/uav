@@ -6,12 +6,52 @@
   "variant": "dinomaly2_b",
   "seed": 1,
   "path": "experiments/da/appearance/20261212_scene_budget10k_dinomaly2_b_s1",
-  "source_commit": null,
-  "status": "planned",
+  "source_commit": "28cb4170436ef80f916602c7a56bee2745e0f68c",
+  "status": "running",
   "scripts": [
     "scripts/run_da_scenes.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "status": "running",
+      "started_at": "20261211T165444Z",
+      "ended_at": null,
+      "run_id": "20261211T165439Z_da_budget10k_dinomaly2_b_s1",
+      "source_commit": "28cb4170436ef80f916602c7a56bee2745e0f68c",
+      "upstream_adapter_commit": "ebfb1ac04da8da8c86ffc48eddf464507ad0639e",
+      "seed": 1,
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/data1/data8tb/liangyuxuan/code/.uav-da-hap-rd-pooled/experiments/da/appearance/20261212_scene_budget10k_dinomaly2_b_s1/scripts/run_da_scenes.py",
+        "--output",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/da/appearance/20261212_scene_budget10k_dinomaly2_b_s1",
+        "--run-id",
+        "20261211T165439Z_da_budget10k_dinomaly2_b_s1",
+        "--source-commit",
+        "28cb4170436ef80f916602c7a56bee2745e0f68c",
+        "--log",
+        "logs/20261211T165439Z_da_budget10k_dinomaly2_b_s1.log"
+      ],
+      "script": "scripts/run_da_scenes.py",
+      "log": "logs/20261211T165439Z_da_budget10k_dinomaly2_b_s1.log",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {
+        "bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
+        "crossroads": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238",
+        "farmland": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3",
+        "highway": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+        "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+        "solar": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+        "vehicle": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f"
+      },
+      "environment": {
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]"
+      }
+    }
+  ],
   "result_summary": null,
   "supersedes": "experiments/da/appearance/20261211_scene_dinomaly2_b_s1",
   "limitations": [
