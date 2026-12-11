@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "id": "20261211_pooled_dinomaly2_hap_rd_s42",
+  "dataset": "da",
+  "family": "appearance",
+  "variant": "hap_rd",
+  "path": "experiments/da/appearance/20261211_pooled_dinomaly2_hap_rd_s42",
+  "status": "planned",
+  "source_commit": null,
+  "scripts": [
+    "scripts/run_pooled.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "limitations": [
+    "One seed; matches Dinomaly2 joint training & macro evaluation at the split/protocol level.",
+    "The paper reports sample counts; it does not publish a DA-specific file list in the preview code.",
+    "Dinomaly2 uses 10,000 updates at batch 16; this HAP-RD experiment uses 30 epochs at batch 64."
+  ]
+}
