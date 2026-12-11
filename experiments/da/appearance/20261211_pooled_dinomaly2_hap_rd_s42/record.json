@@ -5,7 +5,7 @@
   "family": "appearance",
   "variant": "hap_rd",
   "path": "experiments/da/appearance/20261211_pooled_dinomaly2_hap_rd_s42",
-  "status": "running",
+  "status": "completed",
   "source_commit": "4e3f22b8911761dcbe8fe19b7bd429838ab2796e",
   "scripts": [
     "scripts/run_pooled.py"
@@ -16,8 +16,8 @@
       "source_commit": "4e3f22b8911761dcbe8fe19b7bd429838ab2796e",
       "seed": 42,
       "started_at": "20261211T095329Z",
-      "ended_at": null,
-      "status": "running",
+      "ended_at": "20261211T124441Z",
+      "status": "completed",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
       "split_fingerprints": {
         "bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
@@ -47,10 +47,21 @@
         "cuda": "12.1",
         "torch": "2.1.0+cu121",
         "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]"
-      }
+      },
+      "outputs": [
+        "logs/20261211T095327Z_da_pooled_hap_rd_s42.log",
+        "results/launch.json",
+        "results/scores.csv",
+        "results/status.json",
+        "results/summary.json",
+        "ckpt/epoch_010.pth",
+        "ckpt/epoch_020.pth",
+        "ckpt/epoch_030.pth",
+        "ckpt/resume.pth"
+      ]
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.json",
   "limitations": [
     "One seed; matches Dinomaly2 joint training & macro evaluation at the split/protocol level.",
     "The paper reports sample counts; it does not publish a DA-specific file list in the preview code.",
