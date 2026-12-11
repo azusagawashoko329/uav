@@ -1,0 +1,309 @@
+{"kind": "model_guard", "dataset": "da", "experiment_id": "20261211_pooled_dinomaly2_hap_rd_s42", "seed": 42, "variant": "hap_rd", "run_id": "20261211T095327Z_da_pooled_hap_rd_s42", "source_commit": "4e3f22b8911761dcbe8fe19b7bd429838ab2796e", "split_fingerprints": {"bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347", "crossroads": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238", "farmland": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3", "highway": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941", "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f", "solar": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333", "vehicle": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f"}, "guard": {"variant": "hap_rd", "teacher_taps": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "student_blocks": 4, "actual_block_order": "LLLG", "ffn": "gate", "ffn_hidden_ratio": 2, "student_width": 768, "pdfb_hidden": 512, "code_dim": 64, "tap_norm": true, "reconstruction_heads": 12, "routes": {"0": [[9, 9], [10, 10], [11, 11]], "1": [[6, 6], [7, 7], [8, 8]], "2": [[3, 3], [4, 4], [5, 5]], "3": [[0, 0], [1, 1], [2, 2]]}, "rank2": false, "q_shape": null, "q_groups": null, "q_shared_across_groups": false, "q_init": null, "match": {"error": "patch_cosine", "k": 5, "groups": 4, "alpha": 0.5}, "trainable_parameters": 30248000}, "train_frames": 51635, "train_steps_per_epoch": 806, "steps_total": 24180, "gpu": "NVIDIA RTX 5880 Ada Generation", "resumed_epoch": 0}
+epoch=1 step=1/806 loss=1.0783813 elapsed_s=7.7
+epoch=1 step=100/806 loss=0.6846747 elapsed_s=79.5
+epoch=1 step=200/806 loss=0.5756850 elapsed_s=152.0
+epoch=1 step=300/806 loss=0.5238123 elapsed_s=231.4
+epoch=1 step=400/806 loss=0.4867966 elapsed_s=306.9
+epoch=1 step=500/806 loss=0.4573338 elapsed_s=383.7
+epoch=1 step=600/806 loss=0.4325124 elapsed_s=460.4
+epoch=1 step=700/806 loss=0.4114610 elapsed_s=533.9
+epoch=1 step=800/806 loss=0.3934316 elapsed_s=599.0
+epoch=1 loss=0.3924248 elapsed_s=606.0
+epoch=2 step=1/806 loss=0.2620735 elapsed_s=608.0
+epoch=2 step=100/806 loss=0.2521530 elapsed_s=641.8
+epoch=2 step=200/806 loss=0.2459615 elapsed_s=676.3
+epoch=2 step=300/806 loss=0.2404982 elapsed_s=711.2
+epoch=2 step=400/806 loss=0.2355881 elapsed_s=746.2
+epoch=2 step=500/806 loss=0.2311403 elapsed_s=781.2
+epoch=2 step=600/806 loss=0.2271227 elapsed_s=816.2
+epoch=2 step=700/806 loss=0.2234342 elapsed_s=851.3
+epoch=2 step=800/806 loss=0.2200102 elapsed_s=886.4
+epoch=2 loss=0.2198300 elapsed_s=894.5
+epoch=3 step=1/806 loss=0.1926372 elapsed_s=895.8
+epoch=3 step=100/806 loss=0.1913394 elapsed_s=930.3
+epoch=3 step=200/806 loss=0.1889999 elapsed_s=965.3
+epoch=3 step=300/806 loss=0.1870158 elapsed_s=1000.3
+epoch=3 step=400/806 loss=0.1850120 elapsed_s=1035.3
+epoch=3 step=500/806 loss=0.1829561 elapsed_s=1070.4
+epoch=3 step=600/806 loss=0.1810271 elapsed_s=1105.6
+epoch=3 step=700/806 loss=0.1792164 elapsed_s=1140.7
+epoch=3 step=800/806 loss=0.1774641 elapsed_s=1175.9
+epoch=3 loss=0.1773534 elapsed_s=1182.7
+epoch=4 step=1/806 loss=0.1620791 elapsed_s=1184.2
+epoch=4 step=100/806 loss=0.1610876 elapsed_s=1218.7
+epoch=4 step=200/806 loss=0.1595777 elapsed_s=1253.7
+epoch=4 step=300/806 loss=0.1581648 elapsed_s=1288.9
+epoch=4 step=400/806 loss=0.1566193 elapsed_s=1324.0
+epoch=4 step=500/806 loss=0.1552478 elapsed_s=1359.2
+epoch=4 step=600/806 loss=0.1538983 elapsed_s=1394.5
+epoch=4 step=700/806 loss=0.1525286 elapsed_s=1429.7
+epoch=4 step=800/806 loss=0.1512644 elapsed_s=1465.0
+epoch=4 loss=0.1511911 elapsed_s=1472.1
+epoch=5 step=1/806 loss=0.1400294 elapsed_s=1473.4
+epoch=5 step=100/806 loss=0.1395224 elapsed_s=1507.9
+epoch=5 step=200/806 loss=0.1384472 elapsed_s=1543.0
+epoch=5 step=300/806 loss=0.1377180 elapsed_s=1578.2
+epoch=5 step=400/806 loss=0.1367874 elapsed_s=1613.4
+epoch=5 step=500/806 loss=0.1358961 elapsed_s=1648.7
+epoch=5 step=600/806 loss=0.1351816 elapsed_s=1683.9
+epoch=5 step=700/806 loss=0.1343352 elapsed_s=1719.2
+epoch=5 step=800/806 loss=0.1335192 elapsed_s=1754.5
+epoch=5 loss=0.1334846 elapsed_s=1761.5
+epoch=6 step=1/806 loss=0.1285165 elapsed_s=1762.8
+epoch=6 step=100/806 loss=0.1259282 elapsed_s=1797.4
+epoch=6 step=200/806 loss=0.1254148 elapsed_s=1832.5
+epoch=6 step=300/806 loss=0.1247541 elapsed_s=1867.6
+epoch=6 step=400/806 loss=0.1242254 elapsed_s=1902.8
+epoch=6 step=500/806 loss=0.1236046 elapsed_s=1938.1
+epoch=6 step=600/806 loss=0.1230940 elapsed_s=1973.3
+epoch=6 step=700/806 loss=0.1225564 elapsed_s=2008.5
+epoch=6 step=800/806 loss=0.1220084 elapsed_s=2043.8
+epoch=6 loss=0.1219821 elapsed_s=2052.9
+epoch=7 step=1/806 loss=0.1183965 elapsed_s=2054.2
+epoch=7 step=100/806 loss=0.1162255 elapsed_s=2088.8
+epoch=7 step=200/806 loss=0.1162310 elapsed_s=2123.9
+epoch=7 step=300/806 loss=0.1159520 elapsed_s=2159.1
+epoch=7 step=400/806 loss=0.1155339 elapsed_s=2194.3
+epoch=7 step=500/806 loss=0.1151398 elapsed_s=2229.6
+epoch=7 step=600/806 loss=0.1148291 elapsed_s=2264.8
+epoch=7 step=700/806 loss=0.1144671 elapsed_s=2300.1
+epoch=7 step=800/806 loss=0.1141368 elapsed_s=2335.4
+epoch=7 loss=0.1141131 elapsed_s=2348.3
+epoch=8 step=1/806 loss=0.1073931 elapsed_s=2350.5
+epoch=8 step=100/806 loss=0.1099965 elapsed_s=2384.8
+epoch=8 step=200/806 loss=0.1100088 elapsed_s=2419.9
+epoch=8 step=300/806 loss=0.1095990 elapsed_s=2455.0
+epoch=8 step=400/806 loss=0.1094215 elapsed_s=2490.1
+epoch=8 step=500/806 loss=0.1090978 elapsed_s=2525.4
+epoch=8 step=600/806 loss=0.1088307 elapsed_s=2560.7
+epoch=8 step=700/806 loss=0.1099461 elapsed_s=2596.0
+epoch=8 step=800/806 loss=0.1105519 elapsed_s=2631.2
+epoch=8 loss=0.1105356 elapsed_s=2638.5
+epoch=9 step=1/806 loss=0.1088697 elapsed_s=2639.7
+epoch=9 step=100/806 loss=0.1069719 elapsed_s=2674.2
+epoch=9 step=200/806 loss=0.1061386 elapsed_s=2709.2
+epoch=9 step=300/806 loss=0.1058522 elapsed_s=2744.2
+epoch=9 step=400/806 loss=0.1054859 elapsed_s=2779.3
+epoch=9 step=500/806 loss=0.1051523 elapsed_s=2814.3
+epoch=9 step=600/806 loss=0.1048817 elapsed_s=2849.3
+epoch=9 step=700/806 loss=0.1047121 elapsed_s=2884.5
+epoch=9 step=800/806 loss=0.1044891 elapsed_s=2919.6
+epoch=9 loss=0.1044761 elapsed_s=2926.8
+epoch=10 step=1/806 loss=0.1020670 elapsed_s=2928.1
+epoch=10 step=100/806 loss=0.1016923 elapsed_s=2962.7
+epoch=10 step=200/806 loss=0.1017207 elapsed_s=2997.8
+epoch=10 step=300/806 loss=0.1016738 elapsed_s=3033.0
+epoch=10 step=400/806 loss=0.1014910 elapsed_s=3068.1
+epoch=10 step=500/806 loss=0.1014153 elapsed_s=3103.3
+epoch=10 step=600/806 loss=0.1012204 elapsed_s=3138.5
+epoch=10 step=700/806 loss=0.1010932 elapsed_s=3173.6
+epoch=10 step=800/806 loss=0.1009628 elapsed_s=3208.8
+epoch=10 loss=0.1009400 elapsed_s=3215.6
+epoch=11 step=1/806 loss=0.1015735 elapsed_s=3216.8
+epoch=11 step=100/806 loss=0.0988811 elapsed_s=3251.3
+epoch=11 step=200/806 loss=0.0989637 elapsed_s=3286.3
+epoch=11 step=300/806 loss=0.0988672 elapsed_s=3321.5
+epoch=11 step=400/806 loss=0.0988552 elapsed_s=3356.6
+epoch=11 step=500/806 loss=0.0987855 elapsed_s=3391.7
+epoch=11 step=600/806 loss=0.0986580 elapsed_s=3426.9
+epoch=11 step=700/806 loss=0.0985076 elapsed_s=3462.1
+epoch=11 step=800/806 loss=0.0983720 elapsed_s=3497.2
+epoch=11 loss=0.0983685 elapsed_s=3503.9
+epoch=12 step=1/806 loss=0.0987599 elapsed_s=3505.3
+epoch=12 step=100/806 loss=0.0967746 elapsed_s=3539.8
+epoch=12 step=200/806 loss=0.0967659 elapsed_s=3574.8
+epoch=12 step=300/806 loss=0.0966136 elapsed_s=3609.9
+epoch=12 step=400/806 loss=0.0965738 elapsed_s=3645.0
+epoch=12 step=500/806 loss=0.0964614 elapsed_s=3680.2
+epoch=12 step=600/806 loss=0.0963282 elapsed_s=3715.4
+epoch=12 step=700/806 loss=0.0963169 elapsed_s=3750.6
+epoch=12 step=800/806 loss=0.0962480 elapsed_s=3785.9
+epoch=12 loss=0.0962475 elapsed_s=3792.5
+epoch=13 step=1/806 loss=0.0950606 elapsed_s=3793.7
+epoch=13 step=100/806 loss=0.0947636 elapsed_s=3828.3
+epoch=13 step=200/806 loss=0.0946373 elapsed_s=3863.3
+epoch=13 step=300/806 loss=0.0945961 elapsed_s=3898.5
+epoch=13 step=400/806 loss=0.0945682 elapsed_s=3933.7
+epoch=13 step=500/806 loss=0.0946395 elapsed_s=3968.8
+epoch=13 step=600/806 loss=0.0945454 elapsed_s=4004.1
+epoch=13 step=700/806 loss=0.0944619 elapsed_s=4039.2
+epoch=13 step=800/806 loss=0.0944351 elapsed_s=4074.4
+epoch=13 loss=0.0944301 elapsed_s=4082.4
+epoch=14 step=1/806 loss=0.0900743 elapsed_s=4083.7
+epoch=14 step=100/806 loss=0.0927964 elapsed_s=4118.3
+epoch=14 step=200/806 loss=0.0928603 elapsed_s=4153.4
+epoch=14 step=300/806 loss=0.0929006 elapsed_s=4188.6
+epoch=14 step=400/806 loss=0.0929628 elapsed_s=4223.8
+epoch=14 step=500/806 loss=0.0929754 elapsed_s=4259.0
+epoch=14 step=600/806 loss=0.0930177 elapsed_s=4294.3
+epoch=14 step=700/806 loss=0.0929735 elapsed_s=4329.6
+epoch=14 step=800/806 loss=0.0928797 elapsed_s=4364.8
+epoch=14 loss=0.0928657 elapsed_s=4371.4
+epoch=15 step=1/806 loss=0.0875823 elapsed_s=4372.7
+epoch=15 step=100/806 loss=0.0914482 elapsed_s=4407.3
+epoch=15 step=200/806 loss=0.0916640 elapsed_s=4442.5
+epoch=15 step=300/806 loss=0.0916117 elapsed_s=4477.7
+epoch=15 step=400/806 loss=0.0915361 elapsed_s=4513.0
+epoch=15 step=500/806 loss=0.0915413 elapsed_s=4548.4
+epoch=15 step=600/806 loss=0.0915711 elapsed_s=4583.7
+epoch=15 step=700/806 loss=0.0915161 elapsed_s=4619.0
+epoch=15 step=800/806 loss=0.0914616 elapsed_s=4654.3
+epoch=15 loss=0.0914487 elapsed_s=4664.1
+epoch=16 step=1/806 loss=0.0890197 elapsed_s=4665.3
+epoch=16 step=100/806 loss=0.0900352 elapsed_s=4699.8
+epoch=16 step=200/806 loss=0.0899063 elapsed_s=4734.9
+epoch=16 step=300/806 loss=0.0900290 elapsed_s=4770.2
+epoch=16 step=400/806 loss=0.0901376 elapsed_s=4805.5
+epoch=16 step=500/806 loss=0.0902352 elapsed_s=4840.8
+epoch=16 step=600/806 loss=0.0901877 elapsed_s=4876.0
+epoch=16 step=700/806 loss=0.0901925 elapsed_s=4911.4
+epoch=16 step=800/806 loss=0.0901598 elapsed_s=4946.7
+epoch=16 loss=0.0901573 elapsed_s=4954.5
+epoch=17 step=1/806 loss=0.0878479 elapsed_s=4955.9
+epoch=17 step=100/806 loss=0.0893586 elapsed_s=4990.5
+epoch=17 step=200/806 loss=0.0893143 elapsed_s=5025.6
+epoch=17 step=300/806 loss=0.0890462 elapsed_s=5060.8
+epoch=17 step=400/806 loss=0.0890853 elapsed_s=5096.0
+epoch=17 step=500/806 loss=0.0891179 elapsed_s=5131.2
+epoch=17 step=600/806 loss=0.0891005 elapsed_s=5166.5
+epoch=17 step=700/806 loss=0.0890447 elapsed_s=5201.7
+epoch=17 step=800/806 loss=0.0889839 elapsed_s=5237.0
+epoch=17 loss=0.0889960 elapsed_s=5244.6
+epoch=18 step=1/806 loss=0.0809866 elapsed_s=5246.0
+epoch=18 step=100/806 loss=0.0879811 elapsed_s=5280.5
+epoch=18 step=200/806 loss=0.0881941 elapsed_s=5315.6
+epoch=18 step=300/806 loss=0.0880436 elapsed_s=5350.7
+epoch=18 step=400/806 loss=0.0879987 elapsed_s=5385.8
+epoch=18 step=500/806 loss=0.0880228 elapsed_s=5420.9
+epoch=18 step=600/806 loss=0.0880167 elapsed_s=5456.1
+epoch=18 step=700/806 loss=0.0879910 elapsed_s=5491.2
+epoch=18 step=800/806 loss=0.0879091 elapsed_s=5526.3
+epoch=18 loss=0.0879176 elapsed_s=5533.4
+epoch=19 step=1/806 loss=0.0881051 elapsed_s=5534.7
+epoch=19 step=100/806 loss=0.0870567 elapsed_s=5569.2
+epoch=19 step=200/806 loss=0.0868812 elapsed_s=5604.1
+epoch=19 step=300/806 loss=0.0868434 elapsed_s=5639.1
+epoch=19 step=400/806 loss=0.0868786 elapsed_s=5674.1
+epoch=19 step=500/806 loss=0.0868613 elapsed_s=5709.2
+epoch=19 step=600/806 loss=0.0869279 elapsed_s=5744.4
+epoch=19 step=700/806 loss=0.0869379 elapsed_s=5779.6
+epoch=19 step=800/806 loss=0.0868679 elapsed_s=5814.7
+epoch=19 loss=0.0868825 elapsed_s=5821.6
+epoch=20 step=1/806 loss=0.0848343 elapsed_s=5822.9
+epoch=20 step=100/806 loss=0.0860576 elapsed_s=5857.5
+epoch=20 step=200/806 loss=0.0860348 elapsed_s=5892.5
+epoch=20 step=300/806 loss=0.0860574 elapsed_s=5927.6
+epoch=20 step=400/806 loss=0.0860523 elapsed_s=5962.8
+epoch=20 step=500/806 loss=0.0859968 elapsed_s=5997.9
+epoch=20 step=600/806 loss=0.0859461 elapsed_s=6033.1
+epoch=20 step=700/806 loss=0.0859860 elapsed_s=6068.4
+epoch=20 step=800/806 loss=0.0859382 elapsed_s=6103.7
+epoch=20 loss=0.0859344 elapsed_s=6110.6
+epoch=21 step=1/806 loss=0.0825244 elapsed_s=6112.0
+epoch=21 step=100/806 loss=0.0848071 elapsed_s=6146.5
+epoch=21 step=200/806 loss=0.0846450 elapsed_s=6181.6
+epoch=21 step=300/806 loss=0.0847955 elapsed_s=6216.8
+epoch=21 step=400/806 loss=0.0849255 elapsed_s=6252.0
+epoch=21 step=500/806 loss=0.0849901 elapsed_s=6287.2
+epoch=21 step=600/806 loss=0.0850575 elapsed_s=6322.4
+epoch=21 step=700/806 loss=0.0850299 elapsed_s=6357.6
+epoch=21 step=800/806 loss=0.0850422 elapsed_s=6392.7
+epoch=21 loss=0.0850387 elapsed_s=6400.1
+epoch=22 step=1/806 loss=0.0860974 elapsed_s=6401.3
+epoch=22 step=100/806 loss=0.0838532 elapsed_s=6435.7
+epoch=22 step=200/806 loss=0.0840432 elapsed_s=6470.7
+epoch=22 step=300/806 loss=0.0841168 elapsed_s=6505.8
+epoch=22 step=400/806 loss=0.0842822 elapsed_s=6541.0
+epoch=22 step=500/806 loss=0.0842695 elapsed_s=6576.2
+epoch=22 step=600/806 loss=0.0842180 elapsed_s=6611.4
+epoch=22 step=700/806 loss=0.0842256 elapsed_s=6646.5
+epoch=22 step=800/806 loss=0.0841847 elapsed_s=6681.8
+epoch=22 loss=0.0841862 elapsed_s=6690.7
+epoch=23 step=1/806 loss=0.0807067 elapsed_s=6692.1
+epoch=23 step=100/806 loss=0.0833914 elapsed_s=6726.5
+epoch=23 step=200/806 loss=0.0832654 elapsed_s=6761.5
+epoch=23 step=300/806 loss=0.0833044 elapsed_s=6796.6
+epoch=23 step=400/806 loss=0.0833587 elapsed_s=6831.7
+epoch=23 step=500/806 loss=0.0834313 elapsed_s=6866.8
+epoch=23 step=600/806 loss=0.0833963 elapsed_s=6901.9
+epoch=23 step=700/806 loss=0.0833822 elapsed_s=6936.9
+epoch=23 step=800/806 loss=0.0834013 elapsed_s=6971.9
+epoch=23 loss=0.0834048 elapsed_s=6978.8
+epoch=24 step=1/806 loss=0.0844526 elapsed_s=6980.0
+epoch=24 step=100/806 loss=0.0826594 elapsed_s=7014.4
+epoch=24 step=200/806 loss=0.0824755 elapsed_s=7049.3
+epoch=24 step=300/806 loss=0.0824608 elapsed_s=7084.3
+epoch=24 step=400/806 loss=0.0824841 elapsed_s=7119.3
+epoch=24 step=500/806 loss=0.0825331 elapsed_s=7154.4
+epoch=24 step=600/806 loss=0.0826050 elapsed_s=7189.5
+epoch=24 step=700/806 loss=0.0826572 elapsed_s=7224.6
+epoch=24 step=800/806 loss=0.0826707 elapsed_s=7259.6
+epoch=24 loss=0.0826872 elapsed_s=7266.6
+epoch=25 step=1/806 loss=0.0815253 elapsed_s=7267.8
+epoch=25 step=100/806 loss=0.0819141 elapsed_s=7302.3
+epoch=25 step=200/806 loss=0.0817846 elapsed_s=7337.3
+epoch=25 step=300/806 loss=0.0819055 elapsed_s=7372.3
+epoch=25 step=400/806 loss=0.0818779 elapsed_s=7407.4
+epoch=25 step=500/806 loss=0.0819465 elapsed_s=7442.3
+epoch=25 step=600/806 loss=0.0820088 elapsed_s=7477.3
+epoch=25 step=700/806 loss=0.0820952 elapsed_s=7512.3
+epoch=25 step=800/806 loss=0.0820606 elapsed_s=7547.3
+epoch=25 loss=0.0820499 elapsed_s=7555.2
+epoch=26 step=1/806 loss=0.0830891 elapsed_s=7556.6
+epoch=26 step=100/806 loss=0.0811897 elapsed_s=7591.0
+epoch=26 step=200/806 loss=0.0813347 elapsed_s=7625.9
+epoch=26 step=300/806 loss=0.0814010 elapsed_s=7660.9
+epoch=26 step=400/806 loss=0.0813230 elapsed_s=7695.9
+epoch=26 step=500/806 loss=0.0813622 elapsed_s=7730.9
+epoch=26 step=600/806 loss=0.0813984 elapsed_s=7781.2
+epoch=26 step=700/806 loss=0.0814734 elapsed_s=7833.2
+epoch=26 step=800/806 loss=0.0814922 elapsed_s=7878.5
+epoch=26 loss=0.0814894 elapsed_s=7886.6
+epoch=27 step=1/806 loss=0.0766584 elapsed_s=7888.0
+epoch=27 step=100/806 loss=0.0809341 elapsed_s=7942.4
+epoch=27 step=200/806 loss=0.0811989 elapsed_s=7995.5
+epoch=27 step=300/806 loss=0.0810571 elapsed_s=8041.8
+epoch=27 step=400/806 loss=0.0810566 elapsed_s=8095.7
+epoch=27 step=500/806 loss=0.0810531 elapsed_s=8143.8
+epoch=27 step=600/806 loss=0.0810017 elapsed_s=8195.5
+epoch=27 step=700/806 loss=0.0809599 elapsed_s=8249.4
+epoch=27 step=800/806 loss=0.0810431 elapsed_s=8295.5
+epoch=27 loss=0.0810386 elapsed_s=8306.5
+epoch=28 step=1/806 loss=0.0783603 elapsed_s=8308.1
+epoch=28 step=100/806 loss=0.0807829 elapsed_s=8361.6
+epoch=28 step=200/806 loss=0.0808366 elapsed_s=8409.5
+epoch=28 step=300/806 loss=0.0809158 elapsed_s=8462.0
+epoch=28 step=400/806 loss=0.0807615 elapsed_s=8516.3
+epoch=28 step=500/806 loss=0.0807455 elapsed_s=8561.9
+epoch=28 step=600/806 loss=0.0806887 elapsed_s=8615.3
+epoch=28 step=700/806 loss=0.0807020 elapsed_s=8668.4
+epoch=28 step=800/806 loss=0.0806861 elapsed_s=8718.2
+epoch=28 loss=0.0806781 elapsed_s=8734.8
+epoch=29 step=1/806 loss=0.0822560 elapsed_s=8737.4
+epoch=29 step=100/806 loss=0.0802079 elapsed_s=8813.2
+epoch=29 step=200/806 loss=0.0802476 elapsed_s=8879.9
+epoch=29 step=300/806 loss=0.0802233 elapsed_s=8955.3
+epoch=29 step=400/806 loss=0.0803052 elapsed_s=9022.8
+epoch=29 step=500/806 loss=0.0803734 elapsed_s=9098.6
+epoch=29 step=600/806 loss=0.0804115 elapsed_s=9173.2
+epoch=29 step=700/806 loss=0.0803912 elapsed_s=9241.7
+epoch=29 step=800/806 loss=0.0804179 elapsed_s=9317.6
+epoch=29 loss=0.0804254 elapsed_s=9326.2
+epoch=30 step=1/806 loss=0.0822357 elapsed_s=9327.7
+epoch=30 step=100/806 loss=0.0800743 elapsed_s=9392.8
+epoch=30 step=200/806 loss=0.0801746 elapsed_s=9469.0
+epoch=30 step=300/806 loss=0.0801344 elapsed_s=9535.4
+epoch=30 step=400/806 loss=0.0803075 elapsed_s=9610.6
+epoch=30 step=500/806 loss=0.0802511 elapsed_s=9684.5
+epoch=30 step=600/806 loss=0.0802861 elapsed_s=9750.8
+epoch=30 step=700/806 loss=0.0802784 elapsed_s=9826.1
+epoch=30 step=800/806 loss=0.0802962 elapsed_s=9892.8
+epoch=30 loss=0.0802849 elapsed_s=9902.0
+{"kind": "scene_metrics", "scene": "bike", "frames": 18427, "positive_frames": 12022, "auc_percent": 93.54487109308188, "ap_percent": 97.02230060645083, "f1_max_percent": 88.6821019901725, "eer": 0.1433255269320843}
+{"kind": "scene_metrics", "scene": "crossroads", "frames": 6244, "positive_frames": 1687, "auc_percent": 46.94241120736495, "ap_percent": 24.151273627188978, "f1_max_percent": 42.89721672000453, "eer": 0.5143734913320167}
+{"kind": "scene_metrics", "scene": "farmland", "frames": 2387, "positive_frames": 80, "auc_percent": 84.45871261378414, "ap_percent": 10.442757777694467, "f1_max_percent": 21.497118321845576, "eer": 0.21109666233203295}
+{"kind": "scene_metrics", "scene": "highway", "frames": 2820, "positive_frames": 497, "auc_percent": 94.65826383180703, "ap_percent": 85.94299707637197, "f1_max_percent": 78.92271176200744, "eer": 0.15152819629789066}
+{"kind": "scene_metrics", "scene": "railway", "frames": 882, "positive_frames": 68, "auc_percent": 84.41248735366382, "ap_percent": 25.821751151746525, "f1_max_percent": 42.71844217928219, "eer": 0.21253071253071254}
+{"kind": "scene_metrics", "scene": "solar", "frames": 2450, "positive_frames": 792, "auc_percent": 84.96263905642675, "ap_percent": 75.75720493460237, "f1_max_percent": 71.06480984953738, "eer": 0.2147165259348613}
+{"kind": "scene_metrics", "scene": "vehicle", "frames": 2633, "positive_frames": 973, "auc_percent": 51.40640671627929, "ap_percent": 36.08505107216372, "f1_max_percent": 54.57142455710886, "eer": 0.47650602409638554}
+{"kind": "summary", "dataset": "da", "experiment_id": "20261211_pooled_dinomaly2_hap_rd_s42", "seed": 42, "variant": "hap_rd", "run_id": "20261211T095327Z_da_pooled_hap_rd_s42", "source_commit": "4e3f22b8911761dcbe8fe19b7bd429838ab2796e", "split_fingerprints": {"bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347", "crossroads": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238", "farmland": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3", "highway": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941", "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f", "solar": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333", "vehicle": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f"}, "per_scene": {"bike": {"frames": 18427, "positive_frames": 12022, "auc_percent": 93.54487109308188, "ap_percent": 97.02230060645083, "f1_max_percent": 88.6821019901725, "eer": 0.1433255269320843}, "crossroads": {"frames": 6244, "positive_frames": 1687, "auc_percent": 46.94241120736495, "ap_percent": 24.151273627188978, "f1_max_percent": 42.89721672000453, "eer": 0.5143734913320167}, "farmland": {"frames": 2387, "positive_frames": 80, "auc_percent": 84.45871261378414, "ap_percent": 10.442757777694467, "f1_max_percent": 21.497118321845576, "eer": 0.21109666233203295}, "highway": {"frames": 2820, "positive_frames": 497, "auc_percent": 94.65826383180703, "ap_percent": 85.94299707637197, "f1_max_percent": 78.92271176200744, "eer": 0.15152819629789066}, "railway": {"frames": 882, "positive_frames": 68, "auc_percent": 84.41248735366382, "ap_percent": 25.821751151746525, "f1_max_percent": 42.71844217928219, "eer": 0.21253071253071254}, "solar": {"frames": 2450, "positive_frames": 792, "auc_percent": 84.96263905642675, "ap_percent": 75.75720493460237, "f1_max_percent": 71.06480984953738, "eer": 0.2147165259348613}, "vehicle": {"frames": 2633, "positive_frames": 973, "auc_percent": 51.40640671627929, "ap_percent": 36.08505107216372, "f1_max_percent": 54.57142455710886, "eer": 0.47650602409638554}}, "macro": {"auc_percent": 77.19797026748684, "ap_percent": 50.74619089231698, "f1_max_percent": 57.193403625708356, "eer": 0.2748681627794263}, "pooled_test_diagnostic": {"auc_percent": 47.810038787139185, "ap_percent": 42.47891917325489, "f1_max_percent": 65.44316013233427, "eer": 0.5784323666599067}, "test_frames": 35843, "test_anomalous": 16119, "scores": "results/scores.csv", "scores_sha256": "ddbe764d1f3f687f9cb02a10257bf658c69d8b2deafa29d04b4e9b97197c1de1", "checkpoint_epoch": 30, "checkpoint": "ckpt/epoch_030.pth", "checkpoint_sha256": "939d7fa6e6617a21ca27368ded92ea312f9ebc0db6ba5242952432a6c675f4e3", "guard": {"variant": "hap_rd", "teacher_taps": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], "student_blocks": 4, "actual_block_order": "LLLG", "ffn": "gate", "ffn_hidden_ratio": 2, "student_width": 768, "pdfb_hidden": 512, "code_dim": 64, "tap_norm": true, "reconstruction_heads": 12, "routes": {"0": [[9, 9], [10, 10], [11, 11]], "1": [[6, 6], [7, 7], [8, 8]], "2": [[3, 3], [4, 4], [5, 5]], "3": [[0, 0], [1, 1], [2, 2]]}, "rank2": false, "q_shape": null, "q_groups": null, "q_shared_across_groups": false, "q_init": null, "match": {"error": "patch_cosine", "k": 5, "groups": 4, "alpha": 0.5}, "trainable_parameters": 30248000}, "train_loss": 0.08028486733401088, "train_frames": 51635, "train_steps_per_epoch": 806, "finished_at": "20261211T124441Z"}
