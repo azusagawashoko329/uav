@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "id": "20261211_scene_dinomaly2_b_s1",
+  "dataset": "da",
+  "family": "appearance",
+  "variant": "dinomaly2_b",
+  "seed": 1,
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scenes": {
+    "bike": {
+      "train_frames": 7950,
+      "test_videos": 7,
+      "test_normal": 6405,
+      "test_anomalous": 12022,
+      "fingerprint": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347"
+    },
+    "crossroads": {
+      "train_frames": 15772,
+      "test_videos": 5,
+      "test_normal": 4557,
+      "test_anomalous": 1687,
+      "fingerprint": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238"
+    },
+    "farmland": {
+      "train_frames": 9548,
+      "test_videos": 1,
+      "test_normal": 2307,
+      "test_anomalous": 80,
+      "fingerprint": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3"
+    },
+    "highway": {
+      "train_frames": 9045,
+      "test_videos": 3,
+      "test_normal": 2323,
+      "test_anomalous": 497,
+      "fingerprint": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941"
+    },
+    "railway": {
+      "train_frames": 1206,
+      "test_videos": 1,
+      "test_normal": 814,
+      "test_anomalous": 68,
+      "fingerprint": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f"
+    },
+    "solar": {
+      "train_frames": 2848,
+      "test_videos": 3,
+      "test_normal": 1658,
+      "test_anomalous": 792,
+      "fingerprint": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333"
+    },
+    "vehicle": {
+      "train_frames": 5266,
+      "test_videos": 2,
+      "test_normal": 1660,
+      "test_anomalous": 973,
+      "fingerprint": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f"
+    }
+  },
+  "scene_order": [
+    "bike",
+    "crossroads",
+    "farmland",
+    "highway",
+    "railway",
+    "solar",
+    "vehicle"
+  ],
+  "upstream": {
+    "url": "https://github.com/guojiajeremy/Dinomaly2",
+    "path": "/data1/data8tb/liangyuxuan/code/Dinomaly2",
+    "commit": "d03187ac76e167e81d4711dc0c4ae3bb0c8f5c17",
+    "adapter_commit": "4b860e6e4bdecf56d64da38ad637d1f0c195232b",
+    "weights": "backbones/weights/dinov2_vitb14_reg4_pretrain.pth",
+    "weights_sha256": "73182a088cf94833c94b1666d1c99e02fe87e2007bff57b564fb6206e25dba71"
+  },
+  "upstream_args": {
+    "backbone": "dinov2reg_vit_base_14",
+    "total_iters": 10000,
+    "image_size": 448,
+    "crop_size": 392,
+    "dropout": 0.4,
+    "la": 1,
+    "lc": 2,
+    "ll": 1,
+    "ll_ratio": 0.9,
+    "ll_factor": 0.1,
+    "cr": 1,
+    "lr_decay_ratio": 0.1
+  },
+  "evaluation": {
+    "max_ratio": 0.01,
+    "resize_mask": 256,
+    "selection_step": 10000
+  },
+  "runtime": {
+    "python": "/home/lyx/miniconda3/envs/DMAD/bin/python",
+    "pythonpath": "/home/lyx/.local/share/uav-dinomaly2-deps",
+    "gpu_model": "RTX 5880 Ada",
+    "cuda_launch_blocking": 1,
+    "workers": 4,
+    "batch": 16
+  }
+}

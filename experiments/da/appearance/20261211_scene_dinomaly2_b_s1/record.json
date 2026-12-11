@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "id": "20261211_scene_dinomaly2_b_s1",
+  "dataset": "da",
+  "family": "appearance",
+  "variant": "dinomaly2_b",
+  "seed": 1,
+  "path": "experiments/da/appearance/20261211_scene_dinomaly2_b_s1",
+  "source_commit": null,
+  "status": "planned",
+  "scripts": [
+    "scripts/run_da_scenes.py"
+  ],
+  "runs": [],
+  "result_summary": null,
+  "limitations": [
+    "Seven independent models with paper DA budget of 10,000 updates each.",
+    "Public preview does not release a DA launch command. Known paper settings and public 2D defaults are recorded explicitly.",
+    "The public 2D preprocessing and scorer remain upstream; only data selection and image-level evaluation use DA hooks."
+  ]
+}
