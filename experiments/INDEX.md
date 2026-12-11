@@ -31,7 +31,7 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261211_pooled_dinomaly2_hap_rd_s42](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/README.md) | `planned` | 未生成 | 1 |  |
+| [20261211_pooled_dinomaly2_hap_rd_s42](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/README.md) | `running` | 未生成 | 1 |  |
 | [20260611_rd_baseline](da/appearance/20260611_rd_baseline/RECORD.md) | `completed` | [results_mean.csv](da/appearance/20260611_rd_baseline/results_mean.csv)、[results.csv](da/appearance/20260611_rd_baseline/results.csv)、[report.md](da/appearance/20260611_rd_baseline/report.md) | 2 | 7 |
 | [20260612_rd_alltap](da/appearance/20260612_rd_alltap/RECORD.md) | `completed` | [results.csv](da/appearance/20260612_rd_alltap/results.csv) | 1 | 7 |
 | [20260612_rd_noln](da/appearance/20260612_rd_noln/RECORD.md) | `completed` | [results.csv](da/appearance/20260612_rd_noln/results.csv) | 1 | 7 |

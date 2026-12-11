@@ -1,0 +1,111 @@
+{
+  "run_id": "20261211T095327Z_da_pooled_hap_rd_s42",
+  "pid": 1516454,
+  "gpu_uuid": "GPU-3ae8a423-c7fb-db6c-8c0a-f7da0c5cc8f6",
+  "log": "logs/20261211T095327Z_da_pooled_hap_rd_s42.log",
+  "source_commit": "4e3f22b8911761dcbe8fe19b7bd429838ab2796e",
+  "started_at_asia_shanghai": "2026-12-11T17:53:27+08:00",
+  "status_at_verification": "running",
+  "verified_at_asia_shanghai": "2026-12-11T17:54:29+08:00",
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "train_frames": 51635,
+  "steps_per_epoch": 806,
+  "optimizer_steps": 24180,
+  "first_step": "epoch=1 step=1/806 loss=1.0783813 elapsed_s=7.7",
+  "guard": {
+    "variant": "hap_rd",
+    "teacher_taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "student_blocks": 4,
+    "actual_block_order": "LLLG",
+    "ffn": "gate",
+    "ffn_hidden_ratio": 2,
+    "student_width": 768,
+    "pdfb_hidden": 512,
+    "code_dim": 64,
+    "tap_norm": true,
+    "reconstruction_heads": 12,
+    "routes": {
+      "0": [
+        [
+          9,
+          9
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          11,
+          11
+        ]
+      ],
+      "1": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "2": [
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          5,
+          5
+        ]
+      ],
+      "3": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "rank2": false,
+    "q_shape": null,
+    "q_groups": null,
+    "q_shared_across_groups": false,
+    "q_init": null,
+    "match": {
+      "error": "patch_cosine",
+      "k": 5,
+      "groups": 4,
+      "alpha": 0.5
+    },
+    "trainable_parameters": 30248000
+  }
+}
