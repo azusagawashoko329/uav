@@ -1,6 +1,6 @@
 # 实验导航
 
-共 202 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 204 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
@@ -11,7 +11,7 @@
 | `da` | `boundary` | 30 | [查看](#da-boundary) |
 | `da` | `fusion` | 2 | [查看](#da-fusion) |
 | `da` | `gating` | 2 | [查看](#da-gating) |
-| `uit` | `appearance` | 26 | [查看](#uit-appearance) |
+| `uit` | `appearance` | 28 | [查看](#uit-appearance) |
 | `Ins` | `appearance` | 18 | [查看](#ins--appearance) |
 | `Ins` | `aggregation` | 2 | [查看](#ins--aggregation) |
 
@@ -210,6 +210,8 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
+| [20261212_publication_pt_rd_s43](uit/appearance/20261212_publication_pt_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
+| [20261212_publication_pt_rd_s44](uit/appearance/20261212_publication_pt_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
 | [20261030_uit_4block_gl192_retry2_s42](uit/appearance/20261030_uit_4block_gl192_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
 | [20261030_uit_4block_gl768_retry2_s42](uit/appearance/20261030_uit_4block_gl768_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
 | [20261030_uit_4block_plain_retry2_s42](uit/appearance/20261030_uit_4block_plain_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
