@@ -7,12 +7,48 @@
   "variant_id": "rd_s12_t4_h512",
   "variant": "pt_rd",
   "seed": 43,
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "628d0f884aef05dcd2bb468ad790ffff2af2c589",
   "scripts": [
     "scripts/run_scene.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261212T080925Z_uit_pt_rd_s43_s44",
+      "source_commit": "628d0f884aef05dcd2bb468ad790ffff2af2c589",
+      "seed": 43,
+      "status": "running",
+      "started_at": "20261212T080929Z",
+      "ended_at": null,
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/data1/data8tb/liangyuxuan/code/.uav-uit-pt-rd-seeds/experiments/uit/appearance/20261212_publication_pt_rd_s43/scripts/run_scene.py",
+        "--output",
+        "/data1/data8tb/liangyuxuan/code/uav/experiments/uit/appearance/20261212_publication_pt_rd_s43",
+        "--gpu",
+        "0",
+        "--seed",
+        "43",
+        "--epochs",
+        "45",
+        "--batch",
+        "64",
+        "--workers",
+        "8"
+      ],
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/UIT-ADrone",
+      "log": "logs/20261212T080926Z_uit_gpu0.log",
+      "script": "scripts/run_scene.py",
+      "split_fingerprint": "5e44b446917c7ab624da1a2f2224b0bf4cc235cdd34af2328d418c80f3da7213",
+      "environment": {
+        "gpu": "NVIDIA RTX A6000",
+        "physical_gpu": 0,
+        "gpu_uuid": "GPU-35e64f7f-e95e-d3f8-95f0-01ec8531c08f",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1"
+      }
+    }
+  ],
   "result_summary": null,
   "limitations": [
     "Uses the historical UIT full test protocol, including documented train/test frame overlap.",
