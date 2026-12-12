@@ -74,15 +74,27 @@
       ]
     },
     {
+      "path": "results/budget_resume.json",
+      "run_id": "20261211T130731Z_da_scene_dinomaly2_b_s1",
+      "status": "present",
+      "size_bytes": 327,
+      "sha256": "5faf8591d38688c1618dd852cadb2ffc3b555f1c9ae74815da4569ba63713937",
+      "storage": "git",
+      "producer_script": "operator SIGCONT event",
+      "inputs": [
+        "results/budget_pause.json"
+      ]
+    },
+    {
       "path": "results/status.json",
       "run_id": "20261211T130731Z_da_scene_dinomaly2_b_s1",
       "status": "present",
-      "size_bytes": 230,
-      "sha256": "817cbc5c49d80e0066650553a66713b09dd29f4f4f4e1ce09476697c2bad8da9",
+      "size_bytes": 282,
+      "sha256": "4fdeba709d3d7efbff156d9cff2fa8ac1f8ac89dfb1fd0f6bc8456a55c3fedeb",
       "storage": "git",
       "producer_script": "scripts/run_da_scenes.py",
       "inputs": [
-        "config.json"
+        "results/budget_pause.json"
       ]
     }
   ]
