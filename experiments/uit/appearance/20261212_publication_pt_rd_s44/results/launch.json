@@ -1,0 +1,39 @@
+{
+  "run_id": "20261212T080925Z_uit_pt_rd_s43_s44",
+  "source_commit": "628d0f884aef05dcd2bb468ad790ffff2af2c589",
+  "scheduler_pid": 2930032,
+  "started_at": "20261212T080926Z",
+  "verified_at_asia_shanghai": "2026-12-12T16:10:13+08:00",
+  "seed": 44,
+  "physical_gpu": 1,
+  "gpu": "NVIDIA RTX 5880 Ada Generation",
+  "gpu_uuid": "GPU-3ae8a423-c7fb-db6c-8c0a-f7da0c5cc8f6",
+  "pid": 2930060,
+  "startup_stage": "data and model verified",
+  "log": "logs/20261212T080926Z_uit_gpu1.log",
+  "guard": {
+    "dataset": "UIT-ADrone",
+    "variant": "uit_12block_dense512",
+    "seed": 44,
+    "train_videos": 41,
+    "train_frames": 59186,
+    "test_videos": 51,
+    "test_frames": 147005,
+    "split_fingerprint": "5e44b446917c7ab624da1a2f2224b0bf4cc235cdd34af2328d418c80f3da7213",
+    "trainable_parameters": 89079104,
+    "teacher_layers": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "checkpoint_epochs": [
+      10,
+      20,
+      30,
+      40,
+      45
+    ],
+    "cuda": "NVIDIA RTX 5880 Ada Generation"
+  }
+}

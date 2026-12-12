@@ -210,8 +210,8 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261212_publication_pt_rd_s43](uit/appearance/20261212_publication_pt_rd_s43/README.md) | `planned` | 未生成 | 1 |  |
-| [20261212_publication_pt_rd_s44](uit/appearance/20261212_publication_pt_rd_s44/README.md) | `planned` | 未生成 | 1 |  |
+| [20261212_publication_pt_rd_s43](uit/appearance/20261212_publication_pt_rd_s43/README.md) | `running` | 未生成 | 1 |  |
+| [20261212_publication_pt_rd_s44](uit/appearance/20261212_publication_pt_rd_s44/README.md) | `running` | 未生成 | 1 |  |
 | [20261030_uit_4block_gl192_retry2_s42](uit/appearance/20261030_uit_4block_gl192_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
 | [20261030_uit_4block_gl768_retry2_s42](uit/appearance/20261030_uit_4block_gl768_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
 | [20261030_uit_4block_plain_retry2_s42](uit/appearance/20261030_uit_4block_plain_retry2_s42/README.md) | `completed` | 未找到 | 2 | 1 |
