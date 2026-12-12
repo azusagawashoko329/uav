@@ -32,7 +32,7 @@
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
 | [20261212_scene_budget10k_dinomaly2_b_s1](da/appearance/20261212_scene_budget10k_dinomaly2_b_s1/README.md) | `completed` | [results/summary.json](da/appearance/20261212_scene_budget10k_dinomaly2_b_s1/results/summary.json) | 1 | 7 |
-| [20261211_scene_dinomaly2_b_s1](da/appearance/20261211_scene_dinomaly2_b_s1/README.md) | `running` | [已暂停](da/appearance/20261211_scene_dinomaly2_b_s1/results/budget_pause.json) | 1 | 1 |
+| [20261211_scene_dinomaly2_b_s1](da/appearance/20261211_scene_dinomaly2_b_s1/README.md) | `running` | [已恢复](da/appearance/20261211_scene_dinomaly2_b_s1/results/budget_resume.json) | 1 | 1 |
 | [20261211_pooled_dinomaly2_hap_rd_s42](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/README.md) | `completed` | [results/summary.json](da/appearance/20261211_pooled_dinomaly2_hap_rd_s42/results/summary.json) | 1 | 4 |
 | [20260611_rd_baseline](da/appearance/20260611_rd_baseline/RECORD.md) | `completed` | [results_mean.csv](da/appearance/20260611_rd_baseline/results_mean.csv)、[results.csv](da/appearance/20260611_rd_baseline/results.csv)、[report.md](da/appearance/20260611_rd_baseline/report.md) | 2 | 7 |
 | [20260612_rd_alltap](da/appearance/20260612_rd_alltap/RECORD.md) | `completed` | [results.csv](da/appearance/20260612_rd_alltap/results.csv) | 1 | 7 |
