@@ -218,6 +218,9 @@ def main():
     torch.backends.cudnn.deterministic = True; torch.backends.cudnn.benchmark = False
     device = torch.device(f'cuda:{a.gpu}')
     train, test_dirs, fingerprint = manifest(a.data_root)
+    expected_fingerprint = cfg.get("data_protocol", {}).get("split_fingerprint")
+    if expected_fingerprint is not None and fingerprint != expected_fingerprint:
+        raise ValueError(f"UIT split differs from seed 42: {fingerprint}")
     teacher_layers = cfg.get('teacher_layers', list(range(12)))
     teacher = build_appearance_teacher(layers=teacher_layers).to(device).eval()
     tf = T.Compose([T.Resize((256, 256)), T.ToTensor(), T.Normalize(teacher.img_mean, teacher.img_std)])
