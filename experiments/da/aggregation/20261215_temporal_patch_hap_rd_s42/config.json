@@ -1,0 +1,30 @@
+{
+  "dataset": "da",
+  "split": "test",
+  "variant": "hap_rd",
+  "seed": 42,
+  "source": "ablation/da/publication/20261117_hap_rd_s42",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scenes": [
+    "crossroads",
+    "vehicle",
+    "railway",
+    "highway",
+    "solar",
+    "farmland",
+    "bike"
+  ],
+  "batch": 32,
+  "workers": 4,
+  "device": "cuda:0",
+  "dtype": "float32",
+  "image_size": 256,
+  "teacher": "vit_base_patch16_dinov3",
+  "match_tap": 11,
+  "patch_radius": 1,
+  "neighbor_weight": 0.1,
+  "topk": 5,
+  "alpha": 0.5,
+  "baseline_tolerance": 0.001,
+  "environment": "DMAD, PyTorch 2.1.0, CUDA 12.1"
+}
