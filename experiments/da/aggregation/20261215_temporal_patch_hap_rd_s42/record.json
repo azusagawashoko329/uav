@@ -4,12 +4,39 @@
   "path": "experiments/da/aggregation/20261215_temporal_patch_hap_rd_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "9713ccc6e3f9cb527bd9b1462f77793e19401ebb",
   "scripts": [
     "scripts/evaluate.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261214T165359Z_da_temporal_patch_hap_rd_s42",
+      "source_commit": "9713ccc6e3f9cb527bd9b1462f77793e19401ebb",
+      "started_at": "20261214T165413Z",
+      "seed": 42,
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {},
+      "checkpoint_sha256": {},
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "gpu_id": "1"
+      },
+      "script": "scripts/evaluate.py",
+      "log": "logs/20261214T165359Z_da_temporal_patch_hap_rd_s42.log",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "experiments/da/aggregation/20261215_temporal_patch_hap_rd_s42/scripts/evaluate.py",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "9713ccc6e3f9cb527bd9b1462f77793e19401ebb",
+        "20261214T165359Z_da_temporal_patch_hap_rd_s42"
+      ],
+      "status": "running"
+    }
+  ],
   "result_summary": null,
   "limitations": [
     "Single DA seed, offline one-frame lookahead, no temporal training."
