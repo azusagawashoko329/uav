@@ -1,0 +1,26 @@
+{
+  "dataset": "UIT-ADrone",
+  "variant": "uit_12block_dense512",
+  "seed": 44,
+  "auc_percent": 85.20149909646197,
+  "eer": 0.21639128352490422,
+  "frames": 147005,
+  "positive_frames": 63485,
+  "train_frames": 59186,
+  "test_videos": 51,
+  "split_fingerprint": "5e44b446917c7ab624da1a2f2224b0bf4cc235cdd34af2328d418c80f3da7213",
+  "trainable_parameters": 89079104,
+  "checkpoint": "ckpt/uit_final.pth",
+  "checkpoint_sha256": "d7c3f8b7fd1c6a872b153fadb166185db22f4e8aec7ef89b78806db8955b0036",
+  "elapsed_s": 61479.48463567399,
+  "max_steps": 0,
+  "checkpoint_epochs": [
+    10,
+    20,
+    30,
+    40,
+    45
+  ],
+  "scoring": "matched_group_balanced_top5",
+  "scoring_note": "V0: mean over 4 taps of top5 mean; V1-V5: mean over 4 groups of 0.5*mean_tap(top5 mean)+0.5*max_tap(top5 mean)."
+}
