@@ -4,7 +4,7 @@
   "path": "experiments/da/aggregation/20261215_temporal_patch_hap_rd_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "running",
+  "status": "failed",
   "source_commit": "9713ccc6e3f9cb527bd9b1462f77793e19401ebb",
   "scripts": [
     "scripts/evaluate.py"
@@ -16,8 +16,24 @@
       "started_at": "20261214T165413Z",
       "seed": 42,
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
-      "split_fingerprints": {},
-      "checkpoint_sha256": {},
+      "split_fingerprints": {
+        "crossroads": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829",
+        "vehicle": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2",
+        "railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825",
+        "highway": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+        "solar": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+        "farmland": "b84903fb2911f67563fca2ee20cc023451176a297729b069a5e2e15cd0a71d56",
+        "bike": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab"
+      },
+      "checkpoint_sha256": {
+        "crossroads": "ab9671514a4d4718269de3e36da5ba7cc0a33278fd5f861a8b3ddb25914adcae",
+        "vehicle": "6b50e422431c6a532dc0aa4d53109c6fb5c0352bb8a1c0b5fb6739e174964ca7",
+        "railway": "ef2462d46c7d3bc65b84e85d3ae5351ddee386d7623204075aba51eb17476dcc",
+        "highway": "8f5fb45eb984ca95d41da3e128045490da386ddf7187709121523d082cb5acb3",
+        "solar": "4656a31db7205587cdafb09a3dc84ea0197fa27997ad1f932db3ad6c04eac07a",
+        "farmland": "874d6f086abdddac38cf54a1545f04a703ad0aef3015d8cff26c7f7431f97fe3",
+        "bike": "6978a2c85e31df1da79fa9438c0c6a27918a9b0ef5089612319bef2dc9ebf346"
+      },
       "environment": {
         "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
         "torch": "2.1.0+cu121",
@@ -34,7 +50,18 @@
         "9713ccc6e3f9cb527bd9b1462f77793e19401ebb",
         "20261214T165359Z_da_temporal_patch_hap_rd_s42"
       ],
-      "status": "running"
+      "status": "failed",
+      "ended_at": "20261214T170416Z",
+      "outputs": [
+        "logs/20261214T165359Z_da_temporal_patch_hap_rd_s42.log",
+        "results/bike_scores.csv",
+        "results/crossroads_scores.csv",
+        "results/farmland_scores.csv",
+        "results/highway_scores.csv",
+        "results/railway_scores.csv",
+        "results/solar_scores.csv",
+        "results/vehicle_scores.csv"
+      ]
     }
   ],
   "result_summary": null,
