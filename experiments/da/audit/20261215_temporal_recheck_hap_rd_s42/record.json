@@ -4,13 +4,50 @@
   "path": "experiments/da/audit/20261215_temporal_recheck_hap_rd_s42",
   "dataset": "da",
   "family": "audit",
-  "status": "planned",
-  "source_commit": null,
+  "status": "completed",
+  "source_commit": "e1e82b36733685d5f9ae276538aa61b330d8fbf5",
   "scripts": [
     "scripts/audit.py"
   ],
-  "runs": [],
-  "result_summary": null,
+  "runs": [
+    {
+      "run_id": "20261214T170535Z_da_temporal_audit_s42",
+      "seed": 42,
+      "source_commit": "e1e82b36733685d5f9ae276538aa61b330d8fbf5",
+      "started_at": "20261214T170545Z",
+      "script": "scripts/audit.py",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "experiments/da/audit/20261215_temporal_recheck_hap_rd_s42/scripts/audit.py",
+        "20261214T170535Z_da_temporal_audit_s42",
+        "e1e82b36733685d5f9ae276538aa61b330d8fbf5"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "sklearn": "1.2.2",
+        "numpy": "1.26.4"
+      },
+      "log": "logs/20261214T170535Z_da_temporal_audit_s42.log",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {
+        "crossroads": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829",
+        "vehicle": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2",
+        "railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825",
+        "highway": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+        "solar": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+        "farmland": "b84903fb2911f67563fca2ee20cc023451176a297729b069a5e2e15cd0a71d56",
+        "bike": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab"
+      },
+      "input_run_id": "20261214T165359Z_da_temporal_patch_hap_rd_s42",
+      "outputs": [
+        "logs/20261214T170535Z_da_temporal_audit_s42.log",
+        "results/summary.json"
+      ],
+      "status": "completed",
+      "ended_at": "20261214T170546Z"
+    }
+  ],
+  "result_summary": "results/summary.json",
   "limitations": [
     "The fixed-position control uses the inference log. Seed 42 only."
   ]

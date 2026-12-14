@@ -1,4 +1,33 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "path": "logs/20261214T170535Z_da_temporal_audit_s42.log",
+      "producer_script": "scripts/audit.py",
+      "run_id": "20261214T170535Z_da_temporal_audit_s42",
+      "inputs": [
+        "config.json",
+        "experiments/da/aggregation/20261215_temporal_patch_hap_rd_s42/artifacts.json",
+        "ablation/da/publication/20261117_hap_rd_s42/results/"
+      ],
+      "status": "present",
+      "size_bytes": 587,
+      "sha256": "fae94fb575b683914eb513bb95cb4f560b5f047884bb0d63d108b1659bcb72e6",
+      "storage": "git"
+    },
+    {
+      "path": "results/summary.json",
+      "producer_script": "scripts/audit.py",
+      "run_id": "20261214T170535Z_da_temporal_audit_s42",
+      "inputs": [
+        "config.json",
+        "experiments/da/aggregation/20261215_temporal_patch_hap_rd_s42/artifacts.json",
+        "ablation/da/publication/20261117_hap_rd_s42/results/"
+      ],
+      "status": "present",
+      "size_bytes": 5423,
+      "sha256": "e9b415f13e20b1a9b774b56ac4fb783848d21187e7b7ab6ccf3d14749cf49352",
+      "storage": "git"
+    }
+  ]
 }

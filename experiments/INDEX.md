@@ -141,7 +141,7 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261215_temporal_recheck_hap_rd_s42](da/audit/20261215_temporal_recheck_hap_rd_s42/README.md) | `planned` | 待核验 | 1 | 0 |
+| [20261215_temporal_recheck_hap_rd_s42](da/audit/20261215_temporal_recheck_hap_rd_s42/README.md) | `completed` | [results/summary.json](da/audit/20261215_temporal_recheck_hap_rd_s42/results/summary.json) | 1 | 0 |
 | [20260619_leakage_audit](da/audit/20260619_leakage_audit/RECORD.md) | `unknown` | 未找到 | 4 | 0 |
 | [20261026_lightweight_profile_fp32_s42](da/audit/20261026_lightweight_profile_fp32_s42/README.md) | `completed` | 未找到 | 2 |  |
 | [20261026_rank2_cacheq_fp32_s42](da/audit/20261026_rank2_cacheq_fp32_s42/README.md) | `completed` | 未找到 | 1 |  |
