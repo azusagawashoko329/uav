@@ -19,20 +19,20 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
-| [20261215_temporal_chain_pt_rd_s42](da/aggregation/20261215_temporal_chain_pt_rd_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_b_ablation_s42](da/aggregation/20261215_temporal_chain_b_ablation_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_c_ablation_s42](da/aggregation/20261215_temporal_chain_c_ablation_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_d_ablation_s42](da/aggregation/20261215_temporal_chain_d_ablation_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_hap_rd_s42](da/aggregation/20261215_temporal_chain_hap_rd_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_f1_s42](da/aggregation/20261215_temporal_chain_f1_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_f2_s42](da/aggregation/20261215_temporal_chain_f2_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_hap_rd_lite_q4_s42](da/aggregation/20261215_temporal_chain_hap_rd_lite_q4_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_gggg_gate_s42](da/aggregation/20261215_temporal_chain_gl_gggg_gate_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_glll_gate_s42](da/aggregation/20261215_temporal_chain_gl_glll_gate_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_glll_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_glll_gelumlp_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_lllg_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_llll_gate_s42](da/aggregation/20261215_temporal_chain_gl_llll_gate_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_chain_gl_llll_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_llll_gelumlp_s42/README.md) | `running` | running | 1 | 0 |
+| [20261215_temporal_chain_pt_rd_s42](da/aggregation/20261215_temporal_chain_pt_rd_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_pt_rd_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_b_ablation_s42](da/aggregation/20261215_temporal_chain_b_ablation_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_b_ablation_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_c_ablation_s42](da/aggregation/20261215_temporal_chain_c_ablation_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_c_ablation_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_d_ablation_s42](da/aggregation/20261215_temporal_chain_d_ablation_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_d_ablation_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_hap_rd_s42](da/aggregation/20261215_temporal_chain_hap_rd_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_hap_rd_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_f1_s42](da/aggregation/20261215_temporal_chain_f1_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_f1_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_f2_s42](da/aggregation/20261215_temporal_chain_f2_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_f2_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_hap_rd_lite_q4_s42](da/aggregation/20261215_temporal_chain_hap_rd_lite_q4_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_hap_rd_lite_q4_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_gggg_gate_s42](da/aggregation/20261215_temporal_chain_gl_gggg_gate_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_gggg_gate_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_glll_gate_s42](da/aggregation/20261215_temporal_chain_gl_glll_gate_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_glll_gate_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_glll_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_glll_gelumlp_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_glll_gelumlp_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_lllg_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_llll_gate_s42](da/aggregation/20261215_temporal_chain_gl_llll_gate_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_llll_gate_s42/results/summary.json) | 1 | 0 |
+| [20261215_temporal_chain_gl_llll_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_llll_gelumlp_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_llll_gelumlp_s42/results/summary.json) | 1 | 0 |
 | [20261215_temporal_joint_single_s42](da/aggregation/20261215_temporal_joint_single_s42/README.md) | `planned` | 待运行 | 1 | 0 |
 | [20261215_temporal_joint_fixed_s42](da/aggregation/20261215_temporal_joint_fixed_s42/README.md) | `planned` | 待运行 | 1 | 0 |
 | [20261215_temporal_joint_shared_s42](da/aggregation/20261215_temporal_joint_shared_s42/README.md) | `planned` | 待运行 | 1 | 0 |

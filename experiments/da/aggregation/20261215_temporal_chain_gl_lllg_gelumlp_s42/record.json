@@ -4,7 +4,7 @@
   "path": "experiments/da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "running",
+  "status": "completed",
   "source_commit": "c0db85692b0403cb0a954292b855bf8d850809bd",
   "scripts": [
     "scripts/run.py"
@@ -13,12 +13,28 @@
     {
       "run_id": "20261214T173323Z_20261215_temporal_chain_gl_lllg_gelumlp_s42",
       "seed": 42,
-      "status": "running",
+      "status": "completed",
       "started_at": "20261214T173323Z",
       "source_commit": "c0db85692b0403cb0a954292b855bf8d850809bd",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
-      "split_fingerprints": {},
-      "checkpoint_sha256": {},
+      "split_fingerprints": {
+        "railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825",
+        "solar": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+        "vehicle": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2",
+        "highway": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+        "bike": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab",
+        "farmland": "b84903fb2911f67563fca2ee20cc023451176a297729b069a5e2e15cd0a71d56",
+        "crossroads": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829"
+      },
+      "checkpoint_sha256": {
+        "railway": "1a87513ddbbd38774e1b6d9c8d8c41ca43472e76b5fc6127b5dc32688e917edc",
+        "solar": "9bad33261a0f0154de5074fcd1ad801ea4011ed43fc32995552533f34bb97653",
+        "vehicle": "38996821256881f330a1fe61b9f651df28d2f31ed1cfbbe85547dc7c514f0f5d",
+        "highway": "f6daca6011353eb2c4f17c85fe79b7579e08c3c63043c4e0e7ee0ee5c9dac691",
+        "bike": "c62a83299beb0cd1d65509b73ca4af0ca8841acb89974ff5a2812e1f54b1c0d9",
+        "farmland": "c348f47f6e77de7d715ac407b65bae4a1f24939533e94e3ea8ca983d2c117d2e",
+        "crossroads": "ae40b08fb2411fa198c87f5d4e77b8663c51243c2585219c299f89a22d3ecfd1"
+      },
       "script": "scripts/run.py",
       "command": [
         "/home/lyx/miniconda3/envs/DMAD/bin/python",
@@ -47,10 +63,29 @@
         "gpu_id": "1"
       },
       "log": "logs/20261214T173323Z_20261215_temporal_chain_gl_lllg_gelumlp_s42.log",
-      "outputs": []
+      "outputs": [
+        "logs/20261214T173323Z_20261215_temporal_chain_gl_lllg_gelumlp_s42.log",
+        "results/bike.json",
+        "results/bike_scores.csv",
+        "results/crossroads.json",
+        "results/crossroads_scores.csv",
+        "results/farmland.json",
+        "results/farmland_scores.csv",
+        "results/highway.json",
+        "results/highway_scores.csv",
+        "results/railway.json",
+        "results/railway_scores.csv",
+        "results/solar.json",
+        "results/solar_scores.csv",
+        "results/summary.json",
+        "results/vehicle.json",
+        "results/vehicle_scores.csv"
+      ],
+      "peak_reserved_mib": 4606,
+      "ended_at": "20261214T175137Z"
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.json",
   "limitations": [
     "DA seed 42 only, offline one-frame lookahead."
   ]
