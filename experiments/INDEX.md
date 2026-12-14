@@ -1,12 +1,12 @@
 # 实验导航
 
-共 205 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 206 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
 | `da` | `aggregation` | 8 | [查看](#da-aggregation) |
 | `da` | `appearance` | 104 | [查看](#da-appearance) |
-| `da` | `audit` | 9 | [查看](#da-audit) |
+| `da` | `audit` | 10 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
 | `da` | `boundary` | 30 | [查看](#da-boundary) |
 | `da` | `fusion` | 2 | [查看](#da-fusion) |
@@ -141,6 +141,7 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
+| [20261215_temporal_recheck_hap_rd_s42](da/audit/20261215_temporal_recheck_hap_rd_s42/README.md) | `planned` | 待核验 | 1 | 0 |
 | [20260619_leakage_audit](da/audit/20260619_leakage_audit/RECORD.md) | `unknown` | 未找到 | 4 | 0 |
 | [20261026_lightweight_profile_fp32_s42](da/audit/20261026_lightweight_profile_fp32_s42/README.md) | `completed` | 未找到 | 2 |  |
 | [20261026_rank2_cacheq_fp32_s42](da/audit/20261026_rank2_cacheq_fp32_s42/README.md) | `completed` | 未找到 | 1 |  |
