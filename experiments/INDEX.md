@@ -17,6 +17,8 @@
 
 ## da / aggregation
 
+[DA 时序聚合 seed 42 消融与训练对照](../docs/DA_TEMPORAL_SEED42.md) · [梯度推导](../docs/DA_TEMPORAL_GRADIENT.md)
+
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
 | [20261215_temporal_chain_pt_rd_s42](da/aggregation/20261215_temporal_chain_pt_rd_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_pt_rd_s42/results/summary.json) | 1 | 0 |
