@@ -4,12 +4,50 @@
   "path": "experiments/da/aggregation/20261215_grouped_chain_c_ablation_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
   "scripts": [
     "scripts/run.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261215T063616Z_20261215_grouped_chain_c_ablation_s42",
+      "seed": 42,
+      "status": "running",
+      "started_at": "20261215T063616Z",
+      "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {
+        "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f"
+      },
+      "checkpoint_sha256": {},
+      "script": "scripts/run.py",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/tmp/uav-grouped-chain-source/experiments/da/aggregation/20261215_grouped_chain_pt_rd_s42/scripts/run.py",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "experiments/da/aggregation/20261215_grouped_chain_pt_rd_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_b_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_c_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_d_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_glll_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_llll_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX A6000",
+        "gpu_id": "0"
+      },
+      "log": "logs/20261215T063616Z_20261215_grouped_chain_c_ablation_s42.log",
+      "outputs": []
+    }
+  ],
   "result_summary": null,
   "limitations": [
     "DA seed 42 only. Offline one-frame lookahead. Historical single-frame schedule differs."
