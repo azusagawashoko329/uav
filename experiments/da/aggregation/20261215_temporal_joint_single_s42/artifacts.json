@@ -1,4 +1,425 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "path": "logs/20261214T175150Z_20261215_temporal_joint_single_s42.log",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 48481,
+      "sha256": "c7c2e3551dc896547c7a47340dba65df7d52a484bdf881c5e2cc895f0148d208",
+      "storage": "git"
+    },
+    {
+      "path": "results/bike.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 441,
+      "sha256": "f3a9fcf71694e2ed0fc972ed5401db246b0a1df0ee69af1e1d19737d59d89707",
+      "storage": "git"
+    },
+    {
+      "path": "results/bike_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 1618174,
+      "sha256": "7ad04c3ee447d85cbdfb420f315c8b0e444aaeed3537a87ec5236a2c5d383893",
+      "storage": "git"
+    },
+    {
+      "path": "results/bike_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6819,
+      "sha256": "bcd3631467b2d311847b81edc2f735e4ea3b455394235f2eddcc12398ed2bbf6",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 436,
+      "sha256": "08ffc98c4eeee96dbaeaed3ab61cc47445fa86354c969357ad9404397d784d2c",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 544800,
+      "sha256": "245c08923ce6e242d515fda716786156ad8e6ed18091d782b12d37ba1ae54c61",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6821,
+      "sha256": "7f3ac7690cee2d13be899b078efcbef7c4455cc9dc49624bd3ab51a72e050d60",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 441,
+      "sha256": "b1224dd054b3bf8ceae5cdd5cb4735be0521ea49998ff3d441db1b9b638191a5",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 209862,
+      "sha256": "c2504a2c257bc2da1b54732f5dda22d12183d5cc76a0bf811e69e6a1f059feb2",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6819,
+      "sha256": "595b8c0303a012337cd41eda1099e9301096108301bba114a4bce03adda92563",
+      "storage": "git"
+    },
+    {
+      "path": "results/highway.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 439,
+      "sha256": "0a81cc96cc0dc5658f3963f6834c90632cb9f1507f7246377180984262beed90",
+      "storage": "git"
+    },
+    {
+      "path": "results/highway_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 246132,
+      "sha256": "389460037ca11d3350b2063aef8a50fe142cae3b46214056a416f054c365241b",
+      "storage": "git"
+    },
+    {
+      "path": "results/highway_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6817,
+      "sha256": "30f029ac38bbf936f3fb911b57d1514d59657e31418bc6d22e10384b0cf41ca1",
+      "storage": "git"
+    },
+    {
+      "path": "results/railway.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 438,
+      "sha256": "63f4e0c0e5d8e77e19d1958c19b85381118714c123bc4df90252ee57371eb34a",
+      "storage": "git"
+    },
+    {
+      "path": "results/railway_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 76716,
+      "sha256": "d37cac89b303488ec08bb933c56600b615bca89649d4569089ae81698759e054",
+      "storage": "git"
+    },
+    {
+      "path": "results/railway_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6790,
+      "sha256": "bcd4e5e83e5648d8999f5b96ce2fba903716907ab49077caa3f0cf3376ca47dc",
+      "storage": "git"
+    },
+    {
+      "path": "results/solar.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 437,
+      "sha256": "16f35018bd7fbb4fd75f6a9ebf356c23331c822daf0ca9ec717870075d49f68c",
+      "storage": "git"
+    },
+    {
+      "path": "results/solar_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 212929,
+      "sha256": "4f95196e052f1541dc1d866a79f5124575cb4b86e8f532245e308f08a8da90eb",
+      "storage": "git"
+    },
+    {
+      "path": "results/solar_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6798,
+      "sha256": "7d780b188c21f25235ac3369668bed3cb4e01432203ee42b070b7f6ebf761ac7",
+      "storage": "git"
+    },
+    {
+      "path": "results/summary.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 4038,
+      "sha256": "0c84c2709a5484fce81bf2335b750cbfae115ff4eadd563a61f525788d13e130",
+      "storage": "git"
+    },
+    {
+      "path": "results/vehicle.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 438,
+      "sha256": "6ee0299fda1ab331e62ae36702232d0771737549dc8b279065926d50b83dacf3",
+      "storage": "git"
+    },
+    {
+      "path": "results/vehicle_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 228823,
+      "sha256": "e724f457b7fa2f54d4aab0999fc6f3e95e9f49c056f9f9735bf3444b0d3913ae",
+      "storage": "git"
+    },
+    {
+      "path": "results/vehicle_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 6818,
+      "sha256": "68b56c61d577f14538e7e65f86cf73af33808cfee28f95ca0b63a47ce0841375",
+      "storage": "git"
+    },
+    {
+      "path": "ckpt/bike_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027148,
+      "sha256": "43da64fd65f921ce1695aac002994a35dfac6dbe297cd2792820e1d4e753665a",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/crossroads_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027784,
+      "sha256": "2e187bc196bccf1c48f9a93564da6a1eab81a06ae4d10c6de0bfaf2c26d9ee86",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/farmland_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027572,
+      "sha256": "f3cb9bc39193cd3f3abb6a33b3e7bbc163c93339ed8925033aacc935f894f75a",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/highway_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027466,
+      "sha256": "ffcece7a80b2fe84ac281a38407f595281206505f70b5a6288c0006116b7d38e",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/railway_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027466,
+      "sha256": "53e46c477c4c3d4c313908e524d068860c3fc15c9fb2a01455d38ea7687676c9",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/solar_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027254,
+      "sha256": "75b95e0cbac4d643a13d06e6e9ea96cfdd68937bdd0645be4e363958c4098e71",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/vehicle_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261214T175150Z_20261215_temporal_joint_single_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 121027466,
+      "sha256": "6ce7a7cdca90790eb9bc16696a38f81055e6c525082a1fb14787c1843c20140e",
+      "storage": "local ignored"
+    }
+  ]
 }

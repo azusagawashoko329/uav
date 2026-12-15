@@ -35,10 +35,10 @@
 | [20261215_temporal_chain_gl_lllg_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_lllg_gelumlp_s42/results/summary.json) | 1 | 0 |
 | [20261215_temporal_chain_gl_llll_gate_s42](da/aggregation/20261215_temporal_chain_gl_llll_gate_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_llll_gate_s42/results/summary.json) | 1 | 0 |
 | [20261215_temporal_chain_gl_llll_gelumlp_s42](da/aggregation/20261215_temporal_chain_gl_llll_gelumlp_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_gl_llll_gelumlp_s42/results/summary.json) | 1 | 0 |
-| [20261215_temporal_joint_single_s42](da/aggregation/20261215_temporal_joint_single_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_joint_fixed_s42](da/aggregation/20261215_temporal_joint_fixed_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_joint_shared_s42](da/aggregation/20261215_temporal_joint_shared_s42/README.md) | `running` | running | 1 | 0 |
-| [20261215_temporal_joint_grouped_s42](da/aggregation/20261215_temporal_joint_grouped_s42/README.md) | `running` | running | 1 | 0 |
+| [20261215_temporal_joint_single_s42](da/aggregation/20261215_temporal_joint_single_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_single_s42/results/summary.json) | 1 | 7 |
+| [20261215_temporal_joint_fixed_s42](da/aggregation/20261215_temporal_joint_fixed_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_fixed_s42/results/summary.json) | 1 | 7 |
+| [20261215_temporal_joint_shared_s42](da/aggregation/20261215_temporal_joint_shared_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_shared_s42/results/summary.json) | 1 | 7 |
+| [20261215_temporal_joint_grouped_s42](da/aggregation/20261215_temporal_joint_grouped_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_grouped_s42/results/summary.json) | 1 | 7 |
 | [20261215_temporal_patch_hap_rd_s42](da/aggregation/20261215_temporal_patch_hap_rd_s42/README.md) | `failed` | failed | 1 | 0 |
 | [20260928_agg_explore](da/aggregation/20260928_agg_explore/RECORD.md) | `unknown` | [loss_compare.csv](da/aggregation/20260928_agg_explore/loss_compare.csv) | 10 | 0 |
 | [20261009_student_adapter_channel_s42](da/aggregation/20261009_student_adapter_channel_s42/README.md) | `completed` | 未找到 | 1 |  |
