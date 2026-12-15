@@ -4,12 +4,50 @@
   "path": "experiments/da/aggregation/20261215_grouped_split_d_ablation_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "1b9e93bc8c14a6b661b9ee5b88ab9e0828ac91f6",
   "scripts": [
     "scripts/run.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261215T134552Z_20261215_grouped_split_d_ablation_s42",
+      "seed": 42,
+      "status": "running",
+      "started_at": "20261215T134552Z",
+      "source_commit": "1b9e93bc8c14a6b661b9ee5b88ab9e0828ac91f6",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {
+        "crossroads": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238"
+      },
+      "checkpoint_sha256": {},
+      "script": "scripts/run.py",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/tmp/uav-grouped-split-source/experiments/da/aggregation/20261215_grouped_split_pt_rd_s42/scripts/run.py",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "experiments/da/aggregation/20261215_grouped_split_pt_rd_s42",
+        "experiments/da/aggregation/20261215_grouped_split_b_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_split_c_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_split_d_ablation_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_gggg_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_glll_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_glll_gelumlp_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_lllg_gelumlp_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_llll_gate_s42",
+        "experiments/da/aggregation/20261215_grouped_split_gl_llll_gelumlp_s42"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "gpu": "NVIDIA RTX 5880 Ada Generation",
+        "gpu_id": "1"
+      },
+      "log": "logs/20261215T134552Z_20261215_grouped_split_d_ablation_s42.log",
+      "outputs": []
+    }
+  ],
   "result_summary": null,
   "limitations": [
     "Two assigned scenes on RTX 5880. Use the seven-scene report for comparisons."
