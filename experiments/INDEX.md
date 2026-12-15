@@ -17,7 +17,7 @@
 
 ## da / aggregation
 
-[DA 时序聚合 seed 42 消融与训练对照](../docs/DA_TEMPORAL_SEED42.md) · [梯度推导](../docs/DA_TEMPORAL_GRADIENT.md)
+[DA seed 42 免训练时序消融](../docs/DA_TEMPORAL_SEED42.md) · [HAP-RD 四组联合训练复盘](../docs/DA_TEMPORAL_JOINT_SEED42.md) · [梯度推导](../docs/DA_TEMPORAL_GRADIENT.md)
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|

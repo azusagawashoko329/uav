@@ -31,3 +31,5 @@
 - 此前 [HAP-RD 的固定位置与标量对照](../experiments/da/audit/20261215_temporal_recheck_hap_rd_s42/README.md) 中，视觉匹配相对固定位置的 AUC 增益只有 0.0132。当前结论限于整个跨帧聚合步骤。训练阶段的梯度与对照见[实验设计](DA_TEMPORAL_GRADIENT.md)。
 
 独立复核逐帧 CSV 的帧标识、标签、AUC/EER、宏平均和产物 SHA-256。推理使用 RTX 5880，峰值预留显存 4,606 MiB，未使用 A6000。
+
+[第二阶段 HAP-RD 联合训练对照与系数分析](DA_TEMPORAL_JOINT_SEED42.md)
