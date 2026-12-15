@@ -4,7 +4,7 @@
   "path": "experiments/da/aggregation/20261215_grouped_chain_hap_rd_lite_q4_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "running",
+  "status": "completed",
   "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
   "scripts": [
     "scripts/run.py"
@@ -13,14 +13,28 @@
     {
       "run_id": "20261215T063614Z_20261215_grouped_chain_hap_rd_lite_q4_s42",
       "seed": 42,
-      "status": "running",
+      "status": "completed",
       "started_at": "20261215T063614Z",
       "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
       "split_fingerprints": {
-        "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f"
+        "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+        "solar": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+        "vehicle": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+        "highway": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+        "bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347",
+        "farmland": "a16bfb9b0ea4bdcbff2bfa775ad12c2bbc5647ca04a2a009b5e7bf6c599ba2c3",
+        "crossroads": "22f9aa85b10520057bb56204a6335885ae57cd45697ca395230ced4eceb79238"
       },
-      "checkpoint_sha256": {},
+      "checkpoint_sha256": {
+        "railway": "2aa12007c1d1161121c77852ce362e2ddc199fab9d4e3e9b3efa163b227cb2ef",
+        "solar": "807e22ea488fb13beaab1850c59bd8d518353b008d8cf5ed28a7969e6499f876",
+        "vehicle": "83e091be8755ccc3308049dbd3f2c8b749b71aab1704736f5ebfd7fc6614cfc5",
+        "highway": "54aae22eac4dd3001d428d71ec036cb7cec33853f6844f22780bb8eacd6a6f5c",
+        "bike": "c5769e32077dc8302dbce46bd2359d613f50664e6293ab446919fd78cb9ffdea",
+        "farmland": "b4fb71fe622838c08ff2a7c2aafb99c75cd8653587eb703d186a3cdff1bc3627",
+        "crossroads": "69bd82987e20fab23180162a70eeda00f86d4dd73905bc26eea4233416dde842"
+      },
       "script": "scripts/run.py",
       "command": [
         "/home/lyx/miniconda3/envs/DMAD/bin/python",
@@ -38,10 +52,43 @@
         "gpu_id": "1"
       },
       "log": "logs/20261215T063614Z_20261215_grouped_chain_hap_rd_lite_q4_s42.log",
-      "outputs": []
+      "outputs": [
+        "logs/20261215T063614Z_20261215_grouped_chain_hap_rd_lite_q4_s42.log",
+        "results/bike.json",
+        "results/bike_scores.csv",
+        "results/bike_trajectory.json",
+        "results/crossroads.json",
+        "results/crossroads_scores.csv",
+        "results/crossroads_trajectory.json",
+        "results/farmland.json",
+        "results/farmland_scores.csv",
+        "results/farmland_trajectory.json",
+        "results/highway.json",
+        "results/highway_scores.csv",
+        "results/highway_trajectory.json",
+        "results/railway.json",
+        "results/railway_scores.csv",
+        "results/railway_trajectory.json",
+        "results/solar.json",
+        "results/solar_scores.csv",
+        "results/solar_trajectory.json",
+        "results/summary.json",
+        "results/vehicle.json",
+        "results/vehicle_scores.csv",
+        "results/vehicle_trajectory.json",
+        "ckpt/bike_final.pth",
+        "ckpt/crossroads_final.pth",
+        "ckpt/farmland_final.pth",
+        "ckpt/highway_final.pth",
+        "ckpt/railway_final.pth",
+        "ckpt/solar_final.pth",
+        "ckpt/vehicle_final.pth"
+      ],
+      "peak_reserved_mib": 4008,
+      "ended_at": "20261215T132410Z"
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.json",
   "limitations": [
     "DA seed 42 only. Offline one-frame lookahead. Historical single-frame schedule differs."
   ]
