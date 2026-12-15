@@ -2,6 +2,7 @@
 from itertools import combinations
 import json
 from pathlib import Path
+from statistics import mean
 
 ROOT = Path(__file__).resolve().parents[1] / 'experiments/da/aggregation'
 MAIN = ['pt_rd', 'b_ablation', 'c_ablation', 'd_ablation', 'hap_rd', 'f1', 'f2', 'hap_rd_lite_q4']
@@ -30,23 +31,50 @@ def compare(rows, pairs):
         print(f'{a} → {b}', *report, sep='  ')
 
 
+def progress(k):
+    p = experiment(k)
+    q = ROOT / f'20261215_grouped_split_{k}_s42'
+    parent = read(p/'record.json')
+    scenes = read(p/'config.json')['scenes']
+    owners = dict.fromkeys(scenes, p)
+    status = parent['status']
+    if q.is_dir() and status != 'completed':
+        child = read(q/'record.json')
+        assigned = read(q/'config.json')['scenes']
+        assert len(set(assigned)) == 2 and set(assigned) <= set(scenes)
+        owners.update(dict.fromkeys(assigned, q))
+        if status == 'cancelled' and parent.get('continuation') == str(q.relative_to(ROOT.parents[2])):
+            status = child['status']
+        elif child['status'] == 'failed':
+            status = 'failed'
+    done = epochs = 0
+    for s, folder in owners.items():
+        t = folder/'results'/f'{s}_trajectory.json'
+        epochs += len(read(t)) if t.exists() else 0
+        done += int((folder/'results'/f'{s}.json').exists())
+    if status != 'completed':
+        return status, done, epochs, None
+    assert done == 7 and epochs == 210
+    values = []
+    for s, folder in owners.items():
+        result = read(folder/'results'/f'{s}.json')
+        ref = read(experiment('hap_rd')/'results'/f'{s}.json')
+        assert result['test_fingerprint'] == ref['test_fingerprint']
+        values.append(result['native'])
+    return status, done, epochs, {m: mean(v[m] for v in values) for m in ('auc_percent','eer')}
+
+
 def main():
     rows = {}
     print('各结构已评场景及已训练轮数，完成后显示单帧 → Grouped 的宏 AUC、EER（%）')
     for k in dict.fromkeys(MAIN + GL):
-        p = experiment(k)
-        status = read(p/'record.json')['status']
-        scenes = read(p/'config.json')['scenes']
-        done = sum((p/'results'/f'{s}.json').exists() for s in scenes)
-        epochs = sum(len(read(t)) for t in (p/'results').glob('*_trajectory.json'))
+        status, done, epochs, native = progress(k)
         print(f'{k:23} {status:10} {done}/7  {epochs:3}/210', end='  ')
         if status != 'completed':
             print()
             continue
-        assert done == 7 and epochs == 210
         prior = ROOT / f'20261215_temporal_chain_{k}_s42'
         base = read(prior/'results/summary.json')['macro']['base']
-        native = read(p/'results/summary.json')['macro']['native']
         rows[k] = (base, native)
         print(f"{base['auc_percent']:.4f} → {native['auc_percent']:.4f}    "
               f"{100*base['eer']:.4f} → {100*native['eer']:.4f}")

@@ -1,10 +1,10 @@
 # 实验导航
 
-共 237 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 247 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
-| `da` | `aggregation` | 39 | [查看](#da-aggregation) |
+| `da` | `aggregation` | 49 | [查看](#da-aggregation) |
 | `da` | `appearance` | 104 | [查看](#da-appearance) |
 | `da` | `audit` | 10 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
@@ -43,14 +43,24 @@
 | [20261215_grouped_chain_d_ablation_s42](da/aggregation/20261215_grouped_chain_d_ablation_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_d_ablation_s42/record.json) | 1 | 0 |
 | [20261215_grouped_chain_f1_s42](da/aggregation/20261215_grouped_chain_f1_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_grouped_chain_f1_s42/results/summary.json) | 1 | 7 |
 | [20261215_grouped_chain_f2_s42](da/aggregation/20261215_grouped_chain_f2_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_grouped_chain_f2_s42/results/summary.json) | 1 | 7 |
-| [20261215_grouped_chain_gl_gggg_gate_s42](da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42/record.json) | 1 | 0 |
-| [20261215_grouped_chain_gl_glll_gate_s42](da/aggregation/20261215_grouped_chain_gl_glll_gate_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_glll_gate_s42/record.json) | 1 | 0 |
-| [20261215_grouped_chain_gl_glll_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42/record.json) | 1 | 0 |
-| [20261215_grouped_chain_gl_lllg_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42/record.json) | 1 | 0 |
-| [20261215_grouped_chain_gl_llll_gate_s42](da/aggregation/20261215_grouped_chain_gl_llll_gate_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_llll_gate_s42/record.json) | 1 | 0 |
-| [20261215_grouped_chain_gl_llll_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42/README.md) | `running` | [组内排队](da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_gggg_gate_s42](da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_glll_gate_s42](da/aggregation/20261215_grouped_chain_gl_glll_gate_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_glll_gate_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_glll_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_lllg_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_llll_gate_s42](da/aggregation/20261215_grouped_chain_gl_llll_gate_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_llll_gate_s42/record.json) | 1 | 0 |
+| [20261215_grouped_chain_gl_llll_gelumlp_s42](da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42/record.json) | 1 | 0 |
 | [20261215_grouped_chain_hap_rd_lite_q4_s42](da/aggregation/20261215_grouped_chain_hap_rd_lite_q4_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_grouped_chain_hap_rd_lite_q4_s42/results/summary.json) | 1 | 7 |
 | [20261215_grouped_chain_pt_rd_s42](da/aggregation/20261215_grouped_chain_pt_rd_s42/README.md) | `running` | [训练中](da/aggregation/20261215_grouped_chain_pt_rd_s42/record.json) | 1 | 0 |
+| [20261215_grouped_split_pt_rd_s42](da/aggregation/20261215_grouped_split_pt_rd_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_b_ablation_s42](da/aggregation/20261215_grouped_split_b_ablation_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_c_ablation_s42](da/aggregation/20261215_grouped_split_c_ablation_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_d_ablation_s42](da/aggregation/20261215_grouped_split_d_ablation_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_gggg_gate_s42](da/aggregation/20261215_grouped_split_gl_gggg_gate_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_glll_gelumlp_s42](da/aggregation/20261215_grouped_split_gl_glll_gelumlp_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_glll_gate_s42](da/aggregation/20261215_grouped_split_gl_glll_gate_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_lllg_gelumlp_s42](da/aggregation/20261215_grouped_split_gl_lllg_gelumlp_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_llll_gelumlp_s42](da/aggregation/20261215_grouped_split_gl_llll_gelumlp_s42/README.md) | `planned` | — | 1 | 0 |
+| [20261215_grouped_split_gl_llll_gate_s42](da/aggregation/20261215_grouped_split_gl_llll_gate_s42/README.md) | `planned` | — | 1 | 0 |
 | [20261215_temporal_joint_grouped_s42](da/aggregation/20261215_temporal_joint_grouped_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_grouped_s42/results/summary.json) | 1 | 7 |
 | [20261215_temporal_patch_hap_rd_s42](da/aggregation/20261215_temporal_patch_hap_rd_s42/README.md) | `failed` | failed | 1 | 0 |
 | [20260928_agg_explore](da/aggregation/20260928_agg_explore/RECORD.md) | `unknown` | [loss_compare.csv](da/aggregation/20260928_agg_explore/loss_compare.csv) | 10 | 0 |
