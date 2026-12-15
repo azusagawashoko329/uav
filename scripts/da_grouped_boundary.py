@@ -51,8 +51,11 @@ def archive(p, new):
     artifacts = []
     for folder in ['logs','results','ckpt']:
         for file in sorted((p/folder).iterdir()):
+            hasher = hashlib.sha256()
             with file.open('rb') as f:
-                digest = hashlib.file_digest(f, 'sha256').hexdigest()
+                for chunk in iter(lambda: f.read(1024 * 1024), b''):
+                    hasher.update(chunk)
+            digest = hasher.hexdigest()
             rel = str(file.relative_to(p))
             if folder == 'ckpt':
                 assert digest == run['checkpoint_sha256'][file.stem.removesuffix('_final')]
