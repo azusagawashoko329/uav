@@ -16,16 +16,16 @@ class TemporalTest(unittest.TestCase):
         torch.manual_seed(42)
 
     def test_derivative(self):
-        for n in (1, 4):
+        for n, taps, alpha in [(1,12,.5), (4,12,.5), (4,12,0.), (4,4,0.)]:
             theta = torch.full((n,), -0.4054651081, dtype=torch.double, requires_grad=True)
-            d = torch.rand(5, 12, 256, dtype=torch.double, requires_grad=True)
+            d = torch.rand(5, taps, 256, dtype=torch.double, requires_grad=True)
             fwd = torch.randint(0, 256, (4, 256))
             bwd = torch.randint(0, 256, (4, 256))
             diff = offset(d, fwd, bwd)
             def objective(t):
-                return aggregate(d + expand_weights(logits_to_weights(t)) * diff).mean()
-            fused = d + expand_weights(logits_to_weights(theta)) * diff
-            by_hand = analytic(theta, fused, diff)
+                return aggregate(d + expand_weights(logits_to_weights(t), taps) * diff, alpha).mean()
+            fused = d + expand_weights(logits_to_weights(theta), taps) * diff
+            by_hand = analytic(theta, fused, diff, alpha)
             auto, grad = torch.autograd.grad(objective(theta), (theta, d))
             torch.testing.assert_close(auto, by_hand)
             self.assertTrue((grad.sum((1,2)) > 0).all())
@@ -33,6 +33,18 @@ class TemporalTest(unittest.TestCase):
             for i, eps in enumerate(torch.eye(n, dtype=torch.double)*1e-6):
                 fd = (objective(theta+eps) - objective(theta-eps)) / 2e-6
                 torch.testing.assert_close(auto[i], fd, atol=1e-8, rtol=1e-5)
+
+    def test_one_center(self):
+        for taps, alpha in [(4, 0.), (12, 0.), (12, .5)]:
+            d = torch.rand(3, taps, 256, requires_grad=True)
+            c = torch.tensor([1])
+            links = [(torch.tensor([i]), torch.randint(256, (1,256))) for i in (0,2)]
+            base, delta = responses(d, c, links)
+            w = expand_weights(torch.tensor([.1,.2,.3,.4]), taps)
+            grad, = torch.autograd.grad(aggregate(base + w*delta, alpha).sum(), d)
+            mass = grad.reshape(3,4,-1).sum(2) * 4
+            lam = torch.tensor([.1,.2,.3,.4])
+            torch.testing.assert_close(mass, torch.stack([lam/2, 1-lam, lam/2]))
 
     def test_training_vs_evaluation(self):
         z = F.normalize(torch.rand(8,256,16), dim=-1)

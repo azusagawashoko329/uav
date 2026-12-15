@@ -101,8 +101,10 @@ def runs():
     dst = Path(sys.argv[1]).resolve()
     src = subprocess.check_output(['git','rev-parse','HEAD'], cwd=ROOT, text=True).strip()
     assert not subprocess.check_output(['git','status','--porcelain'], cwd=ROOT)
-    assert torch.cuda.mem_get_info()[0] > 18*2**30
-    torch.cuda.set_per_process_memory_fraction(.34)
+    budgets = [read(ROOT / p / 'config.json').get('gpu_budget', {}) for p in sys.argv[2:]]
+    assert budgets and all(b == budgets[0] for b in budgets)
+    assert torch.cuda.mem_get_info()[0] > budgets[0].get('min_free_mib', 18432)*2**20
+    torch.cuda.set_per_process_memory_fraction(budgets[0].get('fraction', .34))
     torch.manual_seed(42)
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True

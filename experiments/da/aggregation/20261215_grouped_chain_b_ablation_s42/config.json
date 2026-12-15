@@ -1,0 +1,67 @@
+{
+  "key": "b_ablation",
+  "seed": 42,
+  "dataset": "da",
+  "source": "ablation/da/publication/20261117_hap_rd_s42",
+  "source_commit": "d22e1d2b7bba526fe5ad17cd9910416f3d241a07",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scenes": [
+    "railway",
+    "solar",
+    "vehicle",
+    "highway",
+    "bike",
+    "farmland",
+    "crossroads"
+  ],
+  "teacher": "vit_base_patch16_dinov3",
+  "match_tap": 11,
+  "radius": 1,
+  "topk": 5,
+  "size": 256,
+  "environment": "DMAD torch 2.1 CUDA 12.1, RTX A6000",
+  "epochs": 30,
+  "centers": 64,
+  "micro": 32,
+  "block_size": 16,
+  "optimizer": "AdamW",
+  "schedule": "OneCycleLR",
+  "max_lr": 0.0005,
+  "weight_decay": 0.05,
+  "temporal_decay": 0.0,
+  "precision": "FP32",
+  "variant": "b_ablation",
+  "coefficients": 4,
+  "constant": null,
+  "parameterization": "0.5 sigmoid(theta), theta initialized log(2/3)",
+  "metrics": [
+    "single",
+    "fixed",
+    "native"
+  ],
+  "model": {
+    "label": "B-ablation",
+    "depth": 4,
+    "taps": [
+      5,
+      7,
+      9,
+      11
+    ],
+    "width": 768,
+    "hidden": 512,
+    "order": "GGGG",
+    "ffn": "gelumlp",
+    "rank2": false,
+    "alpha": 0.0,
+    "params": 32376128
+  },
+  "matched_grouped": "experiments/da/aggregation/20261215_temporal_joint_grouped_s42",
+  "reference_single": "experiments/da/aggregation/20261215_temporal_chain_b_ablation_s42",
+  "gpu_budget": {
+    "min_free_mib": 17000,
+    "fraction": 0.28
+  },
+  "pack": "main",
+  "source_role": "HAP-RD frame manifest and label verification only"
+}

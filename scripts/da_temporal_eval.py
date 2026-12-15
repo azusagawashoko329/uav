@@ -16,6 +16,20 @@ from scripts.da_temporal_runs import Path, ROOT, runs, read, sha, scores, metric
 from scripts.render_da_heatmaps import read_test_frames
 
 
+def architecture(key):
+    if key.startswith('gl_'):
+        _, order, ffn = key.split('_')
+        bn = OCBE(n_taps=12)
+        dec = FourBlockGlobalLocalDecoder(block_order=order.upper(), ffn_type=ffn)
+        spec = model_spec('hap_rd')
+        spec.update(order=order.upper(), ffn=ffn, label=key,
+                    params=sum(p.numel() for m in (bn, dec) for p in m.parameters()))
+    else:
+        bn, dec = build_publication_model(key, 42)
+        spec = model_spec(key)
+    return bn, dec, spec
+
+
 def student(job, scene):
     path = job.dst / job.cfg['source'] / 'ckpt' / f'{scene}_final.pth'
     ref = read(ROOT / job.cfg['source'] / 'results' / f'{scene}.json')
@@ -23,14 +37,7 @@ def student(job, scene):
     assert digest == ref['checkpoint_sha256'] and ref['seed'] == 42
     job.run['checkpoint_sha256'][scene] = digest
     state = torch.load(path, map_location='cpu')
-    if job.key.startswith('gl_'):
-        _, order, ffn = job.key.split('_')
-        bn = OCBE(n_taps=12)
-        dec = FourBlockGlobalLocalDecoder(block_order=order.upper(), ffn_type=ffn)
-        spec = model_spec('hap_rd')
-    else:
-        bn, dec = build_publication_model(job.key, 42)
-        spec = model_spec(job.key)
+    bn, dec, spec = architecture(job.key)
     bn.load_state_dict(state['ocbe_state_dict'], strict=True)
     dec.load_state_dict(state['student_state_dict'], strict=True)
     return bn.cuda().eval(), dec.cuda().eval(), spec

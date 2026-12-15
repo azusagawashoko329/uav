@@ -1,5 +1,4 @@
-"""Matched HAP-RD training controls, only the fixed teacher computation is shared."""
-import copy
+"""Matched DA training controls, only the fixed teacher computation is shared."""
 import gc
 import hashlib
 import math
@@ -14,11 +13,10 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader
 from torchvision import transforms as T
 
-from model.publication_rd import build_publication_model
 from model.teacher import build_appearance_teacher
 from model.temporal_patch import aggregate, local_mask, offset, patch_errors
 from scripts.da_publication_scene import Frames, SCENES, data_manifest, frame_key, save_torch
-from scripts.da_temporal_eval import video
+from scripts.da_temporal_eval import architecture, video
 from scripts.da_temporal_runs import ROOT, read, runs, save_json, sha, scores, metrics
 from scripts.render_da_heatmaps import read_test_frames
 
@@ -27,8 +25,9 @@ def logits_to_weights(theta):
     return .5 * theta.sigmoid()
 
 
-def expand_weights(w):
-    return w.expand(4).repeat_interleave(3).view(1, 12, 1)
+def expand_weights(w, taps=12):
+    assert taps in (4, 12)
+    return w.expand(4).repeat_interleave(taps // 4).view(1, taps, 1)
 
 
 def train_layout(paths):
@@ -93,22 +92,26 @@ def responses(d, center, links):
 
 
 @torch.no_grad()
-def analytic(theta, fused, change):
+def analytic(theta, fused, change, alpha=.5):
     """Exact subgradient for selected Top-5 indices and PyTorch max tie breaking."""
     top, pos = fused.topk(5, -1)
-    group = top.mean(-1).reshape(-1, 4, 3)
+    group = top.mean(-1).reshape(-1, 4, fused.size(1)//4)
     slope = change.gather(2, pos).mean(-1).reshape_as(group)
     peak = slope.gather(2, group.argmax(2, keepdim=True)).squeeze(2)
-    by_group = (.5*slope.mean(2) + .5*peak).mean(0)/4
+    by_group = ((1-alpha)*slope.mean(2) + alpha*peak).mean(0)/4
     sig = theta.sigmoid()
     return (.5*sig*(1-sig)) * (by_group if theta.numel() == 4 else by_group.sum())
 
 
 class Arm:
-    def __init__(self, job, init, steps):
+    def __init__(self, job, steps):
         self.job = job
         self.cfg = job.cfg
-        self.bn, self.dec = [copy.deepcopy(mod).cuda().train() for mod in init]
+        self.bn, self.dec, self.spec = architecture(self.cfg['variant'])
+        if 'model' in self.cfg:
+            assert self.spec == self.cfg['model']
+        self.bn.cuda().train()
+        self.dec.cuda().train()
         self.params = list(self.bn.parameters()) + list(self.dec.parameters())
         self.theta = None
         groups = [dict(params=self.params)]
@@ -127,15 +130,25 @@ class Arm:
         return logits_to_weights(self.theta)
 
     def micro(self, taps, centers, links, check):
+        taps = [taps[i] for i in self.spec['taps']]
+        alpha = self.spec['alpha']
         d = patch_errors(taps, self.dec(self.bn(taps)))
         base, delta = responses(d, centers, links)
-        fused = base + expand_weights(self.weights()) * delta
-        loss = aggregate(fused).mean()
+        fused = base + expand_weights(self.weights(), len(taps)) * delta
+        scores = aggregate(fused, alpha)
+        loss = scores.mean()
         if check and self.theta is not None:
-            hand = analytic(self.theta, fused, delta)
+            hand = analytic(self.theta, fused, delta, alpha)
             auto = torch.autograd.grad(loss, self.theta, retain_graph=True)[0]
             torch.testing.assert_close(auto, hand, atol=1e-8, rtol=1e-4)
-            self.job.log('gradient check', dict(analytic=hand.tolist(), autograd=auto.tolist()))
+            # Isolate one center's loss so neighboring frames cannot contribute as centers.
+            i = next(i for i, c in enumerate(centers) if all(idx[i] != c for idx, _ in links))
+            grad = torch.autograd.grad(scores[i], d, retain_graph=True)[0]
+            ids = torch.stack([links[0][0][i], centers[i], links[1][0][i]])
+            mass = grad.index_select(0, ids).sum((1, 2))
+            torch.testing.assert_close(mass, mass.new_tensor([.1, .8, .1]))
+            self.job.log('gradient check', dict(analytic=hand.tolist(), autograd=auto.tolist(),
+                                               left_center_right=mass.tolist()))
         (loss * .5).backward()
         return loss.detach() * .5
 
@@ -166,8 +179,15 @@ def fit(arms, teacher, mask, scene, paths):
     norm = T.Normalize(teacher.img_mean, teacher.img_std)
     gen = torch.Generator().manual_seed(42)
     start = time.monotonic()
+    reference = arms[0].cfg.get('matched_grouped')
+    if reference:
+        schedule = read(ROOT / reference / 'results' / f'{scene}_trajectory.json')
+        assert len(schedule) == arms[0].cfg['epochs']
     for ep in range(arms[0].cfg['epochs']):
         batches = center_batches(len(paths), gen)
+        digest = hashlib.sha256(batches.tobytes()).hexdigest()
+        if reference:
+            assert digest == schedule[ep]['order_sha256']
         losses = torch.zeros(len(arms), device='cuda')
         sums = [torch.zeros_like(a.theta) if a.theta is not None else None for a in arms]
         for step, batch in enumerate(batches):
@@ -186,7 +206,7 @@ def fit(arms, teacher, mask, scene, paths):
         for arm, loss, total in zip(arms, losses, sums, strict=True):
             row = dict(epoch=ep+1, loss=loss.item()/len(batches), weights=arm.weights().tolist(),
                        gradient=None if total is None else (total/len(batches)).tolist(),
-                       order_sha256=hashlib.sha256(batches.tobytes()).hexdigest(),
+                       order_sha256=digest,
                        elapsed_s=round(time.monotonic()-start, 2))
             arm.history.append(row)
             arm.job.log(scene, row)
@@ -201,15 +221,19 @@ def evaluate(arms, scene, root, teacher, mask):
     ref = read(source / f'{scene}.json')
     paths, y, _, test_hash = read_test_frames(root, source / f'{scene}_scores.csv', ref['frames'])
     tf = T.Compose([T.Resize((256, 256)), T.ToTensor(), T.Normalize(teacher.img_mean, teacher.img_std)])
-    models = [(a.bn, a.dec, dict(taps=list(range(12)))) for a in arms]
+    models = [(a.bn, a.dec, a.spec) for a in arms]
     columns = [[] for _ in arms]
     for _, group in groupby(paths, key=lambda p: p.parent):
         outputs = video(list(group), teacher, models, tf, mask, 32)
         for arm, pieces, (d, f, b) in zip(arms, columns, outputs, strict=True):
             diff = offset(d, f, b)
-            native = aggregate(d + expand_weights(arm.weights()) * diff)
-            pieces.append(torch.stack([aggregate(d), aggregate(d + .2 * diff), native]).cpu().numpy())
+            alpha = arm.spec['alpha']
+            native = aggregate(d + expand_weights(arm.weights(), d.size(1)) * diff, alpha)
+            pieces.append(torch.stack([aggregate(d, alpha), aggregate(d + .2 * diff, alpha), native]).cpu().numpy())
     for arm, col in zip(arms, columns, strict=True):
+        if 'matched_grouped' in arm.cfg:
+            ref = read(ROOT / arm.cfg['matched_grouped'] / 'results' / f'{scene}.json')
+            assert test_hash == ref['test_fingerprint']
         values = dict(zip(arm.cfg['metrics'], np.concatenate(col, axis=1), strict=True))
         scores(arm.job.results / f'{scene}_scores.csv', paths, root, y, values)
         stats = {key: metrics(y, value) for key, value in values.items()}
@@ -226,12 +250,18 @@ def train_scene(jobs, scene, mask):
     ref = read(ROOT / jobs[0].cfg['source'] / 'results' / f'{scene}.json')
     assert len(paths) == ref['train_frames']
     for job in jobs:
+        if 'matched_grouped' in job.cfg:
+            old = read(ROOT / job.cfg['matched_grouped'] / 'record.json')
+            assert fingerprint == old['runs'][0]['split_fingerprints'][scene]
         job.run['split_fingerprints'][scene] = fingerprint
         job.log(scene, len(paths), 'train frames, steps per epoch', len(paths)//64)
         job.save()
     teacher = build_appearance_teacher(layers=list(range(12))).cuda().eval()
-    init = build_publication_model('hap_rd', 42)
-    arms = [Arm(job, init, len(paths)//64) for job in jobs]
+    rng = torch.get_rng_state()
+    arms = []
+    for job in jobs:
+        torch.set_rng_state(rng)
+        arms.append(Arm(job, len(paths)//64))
     fit(arms, teacher, mask, scene, paths)
     evaluate(arms, scene, root, teacher, mask)
 
@@ -239,7 +269,11 @@ def train_scene(jobs, scene, mask):
 def main():
     with runs() as jobs:
         mask = local_mask('cuda')
+        batches = {}
+        for job in jobs:
+            batches.setdefault(job.cfg.get('pack', 'default'), []).append(job)
         for scene in jobs[0].cfg['scenes']:
-            train_scene(jobs, scene, mask)
-            gc.collect()
-            torch.cuda.empty_cache()
+            for batch in batches.values():
+                train_scene(batch, scene, mask)
+                gc.collect()
+                torch.cuda.empty_cache()
