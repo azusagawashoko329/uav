@@ -1,5 +1,97 @@
 # DA 分组时序训练与消融方向核对 · seed 42
 
+## 七场景结果
+
+**HAP-RD 相对 PT-RD 的优势保留，但分组联合训练改变了消融结论。** HAP-RD 的宏 AUC 为 85.5164%，EER 为 19.2816%。逐一去掉任一场景做敏感性分析，六场景 AUC 仍领先 PT-RD 0.2775 至 1.0811 个百分点。正式统计包含全部七场景。
+
+2026 年 12 月 16 日 11:42（上海时间）最后一批完成。14 种结构、每种 7 个独立场景，每个场景 30 轮。每种结构共评测 22 段视频、35,843 帧。逐帧核对视频、帧号和标签，从 CSV 重算五种评分的 AUC 和 EER，核对 98 个场景模型的训练顺序、训练划分、测试指纹和权重 SHA-256。分卡运行的十个结构在 A6000 完成前五场后按计划停止，原进程记录为 cancelled。5880 完成其余两场。以下每个场景仅计一次。链接分别指向各部分的逐场景数据，任一两场景 summary 均不能代表全量结果。
+
+### 原单帧与 Grouped 联合训练对比
+
+单位为 %，变化为百分点。AUC 越高越好，EER 越低越好。原单帧采用[第一阶段重算的 base](DA_TEMPORAL_SEED42.md)，Grouped 为第 30 轮使用训练所得四个系数的 native。差值使用未舍入值。
+
+| 结构 | 原 AUC | Grouped AUC | 变化 | 原 EER | Grouped EER | 变化 | 场景结果 |
+|---|---:|---:|---:|---:|---:|---:|---|
+| PT-RD | 84.7916 | 84.9050 | +0.1134 | 20.2815 | 20.2477 | -0.0338 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_pt_rd_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_pt_rd_s42/results/) |
+| B | 84.4289 | 85.1382 | +0.7093 | 20.0417 | 19.7126 | -0.3291 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_b_ablation_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_b_ablation_s42/results/) |
+| C | 84.4148 | 84.7077 | +0.2929 | 19.9524 | 19.4856 | -0.4668 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_c_ablation_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_c_ablation_s42/results/) |
+| D / GGGG+GELU | 85.1314 | 84.4386 | -0.6928 | 20.3087 | 20.0003 | -0.3084 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_d_ablation_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_d_ablation_s42/results/) |
+| HAP-RD / LLLG+Gate | 85.3461 | 85.5164 | +0.1703 | 19.4522 | 19.2816 | -0.1706 | [7 场](../experiments/da/aggregation/20261215_temporal_joint_grouped_s42/results/) |
+| F1 | 84.7227 | 84.8824 | +0.1598 | 19.4227 | 19.2925 | -0.1301 | [7 场](../experiments/da/aggregation/20261215_grouped_chain_f1_s42/results/) |
+| F2 | 83.6433 | 83.5751 | -0.0682 | 20.0830 | 20.4257 | +0.3427 | [7 场](../experiments/da/aggregation/20261215_grouped_chain_f2_s42/results/) |
+| Lite Q4 | 83.6892 | 83.0932 | -0.5959 | 20.3351 | 20.9572 | +0.6221 | [7 场](../experiments/da/aggregation/20261215_grouped_chain_hap_rd_lite_q4_s42/results/) |
+| GGGG+Gate | 85.3199 | 85.3207 | +0.0008 | 19.5287 | 18.7990 | -0.7296 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_gggg_gate_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_gggg_gate_s42/results/) |
+| GLLL+GELU | 85.5066 | 84.4915 | -1.0151 | 19.7108 | 20.0730 | +0.3622 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_glll_gelumlp_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_glll_gelumlp_s42/results/) |
+| GLLL+Gate | 85.2147 | 85.2345 | +0.0198 | 19.6389 | 19.3429 | -0.2960 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_glll_gate_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_glll_gate_s42/results/) |
+| LLLG+GELU | 85.5263 | 85.8495 | +0.3232 | 19.2180 | 19.1088 | -0.1092 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_lllg_gelumlp_s42/results/) |
+| LLLL+GELU | 84.7780 | 84.8187 | +0.0407 | 20.4075 | 19.9476 | -0.4598 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_llll_gelumlp_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_llll_gelumlp_s42/results/) |
+| LLLL+Gate | 85.5609 | 85.2355 | -0.3254 | 20.0559 | 19.8033 | -0.2526 | [5 场](../experiments/da/aggregation/20261215_grouped_chain_gl_llll_gate_s42/results/) + [2 场](../experiments/da/aggregation/20261215_grouped_split_gl_llll_gate_s42/results/) |
+
+### 消融方向
+
+AUC 和 EER 差值均为后者减前者。主链七步有三步 AUC 反转，其中 PT-RD → B 转为提升，C → D 和 F2 → Lite 转为下降。EER 只有 HAP-RD → F1 发生方向变化。
+
+| 对照 | 原 ΔAUC | Grouped ΔAUC | 原 ΔEER | Grouped ΔEER |
+|---|---:|---:|---:|---:|
+| PT-RD → B | -0.3627 | +0.2332 | -0.2398 | -0.5351 |
+| B → C | -0.0141 | -0.4304 | -0.0893 | -0.2270 |
+| C → D | +0.7165 | -0.2691 | +0.3563 | +0.5147 |
+| D → HAP-RD | +0.2147 | +1.0778 | -0.8565 | -0.7187 |
+| HAP-RD → F1 | -0.6234 | -0.6340 | -0.0295 | +0.0110 |
+| F1 → F2 | -1.0793 | -1.3073 | +0.6603 | +1.1332 |
+| F2 → Lite Q4 | +0.0458 | -0.4818 | +0.2521 | +0.5314 |
+| PT-RD → HAP-RD | +0.5545 | +0.6114 | -0.8293 | -0.9661 |
+
+**原层聚合与时序分组要分别解读。** C、D 均训练四个时序系数。C → D 检验的是层聚合从均值改为均值和最大值等权。D 相对 C 的差值在 Vehicle 从 +4.2929 变为 −1.5442，在 Crossroads 从 +0.5343 变为 −1.9283。固定本轮训练权重，关闭时序读出时 D 已落后 0.3391，加入时序后差距收窄至 0.2691。D → HAP-RD 的增益扩大也与 D 的下降有关。
+
+**Lite 的压缩代价。** Lite 比 F2 少约 9.5% 的学生与瓶颈参数。Lite 在四个场景的 AUC 高于 F2，但 Vehicle 落后 4.3975。仅用于敏感性分析时，去掉 Vehicle 后其余六场平均领先 0.1708。固定本轮权重仅用单帧读出，Lite 已落后 F2 0.4761。当前证据不支持将下降归因于测试时的时序融合。
+
+**LGGD。** 八种组合的 28 对比较中，AUC 有 8 对改变排序，EER 有 6 对改变排序。固定 Gate 后 LLLG 的 AUC 最高，领先 GLLL 0.2819，EER 低 0.0613。固定 LLLG 后 GELU 的 AUC 高 0.3331，EER 低 0.1728，原单帧也偏向 GELU。全组合中 LLLG+GELU 的 AUC 最高，GGGG+Gate 的 EER 最低。运行 `python scripts/da_grouped_chain_report.py` 查看全部对比。
+
+### 同一套训练权重如何受时序评分影响
+
+分别关闭时序、固定邻帧权重总和为 0.2、使用每组所学系数。14 种结构均满足所学系数的宏 AUC 高于其余两种读出、EER 低于其余两种读出。相对关闭时序和固定 0.2，宏 AUC 平均分别提高 0.3336 和 0.0547 个百分点。98 组中，86 组 AUC 高于单帧读出，85 组高于固定 0.2。例外集中在 Crossroads。
+
+| 结构 | 单帧 AUC | 固定 AUC | 学习 AUC | 单帧 EER | 固定 EER | 学习 EER |
+|---|---:|---:|---:|---:|---:|---:|
+| PT-RD | 84.5909 | 84.8599 | 84.9050 | 20.4019 | 20.3492 | 20.2477 |
+| B | 84.8550 | 85.1002 | 85.1382 | 19.9456 | 19.7389 | 19.7126 |
+| C | 84.4312 | 84.6703 | 84.7077 | 20.1495 | 19.6545 | 19.4856 |
+| D / GGGG+GELU | 84.0921 | 84.3691 | 84.4386 | 20.6180 | 20.1436 | 20.0003 |
+| HAP-RD / LLLG+Gate | 85.2021 | 85.4621 | 85.5164 | 19.6376 | 19.4490 | 19.2816 |
+| F1 | 84.4829 | 84.8200 | 84.8824 | 19.8022 | 19.3484 | 19.2925 |
+| F2 | 83.1622 | 83.5053 | 83.5751 | 20.7399 | 20.6241 | 20.4257 |
+| Lite Q4 | 82.6861 | 83.0289 | 83.0932 | 21.2497 | 21.0769 | 20.9572 |
+| GGGG+Gate | 84.9860 | 85.2587 | 85.3207 | 19.6651 | 19.0079 | 18.7990 |
+| GLLL+GELU | 84.1759 | 84.4397 | 84.4915 | 20.6026 | 20.1212 | 20.0730 |
+| GLLL+Gate | 84.9107 | 85.1801 | 85.2345 | 19.8179 | 19.3688 | 19.3429 |
+| LLLG+GELU | 85.5166 | 85.7888 | 85.8495 | 19.5191 | 19.2620 | 19.1088 |
+| LLLL+GELU | 84.5197 | 84.7729 | 84.8187 | 20.4342 | 20.1099 | 19.9476 |
+| LLLL+Gate | 84.9257 | 85.1844 | 85.2355 | 20.2646 | 19.9423 | 19.8033 |
+
+只有 3/14 种结构的宏 AUC 超过第一阶段原权重加固定时序的结果。历史训练的组批不同，不能单凭跨阶段变化分离采样和时序损失的影响。分组和共享参数的独立贡献见 [HAP-RD 同条件对照](DA_TEMPORAL_JOINT_SEED42.md)。本次保留两阶段记录，不替换原有正式模型。
+
+### 各场景 Grouped AUC（%）
+
+| 结构 | Railway | Solar | Vehicle | Highway | Bike | Farmland | Crossroads |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| PT-RD | 96.0706 | 88.1002 | 61.0205 | 92.2995 | 98.0527 | 99.5394 | 59.2517 |
+| B | 97.1871 | 87.5559 | 60.9180 | 91.9944 | 98.1609 | 99.6088 | 60.5420 |
+| C | 94.2315 | 89.3829 | 54.8335 | 95.6050 | 97.7696 | 99.4473 | 61.6841 |
+| D / GGGG+GELU | 95.7147 | 89.6820 | 53.2894 | 95.2266 | 97.7621 | 99.6397 | 59.7558 |
+| HAP-RD / LLLG+Gate | 95.8773 | 90.7153 | 58.8140 | 94.2918 | 97.7619 | 99.5990 | 61.5553 |
+| F1 | 91.2433 | 86.3517 | 63.7851 | 95.2073 | 97.8811 | 99.6028 | 60.1055 |
+| F2 | 90.6869 | 85.6243 | 59.4669 | 94.3905 | 97.7480 | 99.6137 | 57.4954 |
+| Lite Q4 | 90.9344 | 84.7267 | 55.0694 | 94.7430 | 97.8173 | 99.5860 | 58.7759 |
+| GGGG+Gate | 95.7725 | 90.0679 | 57.5108 | 95.4926 | 97.7511 | 99.6207 | 61.0292 |
+| GLLL+GELU | 94.9794 | 90.0373 | 55.7607 | 93.2736 | 97.7440 | 99.6570 | 59.9883 |
+| GLLL+Gate | 95.7797 | 90.7821 | 57.9938 | 95.3337 | 97.7536 | 99.5649 | 59.4334 |
+| LLLG+GELU | 95.5286 | 90.9700 | 61.2536 | 94.5448 | 97.7478 | 99.5990 | 61.3027 |
+| LLLL+GELU | 94.8584 | 90.4886 | 55.6991 | 94.3905 | 97.7434 | 99.6321 | 60.9190 |
+| LLLL+Gate | 95.5864 | 91.3983 | 56.2859 | 94.1897 | 97.7506 | 99.6039 | 61.8337 |
+
+## 实验设计与运行记录
+
 本轮检验引入可训练时序后，原有结构比较的结论是否保持。使用[上轮的 HAP-RD Grouped](DA_TEMPORAL_JOINT_SEED42.md)，补训其余 13 个结构，各自独立训练七个场景。D 同时对应 GGGG+GELU，HAP-RD 同时对应 LLLG+Gate。原实验保留，结果核验前不替换正式版本。
 
 ## 方法与公平性
