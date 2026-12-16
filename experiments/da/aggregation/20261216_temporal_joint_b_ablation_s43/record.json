@@ -4,12 +4,77 @@
   "path": "experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43",
   "dataset": "da",
   "family": "aggregation",
-  "status": "planned",
-  "source_commit": null,
+  "status": "running",
+  "source_commit": "9aa2e4e254be62e84febfc36ca1de32fbef6d60c",
   "scripts": [
     "scripts/run.py"
   ],
-  "runs": [],
+  "runs": [
+    {
+      "run_id": "20261216T064452Z_20261216_temporal_joint_b_ablation_s43",
+      "seed": 43,
+      "status": "running",
+      "started_at": "20261216T064452Z",
+      "source_commit": "9aa2e4e254be62e84febfc36ca1de32fbef6d60c",
+      "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+      "split_fingerprints": {},
+      "checkpoint_sha256": {},
+      "script": "scripts/run.py",
+      "command": [
+        "/home/lyx/miniconda3/envs/DMAD/bin/python",
+        "/tmp/uav-joint43-source/experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43/scripts/run.py",
+        "/data1/data8tb/liangyuxuan/code/uav",
+        "experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_c_ablation_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_d_ablation_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_f1_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_f2_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_fixed_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_gggg_gate_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_glll_gate_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_glll_gelumlp_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_lllg_gelumlp_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_llll_gate_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_gl_llll_gelumlp_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_hap_rd_lite_q4_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_hap_rd_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_pt_rd_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_shared_s43",
+        "experiments/da/aggregation/20261216_temporal_joint_single_s43"
+      ],
+      "environment": {
+        "python": "3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]",
+        "torch": "2.1.0+cu121",
+        "cuda": "12.1",
+        "devices": {
+          "0": "NVIDIA RTX A6000",
+          "1": "NVIDIA RTX 5880 Ada Generation"
+        }
+      },
+      "log": "logs/20261216T064452Z_20261216_temporal_joint_b_ablation_s43.log",
+      "outputs": [],
+      "scene_jobs": {
+        "vehicle": {
+          "gpu_id": "1",
+          "status": "running",
+          "started_at": "20261216T064452Z",
+          "command": [
+            "/home/lyx/miniconda3/envs/DMAD/bin/python",
+            "-u",
+            "-m",
+            "scripts.da_temporal_queue",
+            "--worker",
+            "/data1/data8tb/liangyuxuan/code/uav",
+            "vehicle",
+            "experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43",
+            "experiments/da/aggregation/20261216_temporal_joint_c_ablation_s43",
+            "experiments/da/aggregation/20261216_temporal_joint_d_ablation_s43",
+            "experiments/da/aggregation/20261216_temporal_joint_pt_rd_s43"
+          ]
+        }
+      }
+    }
+  ],
   "result_summary": null,
   "limitations": [
     "DA seed 43, offline one-frame lookahead. Hardware varies across scheduled scenes."

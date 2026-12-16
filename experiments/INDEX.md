@@ -38,23 +38,23 @@
 | [20261215_temporal_joint_single_s42](da/aggregation/20261215_temporal_joint_single_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_single_s42/results/summary.json) | 1 | 7 |
 | [20261215_temporal_joint_fixed_s42](da/aggregation/20261215_temporal_joint_fixed_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_fixed_s42/results/summary.json) | 1 | 7 |
 | [20261215_temporal_joint_shared_s42](da/aggregation/20261215_temporal_joint_shared_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_joint_shared_s42/results/summary.json) | 1 | 7 |
-| [20261216_temporal_joint_hap_rd_s43](da/aggregation/20261216_temporal_joint_hap_rd_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_lllg_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_lllg_gelumlp_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_single_s43](da/aggregation/20261216_temporal_joint_single_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_fixed_s43](da/aggregation/20261216_temporal_joint_fixed_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_shared_s43](da/aggregation/20261216_temporal_joint_shared_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_pt_rd_s43](da/aggregation/20261216_temporal_joint_pt_rd_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_b_ablation_s43](da/aggregation/20261216_temporal_joint_b_ablation_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_c_ablation_s43](da/aggregation/20261216_temporal_joint_c_ablation_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_d_ablation_s43](da/aggregation/20261216_temporal_joint_d_ablation_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_gggg_gate_s43](da/aggregation/20261216_temporal_joint_gl_gggg_gate_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_glll_gate_s43](da/aggregation/20261216_temporal_joint_gl_glll_gate_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_glll_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_glll_gelumlp_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_llll_gate_s43](da/aggregation/20261216_temporal_joint_gl_llll_gate_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_gl_llll_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_llll_gelumlp_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_f1_s43](da/aggregation/20261216_temporal_joint_f1_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_f2_s43](da/aggregation/20261216_temporal_joint_f2_s43/README.md) | `planned` | — | 1 | 0 |
-| [20261216_temporal_joint_hap_rd_lite_q4_s43](da/aggregation/20261216_temporal_joint_hap_rd_lite_q4_s43/README.md) | `planned` | — | 1 | 0 |
+| [20261216_temporal_joint_hap_rd_s43](da/aggregation/20261216_temporal_joint_hap_rd_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_hap_rd_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_lllg_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_lllg_gelumlp_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_lllg_gelumlp_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_single_s43](da/aggregation/20261216_temporal_joint_single_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_single_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_fixed_s43](da/aggregation/20261216_temporal_joint_fixed_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_fixed_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_shared_s43](da/aggregation/20261216_temporal_joint_shared_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_shared_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_pt_rd_s43](da/aggregation/20261216_temporal_joint_pt_rd_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_pt_rd_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_b_ablation_s43](da/aggregation/20261216_temporal_joint_b_ablation_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_b_ablation_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_c_ablation_s43](da/aggregation/20261216_temporal_joint_c_ablation_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_c_ablation_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_d_ablation_s43](da/aggregation/20261216_temporal_joint_d_ablation_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_d_ablation_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_gggg_gate_s43](da/aggregation/20261216_temporal_joint_gl_gggg_gate_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_gggg_gate_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_glll_gate_s43](da/aggregation/20261216_temporal_joint_gl_glll_gate_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_glll_gate_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_glll_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_glll_gelumlp_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_glll_gelumlp_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_llll_gate_s43](da/aggregation/20261216_temporal_joint_gl_llll_gate_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_llll_gate_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_gl_llll_gelumlp_s43](da/aggregation/20261216_temporal_joint_gl_llll_gelumlp_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_gl_llll_gelumlp_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_f1_s43](da/aggregation/20261216_temporal_joint_f1_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_f1_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_f2_s43](da/aggregation/20261216_temporal_joint_f2_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_f2_s43/record.json) | 1 | 0 |
+| [20261216_temporal_joint_hap_rd_lite_q4_s43](da/aggregation/20261216_temporal_joint_hap_rd_lite_q4_s43/README.md) | `running` | [调度记录](da/aggregation/20261216_temporal_joint_hap_rd_lite_q4_s43/record.json) | 1 | 0 |
 | [20261215_grouped_chain_b_ablation_s42](da/aggregation/20261215_grouped_chain_b_ablation_s42/README.md) | `cancelled` | [五场景完成](da/aggregation/20261215_grouped_chain_b_ablation_s42/record.json) · [续跑两场景](da/aggregation/20261215_grouped_split_b_ablation_s42/results/summary.json) | 1 | 5 |
 | [20261215_grouped_chain_c_ablation_s42](da/aggregation/20261215_grouped_chain_c_ablation_s42/README.md) | `cancelled` | [五场景完成](da/aggregation/20261215_grouped_chain_c_ablation_s42/record.json) · [续跑两场景](da/aggregation/20261215_grouped_split_c_ablation_s42/results/summary.json) | 1 | 5 |
 | [20261215_grouped_chain_d_ablation_s42](da/aggregation/20261215_grouped_chain_d_ablation_s42/README.md) | `cancelled` | [五场景完成](da/aggregation/20261215_grouped_chain_d_ablation_s42/record.json) · [续跑两场景](da/aggregation/20261215_grouped_split_d_ablation_s42/results/summary.json) | 1 | 5 |
