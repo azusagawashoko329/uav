@@ -1,4 +1,145 @@
 {
   "schema_version": 2,
-  "artifacts": []
+  "artifacts": [
+    {
+      "path": "logs/20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42.log",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 26504,
+      "sha256": "9cc09b2e4d16c94ae8c1f656b374fe6df567672b8f273a523e4874bfb228fd33",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 527,
+      "sha256": "79c9a2f20384be934be61866b9a3cc721c5d0600c82ba707a195b827f0b48bf9",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 544933,
+      "sha256": "ebf90b139d6ff5f3abee9d92c5bfc62752282add64d65ed43f8c7a3e2376bb89",
+      "storage": "git"
+    },
+    {
+      "path": "results/crossroads_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 13400,
+      "sha256": "aa0ec7fba6ebbf572079d21dd9c36d53a26cb68ed06415ecdaadf0fe7511f66f",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 528,
+      "sha256": "73593d6a1f214f6b9e53fc6c2e827f7efd16a69fd2a063f96c312914072f78d6",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland_scores.csv",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 209851,
+      "sha256": "dc48a6355b61f268d19c33fc83d5b9375e0e54394e11c2a30b4ccdbc17025887",
+      "storage": "git"
+    },
+    {
+      "path": "results/farmland_trajectory.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 13363,
+      "sha256": "2580bcf3b77513994afdf9f9683e5f13bac3e356200f658fe0b7e0205bc1fbff",
+      "storage": "git"
+    },
+    {
+      "path": "results/summary.json",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 1592,
+      "sha256": "6591cec411744f92957e7d18140f49d01385b36ba63277ea3b74be9d9eb7ec62",
+      "storage": "git"
+    },
+    {
+      "path": "ckpt/crossroads_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 139902739,
+      "sha256": "07bac8e3db289fb5dd864ca630b93c67879696232b5827d0c81cedc0e0758519",
+      "storage": "local ignored"
+    },
+    {
+      "path": "ckpt/farmland_final.pth",
+      "producer_script": "scripts/run.py",
+      "run_id": "20261215T134552Z_20261215_grouped_split_gl_glll_gelumlp_s42",
+      "inputs": [
+        "config.json",
+        "ablation/da/publication/20261117_hap_rd_s42",
+        "record.json#runs/0/split_fingerprints"
+      ],
+      "status": "present",
+      "size_bytes": 139902525,
+      "sha256": "46577826835a4905b8b4e4eeb31510a275b225400810d6061af6ab539110b72a",
+      "storage": "local ignored"
+    }
+  ]
 }

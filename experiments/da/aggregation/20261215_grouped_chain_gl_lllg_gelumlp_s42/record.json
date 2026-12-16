@@ -4,7 +4,7 @@
   "path": "experiments/da/aggregation/20261215_grouped_chain_gl_lllg_gelumlp_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "running",
+  "status": "cancelled",
   "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
   "scripts": [
     "scripts/run.py"
@@ -13,12 +13,24 @@
     {
       "run_id": "20261215T063616Z_20261215_grouped_chain_gl_lllg_gelumlp_s42",
       "seed": 42,
-      "status": "running",
+      "status": "cancelled",
       "started_at": "20261215T063616Z",
       "source_commit": "6d63db1e60962a494a335990ba3979449cd285a2",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
-      "split_fingerprints": {},
-      "checkpoint_sha256": {},
+      "split_fingerprints": {
+        "railway": "6dbaacdc0414715b190a43583713c61275e3210860f99a8cd8eeebee86e8736f",
+        "solar": "57b6d07651278f4d60d8870a95b4bd07298a0c42d81237b1674e49b83df47333",
+        "vehicle": "24f466450f1dbb318fdf3fc17498e461e29db0c391c670753d373df5236ed61f",
+        "highway": "52f2e4d96871a4c03b1e2d5392830478ec0a3ddae4a3d55b81cd9ce5bca39941",
+        "bike": "b11eb28c77b80f223383312f9aae38878f2510fd69e9c9b28ecedbad367ee347"
+      },
+      "checkpoint_sha256": {
+        "railway": "fc317f17e6799ca897b01ef6bf102cd2b97ed06107d30eecb189621f1adcda10",
+        "solar": "717e2cc75596f0a85b4d4db30dad19f590ee46853d03024ce56c05b0eb9f9d34",
+        "vehicle": "c8f7ca9f3030be4bc04156afc28511bf50a1553e290457e169270de278f15ef0",
+        "highway": "8f6c95bfb0c6dd76f770d8cec25a123ca5ed6fa086f8d8df99d2452eb3d0adb4",
+        "bike": "6a122906999d05559c9e60c9e76e3c4f75fade6401160d06729c5f8345aae987"
+      },
       "script": "scripts/run.py",
       "command": [
         "/home/lyx/miniconda3/envs/DMAD/bin/python",
@@ -43,11 +55,44 @@
         "gpu_id": "0"
       },
       "log": "logs/20261215T063616Z_20261215_grouped_chain_gl_lllg_gelumlp_s42.log",
-      "outputs": []
+      "outputs": [
+        "logs/20261215T063616Z_20261215_grouped_chain_gl_lllg_gelumlp_s42.log",
+        "results/bike.json",
+        "results/bike_scores.csv",
+        "results/bike_trajectory.json",
+        "results/highway.json",
+        "results/highway_scores.csv",
+        "results/highway_trajectory.json",
+        "results/railway.json",
+        "results/railway_scores.csv",
+        "results/railway_trajectory.json",
+        "results/solar.json",
+        "results/solar_scores.csv",
+        "results/solar_trajectory.json",
+        "results/vehicle.json",
+        "results/vehicle_scores.csv",
+        "results/vehicle_trajectory.json",
+        "ckpt/bike_final.pth",
+        "ckpt/highway_final.pth",
+        "ckpt/railway_final.pth",
+        "ckpt/solar_final.pth",
+        "ckpt/vehicle_final.pth"
+      ],
+      "peak_reserved_mib": 13524,
+      "ended_at": "20261216T012440Z",
+      "reason": "Cancelled after five complete scenes. Remaining scenes assigned to 20261215_grouped_split_gl_lllg_gelumlp_s42.",
+      "completed_scenes": [
+        "railway",
+        "solar",
+        "vehicle",
+        "highway",
+        "bike"
+      ]
     }
   ],
   "result_summary": null,
   "limitations": [
     "DA seed 42 only. Offline one-frame lookahead. Historical single-frame schedule differs."
-  ]
+  ],
+  "continuation": "experiments/da/aggregation/20261215_grouped_split_gl_lllg_gelumlp_s42"
 }
