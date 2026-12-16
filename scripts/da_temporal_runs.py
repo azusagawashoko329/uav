@@ -1,4 +1,4 @@
-"""Bookkeeping for a synchronized set of independent DA seed-42 runs."""
+"""Bookkeeping for a synchronized set of independent DA runs."""
 import csv
 import json
 import os
@@ -34,7 +34,7 @@ def scores(path, paths, root, y, scores):
 
 
 class Run:
-    def __init__(self, dst, path, src):
+    def __init__(self, dst, path, src, devices=None):
         self.dst, self.exp = dst, dst / path
         self.cfg = read(ROOT / path / 'config.json')
         self.record = read(ROOT / path / 'record.json')
@@ -43,11 +43,13 @@ class Run:
         assert sha(self.exp / 'config.json') == sha(ROOT / path / 'config.json')
         assert not (self.exp / 'results').exists()
         rid = now() + '_' + self.exp.name
-        self.run = dict(run_id=rid, seed=42, status='running', started_at=now(), source_commit=src,
+        gpu_info = (dict(devices=devices) if devices is not None else
+                    dict(gpu=torch.cuda.get_device_name(), gpu_id=os.environ['CUDA_VISIBLE_DEVICES']))
+        self.run = dict(run_id=rid, seed=self.cfg['seed'], status='running', started_at=now(), source_commit=src,
                         data_root=self.cfg['data_root'], split_fingerprints={}, checkpoint_sha256={},
                         script=self.record['scripts'][0], command=[sys.executable, *sys.argv],
                         environment=dict(python=sys.version, torch=torch.__version__, cuda=torch.version.cuda,
-                                         gpu=torch.cuda.get_device_name(), gpu_id=os.environ['CUDA_VISIBLE_DEVICES']),
+                                         **gpu_info),
                         log=f'logs/{rid}.log', outputs=[])
         self.record.update(status='running', runs=[self.run], source_commit=src)
         self.results = self.exp / 'results'
@@ -105,7 +107,7 @@ def runs():
     assert budgets and all(b == budgets[0] for b in budgets)
     assert torch.cuda.mem_get_info()[0] > budgets[0].get('min_free_mib', 18432)*2**20
     torch.cuda.set_per_process_memory_fraction(budgets[0].get('fraction', .34))
-    torch.manual_seed(42)
+    torch.manual_seed(read(ROOT / sys.argv[2] / 'config.json')['seed'])
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
     jobs = []

@@ -1,0 +1,97 @@
+{
+  "key": "f1",
+  "seed": 43,
+  "dataset": "da",
+  "source": "ablation/da/publication/20261117_hap_rd_s43",
+  "source_commit": "b8b8ac0b2572b884429433f49bac90020fe0b7c4",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scenes": [
+    "railway",
+    "solar",
+    "vehicle",
+    "highway",
+    "bike",
+    "farmland",
+    "crossroads"
+  ],
+  "teacher": "vit_base_patch16_dinov3",
+  "match_tap": 11,
+  "radius": 1,
+  "topk": 5,
+  "size": 256,
+  "environment": "DMAD torch 2.1 CUDA 12.1, dynamic GPU queue",
+  "epochs": 30,
+  "centers": 64,
+  "micro": 32,
+  "block_size": 16,
+  "optimizer": "AdamW",
+  "schedule": "OneCycleLR",
+  "max_lr": 0.0005,
+  "weight_decay": 0.05,
+  "temporal_decay": 0.0,
+  "precision": "FP32",
+  "variant": "f1",
+  "coefficients": 4,
+  "constant": null,
+  "parameterization": "0.5 sigmoid(theta), theta initialized log(2/3)",
+  "metrics": [
+    "single",
+    "fixed",
+    "native"
+  ],
+  "model": {
+    "label": "F1",
+    "depth": 4,
+    "taps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "width": 192,
+    "hidden": 512,
+    "order": "LLLG",
+    "ffn": "gate",
+    "rank2": false,
+    "alpha": 0.5,
+    "params": 7718336
+  },
+  "source_role": "Training frame count and held-out frame manifest only. No checkpoint loading.",
+  "reference_single": "ablation/da/publication/20261117_f1_s43",
+  "gpu_budget": {
+    "fraction": 0.45,
+    "min_free_mib": 26112
+  },
+  "pack": "lite",
+  "queue": {
+    "devices": [
+      "0",
+      "1"
+    ],
+    "first": [
+      [
+        "vehicle",
+        "hap"
+      ],
+      [
+        "vehicle",
+        "main"
+      ]
+    ],
+    "relative_cost": {
+      "main": 1.0,
+      "hap": 0.9,
+      "gl": 0.86,
+      "lite": 0.45
+    }
+  },
+  "order_manifest": "experiments/da/aggregation/20261216_temporal_joint_hap_rd_s43/orders.json"
+}

@@ -107,7 +107,7 @@ class Arm:
     def __init__(self, job, steps):
         self.job = job
         self.cfg = job.cfg
-        self.bn, self.dec, self.spec = architecture(self.cfg['variant'])
+        self.bn, self.dec, self.spec = architecture(self.cfg['variant'], self.cfg['seed'])
         if 'model' in self.cfg:
             assert self.spec == self.cfg['model']
         self.bn.cuda().train()
@@ -163,7 +163,7 @@ class Arm:
         p = self.job.exp / 'ckpt' / f'{scene}_final.pth'
         save_torch(p, dict(ocbe_state_dict=self.bn.state_dict(), student_state_dict=self.dec.state_dict(),
                            theta=None if self.theta is None else self.theta.detach().cpu(),
-                           weights=self.weights().tolist(), seed=42, scene=scene,
+                           weights=self.weights().tolist(), seed=self.cfg['seed'], scene=scene,
                            split_fingerprint=self.job.run['split_fingerprints'][scene],
                            source_commit=self.job.run['source_commit'], run_id=self.job.run['run_id'],
                            epoch=self.cfg['epochs'], key=self.job.key))
@@ -177,17 +177,23 @@ def fit(arms, teacher, mask, scene, paths):
     paths, layout = train_layout(paths)
     images = cache(paths)
     norm = T.Normalize(teacher.img_mean, teacher.img_std)
-    gen = torch.Generator().manual_seed(42)
+    gen = torch.Generator().manual_seed(arms[0].cfg['seed'])
     start = time.monotonic()
     reference = arms[0].cfg.get('matched_grouped')
     if reference:
         schedule = read(ROOT / reference / 'results' / f'{scene}_trajectory.json')
         assert len(schedule) == arms[0].cfg['epochs']
+    order_path = arms[0].cfg.get('order_manifest')
+    if order_path:
+        expected = read(ROOT / order_path)[scene]
+        assert len(expected) == arms[0].cfg['epochs']
     for ep in range(arms[0].cfg['epochs']):
         batches = center_batches(len(paths), gen)
         digest = hashlib.sha256(batches.tobytes()).hexdigest()
         if reference:
             assert digest == schedule[ep]['order_sha256']
+        if order_path:
+            assert digest == expected[ep]
         losses = torch.zeros(len(arms), device='cuda')
         sums = [torch.zeros_like(a.theta) if a.theta is not None else None for a in arms]
         for step, batch in enumerate(batches):
@@ -242,13 +248,17 @@ def evaluate(arms, scene, root, teacher, mask):
 
 
 def train_scene(jobs, scene, mask):
-    random.seed(42)
-    np.random.seed(42)
-    torch.manual_seed(42)
+    seed = jobs[0].cfg['seed']
+    assert all(j.cfg['seed'] == seed for j in jobs)
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
     root = Path(jobs[0].cfg['data_root']) / SCENES[scene]
     paths, _, fingerprint = data_manifest(root)
     ref = read(ROOT / jobs[0].cfg['source'] / 'results' / f'{scene}.json')
     assert len(paths) == ref['train_frames']
+    if 'split_fingerprint' in ref:
+        assert fingerprint == ref['split_fingerprint']
     for job in jobs:
         if 'matched_grouped' in job.cfg:
             old = read(ROOT / job.cfg['matched_grouped'] / 'record.json')
