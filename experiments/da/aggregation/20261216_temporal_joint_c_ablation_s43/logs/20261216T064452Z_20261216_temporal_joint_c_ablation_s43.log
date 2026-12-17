@@ -1,0 +1,17 @@
+20261216T064452Z start {'run_id': '20261216T064452Z_20261216_temporal_joint_c_ablation_s43', 'seed': 43, 'status': 'running', 'started_at': '20261216T064452Z', 'source_commit': '9aa2e4e254be62e84febfc36ca1de32fbef6d60c', 'data_root': '/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly', 'split_fingerprints': {}, 'checkpoint_sha256': {}, 'script': 'scripts/run.py', 'command': ['/home/lyx/miniconda3/envs/DMAD/bin/python', '/tmp/uav-joint43-source/experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43/scripts/run.py', '/data1/data8tb/liangyuxuan/code/uav', 'experiments/da/aggregation/20261216_temporal_joint_b_ablation_s43', 'experiments/da/aggregation/20261216_temporal_joint_c_ablation_s43', 'experiments/da/aggregation/20261216_temporal_joint_d_ablation_s43', 'experiments/da/aggregation/20261216_temporal_joint_f1_s43', 'experiments/da/aggregation/20261216_temporal_joint_f2_s43', 'experiments/da/aggregation/20261216_temporal_joint_fixed_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_gggg_gate_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_glll_gate_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_glll_gelumlp_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_lllg_gelumlp_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_llll_gate_s43', 'experiments/da/aggregation/20261216_temporal_joint_gl_llll_gelumlp_s43', 'experiments/da/aggregation/20261216_temporal_joint_hap_rd_lite_q4_s43', 'experiments/da/aggregation/20261216_temporal_joint_hap_rd_s43', 'experiments/da/aggregation/20261216_temporal_joint_pt_rd_s43', 'experiments/da/aggregation/20261216_temporal_joint_shared_s43', 'experiments/da/aggregation/20261216_temporal_joint_single_s43'], 'environment': {'python': '3.11.14 (main, Oct 21 2025, 18:31:21) [GCC 11.2.0]', 'torch': '2.1.0+cu121', 'cuda': '12.1', 'devices': {'0': 'NVIDIA RTX A6000', '1': 'NVIDIA RTX 5880 Ada Generation'}}, 'log': 'logs/20261216T064452Z_20261216_temporal_joint_c_ablation_s43.log', 'outputs': []}
+20261216T064452Z dispatch vehicle main GPU 1
+20261216T074258Z return main vehicle completed GPU 1 exit 0
+20261216T074258Z dispatch crossroads main GPU 1
+20261216T103738Z return main crossroads completed GPU 1 exit 0
+20261216T130604Z dispatch farmland main GPU 1
+20261216T145149Z return main farmland completed GPU 1 exit 0
+20261216T145149Z dispatch highway main GPU 1
+20261216T171039Z return main highway completed GPU 1 exit 0
+20261216T215635Z dispatch bike main GPU 1
+20261217T002126Z return main bike completed GPU 1 exit 0
+20261217T065145Z dispatch solar main GPU 1
+20261217T072335Z return main solar completed GPU 1 exit 0
+20261217T085011Z dispatch railway main GPU 1
+20261217T090434Z return main railway completed GPU 1 exit 0
+20261217T090434Z macro {'single': {'auc_percent': 85.43521109814148, 'eer': 0.1890901003444834}, 'fixed': {'auc_percent': 85.6815657824282, 'eer': 0.18541905096179762}, 'native': {'auc_percent': 85.72193461224897, 'eer': 0.18401654367915726}}
+20261217T090434Z completed
