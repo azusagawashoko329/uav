@@ -4,7 +4,7 @@
   "path": "experiments/da/aggregation/20261217_temporal_equal_gl_gggg_gate_s42",
   "dataset": "da",
   "family": "aggregation",
-  "status": "running",
+  "status": "completed",
   "source_commit": "18a5b673431de21b7cd2d5f765fb92a205d0531b",
   "scripts": [
     "scripts/run.py"
@@ -13,15 +13,27 @@
     {
       "run_id": "20261217T083216Z_20261217_temporal_equal_gl_gggg_gate_s42",
       "seed": 42,
-      "status": "running",
+      "status": "completed",
       "started_at": "20261217T083216Z",
       "source_commit": "18a5b673431de21b7cd2d5f765fb92a205d0531b",
       "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
       "split_fingerprints": {
-        "railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825"
+        "railway": "1d5c479b0d969099135aef6beae21e29737448e0662ae62fe8c38f8ce24c5825",
+        "solar": "774f4119c08884e36dd0cf8c1425af66951a9df7347196d8cc7d9fc56873b3a2",
+        "vehicle": "dfde853b0c9f926845b672d49b5df29883a561d23139be121afd1ead8ae1bdf2",
+        "highway": "3db6268802e99070ac19cec1431b1c68ac32d303a615ef9639f1d58af84866a7",
+        "bike": "86280c4659f110120bf79ed21af30846f19f69c4895a280db7946a30396ce6ab",
+        "farmland": "b84903fb2911f67563fca2ee20cc023451176a297729b069a5e2e15cd0a71d56",
+        "crossroads": "dc6e394991183324adef02864d6840c3005ebf99c7934e8167e57426bf10b829"
       },
       "checkpoint_sha256": {
-        "railway": "630dd635c97050ecde005dea8f80689ea05439cfc0230bf0b8c97e206ef7ab02"
+        "railway": "630dd635c97050ecde005dea8f80689ea05439cfc0230bf0b8c97e206ef7ab02",
+        "solar": "83f059d84bbcaa502602e42a36f9443fd95cc123c0b72b9929fea862f6b2dc49",
+        "vehicle": "25a9ee4de7bb8069f84574d4c590a943b7be28ce67fde036c0981f06b6f313bf",
+        "highway": "515f458f440e386c2860a317f9e9623d90399489c593dbea6ef2d501600175a8",
+        "bike": "e744f770300a62456f1d9c0a493ff2b90245c14ef6745c1ce08629ee6101b2bd",
+        "farmland": "ee95de8415fcf008bc3cfacd13dd9c17d58749d3cc7963af2db30039aaff5f7e",
+        "crossroads": "6ca67296d1fce310090a4f681e7f3dd7197ad5092d31077dbc3649b112aff0d7"
       },
       "script": "scripts/run.py",
       "command": [
@@ -51,11 +63,29 @@
         "gpu_id": "1"
       },
       "log": "logs/20261217T083216Z_20261217_temporal_equal_gl_gggg_gate_s42.log",
-      "outputs": [],
-      "peak_reserved_mib": 3484
+      "outputs": [
+        "logs/20261217T083216Z_20261217_temporal_equal_gl_gggg_gate_s42.log",
+        "results/bike.json",
+        "results/bike_scores.csv",
+        "results/crossroads.json",
+        "results/crossroads_scores.csv",
+        "results/farmland.json",
+        "results/farmland_scores.csv",
+        "results/highway.json",
+        "results/highway_scores.csv",
+        "results/railway.json",
+        "results/railway_scores.csv",
+        "results/solar.json",
+        "results/solar_scores.csv",
+        "results/summary.json",
+        "results/vehicle.json",
+        "results/vehicle_scores.csv"
+      ],
+      "peak_reserved_mib": 4606,
+      "ended_at": "20261217T085217Z"
     }
   ],
-  "result_summary": null,
+  "result_summary": "results/summary.json",
   "limitations": [
     "DA seed 42 only. Offline one-frame lookahead. Frozen checkpoints."
   ]
