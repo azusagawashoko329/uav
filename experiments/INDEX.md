@@ -17,7 +17,7 @@
 
 ## da / aggregation
 
-[阶段二 seed 43 双卡队列](../docs/DA_TEMPORAL_SEED43.md) · [Grouped 全链验证](../docs/DA_GROUPED_CHAIN_SEED42.md) · [DA seed 42 免训练时序消融](../docs/DA_TEMPORAL_SEED42.md) · [HAP-RD 四组联合训练复盘](../docs/DA_TEMPORAL_JOINT_SEED42.md) · [梯度推导](../docs/DA_TEMPORAL_GRADIENT.md)
+[三帧等权与原配比对照 · seed 42](../docs/DA_TEMPORAL_EQUAL_SEED42.md) · [阶段二 seed 43 双卡队列](../docs/DA_TEMPORAL_SEED43.md) · [Grouped 全链验证](../docs/DA_GROUPED_CHAIN_SEED42.md) · [DA seed 42 免训练时序消融](../docs/DA_TEMPORAL_SEED42.md) · [HAP-RD 四组联合训练复盘](../docs/DA_TEMPORAL_JOINT_SEED42.md) · [梯度推导](../docs/DA_TEMPORAL_GRADIENT.md)
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
