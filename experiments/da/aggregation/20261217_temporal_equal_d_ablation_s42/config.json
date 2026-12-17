@@ -1,0 +1,31 @@
+{
+  "key": "d_ablation",
+  "seed": 42,
+  "dataset": "da",
+  "source": "ablation/da/publication/20261117_d_ablation_s42",
+  "source_commit": "db2cf70f602783b95533208aae9a4bbc6a0531ca",
+  "data_root": "/data1/data8tb/liangyuxuan/dataset/Drone-Anomaly",
+  "scenes": [
+    "railway",
+    "solar",
+    "vehicle",
+    "highway",
+    "bike",
+    "farmland",
+    "crossroads"
+  ],
+  "teacher": "vit_base_patch16_dinov3",
+  "match_tap": 11,
+  "radius": 1,
+  "topk": 5,
+  "size": 256,
+  "environment": "DMAD FP32 CUDA, shared teacher, GPU cap 34%",
+  "batch": 32,
+  "metrics": [
+    "base",
+    "temporal",
+    "archived"
+  ],
+  "lambda": 0.6666666666666666,
+  "reference_phase1": "experiments/da/aggregation/20261215_temporal_chain_d_ablation_s42"
+}

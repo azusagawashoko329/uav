@@ -1,10 +1,10 @@
 # 实验导航
 
-共 264 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
+共 278 个活动实验；另有 22 个已归档的中断/失败尝试，归档目录和完整记录仍保留。状态来自各目录的 `record.json`；`unknown` 表示缺证据，不表示失败。
 
 | 数据集 | 方向 | 数量 | 入口 |
 |---|---|---:|---|
-| `da` | `aggregation` | 66 | [查看](#da-aggregation) |
+| `da` | `aggregation` | 80 | [查看](#da-aggregation) |
 | `da` | `appearance` | 104 | [查看](#da-appearance) |
 | `da` | `audit` | 10 | [查看](#da-audit) |
 | `da` | `behavior` | 2 | [查看](#da-behavior) |
@@ -21,6 +21,20 @@
 
 | 实验或实验组 | 状态 | 结果证据 | 脚本数 | 本地权重数 |
 |---|---|---|---:|---:|
+| [20261217_temporal_equal_b_ablation_s42](da/aggregation/20261217_temporal_equal_b_ablation_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_b_ablation_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_c_ablation_s42](da/aggregation/20261217_temporal_equal_c_ablation_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_c_ablation_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_d_ablation_s42](da/aggregation/20261217_temporal_equal_d_ablation_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_d_ablation_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_f1_s42](da/aggregation/20261217_temporal_equal_f1_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_f1_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_f2_s42](da/aggregation/20261217_temporal_equal_f2_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_f2_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_gggg_gate_s42](da/aggregation/20261217_temporal_equal_gl_gggg_gate_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_gggg_gate_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_glll_gate_s42](da/aggregation/20261217_temporal_equal_gl_glll_gate_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_glll_gate_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_glll_gelumlp_s42](da/aggregation/20261217_temporal_equal_gl_glll_gelumlp_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_glll_gelumlp_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_lllg_gelumlp_s42](da/aggregation/20261217_temporal_equal_gl_lllg_gelumlp_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_lllg_gelumlp_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_llll_gate_s42](da/aggregation/20261217_temporal_equal_gl_llll_gate_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_llll_gate_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_gl_llll_gelumlp_s42](da/aggregation/20261217_temporal_equal_gl_llll_gelumlp_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_gl_llll_gelumlp_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_hap_rd_lite_q4_s42](da/aggregation/20261217_temporal_equal_hap_rd_lite_q4_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_hap_rd_lite_q4_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_hap_rd_s42](da/aggregation/20261217_temporal_equal_hap_rd_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_hap_rd_s42/record.json) | 1 | 0 |
+| [20261217_temporal_equal_pt_rd_s42](da/aggregation/20261217_temporal_equal_pt_rd_s42/README.md) | `planned` | [记录](da/aggregation/20261217_temporal_equal_pt_rd_s42/record.json) | 1 | 0 |
 | [20261215_temporal_chain_pt_rd_s42](da/aggregation/20261215_temporal_chain_pt_rd_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_pt_rd_s42/results/summary.json) | 1 | 0 |
 | [20261215_temporal_chain_b_ablation_s42](da/aggregation/20261215_temporal_chain_b_ablation_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_b_ablation_s42/results/summary.json) | 1 | 0 |
 | [20261215_temporal_chain_c_ablation_s42](da/aggregation/20261215_temporal_chain_c_ablation_s42/README.md) | `completed` | [results/summary.json](da/aggregation/20261215_temporal_chain_c_ablation_s42/results/summary.json) | 1 | 0 |
